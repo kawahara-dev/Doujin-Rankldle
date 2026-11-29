@@ -1,10 +1,20 @@
-"""Persist DLsite current/history snapshots without affecting FANZA state."""
+"""Persist DLsite current/history snapshots without affecting FANZA state.
+
+DLsite affiliate links (backlog item 2, overseas trial): issued links are
+kept in data/dlsite/affiliate_links.json as a product_id -> dlaf.jp URL map.
+Each link is issued per work from the work page's "アフィリエイトリンク作成"
+(new links use the dlaf.jp domain since 2025-01-23) and is used verbatim --
+href modification is prohibited by DLsite's affiliate terms, so the
+collector only validates the domain and attaches the URL as affiliate_url.
+A missing or empty map simply means no affiliate links yet.
+"""
 
 from __future__ import annotations
 
 import shutil
 from datetime import datetime
 from pathlib import Path
+from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 from src.collector import atomic_write, read_json
@@ -14,6 +24,53 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data" / "dlsite"
 DOCS_DIR = ROOT / "docs" / "data" / "dlsite"
 JST = ZoneInfo("Asia/Tokyo")
+AFFILIATE_LINKS_FILENAME = "affiliate_links.json"
+AFFILIATE_LINK_HOST = "dlaf.jp"
+
+
+def load_affiliate_links(data_dir: Path = DATA_DIR) -> dict[str, str]:
+    """Load issued DLsite affiliate links (product_id -> dlaf.jp URL).
+
+    Only https://dlaf.jp/ values are accepted: legacy dlsite.com affiliate
+    URLs cannot be told apart from normal product URLs, and issued links
+    must be used verbatim. A missing, unreadable, or malformed map means
+    no affiliate links yet and must never break collection.
+    """
+    try:
+        payload = read_json(Path(data_dir) / AFFILIATE_LINKS_FILENAME, {})
+    except Exception:
+        return {}
+    if not isinstance(payload, dict):
+        return {}
+    links: dict[str, str] = {}
+    for product_id, url in payload.items():
+        if not isinstance(product_id, str) or not product_id:
+            continue
+        if not isinstance(url, str):
+            continue
+        parts = urlsplit(url)
+        if parts.scheme != "https" or (parts.hostname or "").lower() != AFFILIATE_LINK_HOST:
+            continue
+        links[product_id] = url
+    return links
+
+
+def attach_affiliate_links(items: list[dict], links: dict[str, str]) -> list[dict]:
+    """Attach issued affiliate URLs to matching ranking items.
+
+    Items without a map entry keep their normal product URL. The issued
+    link is attached verbatim (never modified).
+    """
+    if not links:
+        return [dict(item) for item in items]
+    result = []
+    for item in items:
+        copied = dict(item)
+        url = links.get(item.get("product_id")) if item.get("product_id") else None
+        if url:
+            copied["affiliate_url"] = url
+        result.append(copied)
+    return result
 
 
 def identity(items: list[dict]) -> list[tuple[str | None, int]]:
@@ -74,6 +131,7 @@ def collect(provider=None, now: datetime | None = None, data_dir: Path = DATA_DI
         duplicate = bool(previous) and identity(raw) == identity(previous)
         if not duplicate:
             items = compare(raw, previous, seen_product_ids(data_dir / "history"))
+            items = attach_affiliate_links(items, load_affiliate_links(data_dir))
             payload = {"source": "dlsite", "ranking_type": "public_ranking", "category": "maniax",
                        "fetched_at": stamp, "items": items}
             atomic_write(current_path, payload)

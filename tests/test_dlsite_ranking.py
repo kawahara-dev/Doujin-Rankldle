@@ -1,10 +1,11 @@
+import json
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import pytest
 
-from src.dlsite_collector import collect, compare
+from src.dlsite_collector import attach_affiliate_links, collect, compare, load_affiliate_links
 from src.providers import dlsite_ranking
 from src.providers.dlsite_ranking import DLsiteRankingError, DLsiteRankingProvider
 
@@ -123,3 +124,44 @@ def test_failure_preserves_current_and_history(tmp_path, error):
     assert status["last_error"]
     assert (data / "current.json").read_bytes() == current_before
     assert [(p, p.read_bytes()) for p in (data / "history").glob("*/*.json")] == history_before
+
+
+def test_affiliate_links_attach_only_matching_products():
+    links = {"RJ1": "https://dlaf.jp/abc123", "RJ9": "https://dlaf.jp/zzz999"}
+    result = attach_affiliate_links(items(), links)
+    assert result[0]["affiliate_url"] == "https://dlaf.jp/abc123"
+    assert result[8]["affiliate_url"] == "https://dlaf.jp/zzz999"
+    assert all("affiliate_url" not in item for item in result[1:8])
+    assert result[0]["url"] == "https://www.dlsite.com/work/=/product_id/RJ1.html"
+
+
+def test_affiliate_links_load_ignores_bad_entries(tmp_path):
+    data = tmp_path / "data"
+    data.mkdir()
+    (data / "affiliate_links.json").write_text(
+        '{"RJ1": "https://dlaf.jp/abc123", '
+        '"RJ2": "https://www.dlsite.com/maniax/work/=/product_id/RJ2.html", '
+        '"RJ3": 123, "": "https://dlaf.jp/empty", "RJ4": "http://dlaf.jp/insecure"}',
+        encoding="utf-8")
+    # Only the issued dlaf.jp link survives: a dlsite.com URL cannot be told
+    # apart from a normal product URL, and non-string values are ignored.
+    assert load_affiliate_links(data) == {"RJ1": "https://dlaf.jp/abc123"}
+    assert load_affiliate_links(tmp_path / "missing") == {}
+    (data / "affiliate_links.json").write_text("{not json", encoding="utf-8")
+    assert load_affiliate_links(data) == {}
+    (data / "affiliate_links.json").write_text('["RJ1"]', encoding="utf-8")
+    assert load_affiliate_links(data) == {}
+
+
+def test_collector_attaches_affiliate_url_from_map(tmp_path):
+    data, docs = tmp_path / "data", tmp_path / "docs"
+    data.mkdir()
+    (data / "affiliate_links.json").write_text(
+        '{"RJ1": "https://dlaf.jp/abc123"}', encoding="utf-8")
+    now = datetime(2026, 8, 29, 9, 40, tzinfo=ZoneInfo("Asia/Tokyo"))
+    collect(FakeProvider(items()), now, data, docs)
+    payload = json.loads((data / "current.json").read_text(encoding="utf-8"))
+    first = payload["items"][0]
+    assert first["affiliate_url"] == "https://dlaf.jp/abc123"
+    assert first["url"] == "https://www.dlsite.com/work/=/product_id/RJ1.html"
+    assert all("affiliate_url" not in item for item in payload["items"][1:])

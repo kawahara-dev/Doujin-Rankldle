@@ -188,7 +188,7 @@ function renderDlsiteItems() {
   if (!items.length) { el("productList").innerHTML = '<p class="empty">この条件に一致する作品はありません。</p>'; return; }
   el("productList").replaceChildren(...items.map(item => {
     const movement = movementFor(item), row = document.createElement("article"), link = document.createElement("a");
-    row.className = `dlsite-product-row rank-${movement.status}${item.rank <= 3 ? " top-three" : ""}`; link.className = "dlsite-product"; link.href = item.url; link.target = "_blank"; link.rel = "noopener noreferrer";
+    row.className = `dlsite-product-row rank-${movement.status}${item.rank <= 3 ? " top-three" : ""}`; link.className = "dlsite-product"; link.href = item.affiliate_url || item.url; link.target = "_blank"; link.rel = item.affiliate_url ? "noopener noreferrer sponsored" : "noopener noreferrer";
     const rank=document.createElement("b"), title=document.createElement("strong"), meta=document.createElement("small"), change=document.createElement("b"), price=document.createElement("span");
     rank.className="rank"; rank.textContent=`#${String(item.rank).padStart(2, "0")}`; title.className="dlsite-title"; title.textContent=item.title;
     meta.className="dlsite-meta"; meta.textContent=[item.previous_rank != null && (movement.status === "up" || movement.status === "down") ? `PREV #${item.previous_rank}` : null, item.product_id].filter(Boolean).join(" · ");
@@ -286,7 +286,7 @@ function renderRising(items) {
   }
   el("risingList").replaceChildren(...rising.map((item, index) => {
     const isDlsite = selectedStore === "dlsite";
-    const link = document.createElement("a"); link.className = `rising-item${isDlsite ? " dlsite-rising-item" : ""}`; link.href = item.affiliate_url || item.url; link.target = "_blank"; link.rel = isDlsite ? "noopener noreferrer" : "noopener noreferrer sponsored";
+    const link = document.createElement("a"); link.className = `rising-item${isDlsite ? " dlsite-rising-item" : ""}`; link.href = item.affiliate_url || item.url; link.target = "_blank"; link.rel = (!isDlsite || item.affiliate_url) ? "noopener noreferrer sponsored" : "noopener noreferrer";
     const order = document.createElement("small"); order.className = "rising-order"; order.textContent = `${index + 1}.`;
     const ranks = document.createElement("span"); ranks.className = "rising-ranks"; ranks.textContent = isDlsite ? `#${String(item.current_rank).padStart(2, "0")}` : `#${item.previous_rank} → #${item.current_rank}`;
     const change = document.createElement("strong"); change.className = "rising-change"; change.textContent = `↑ +${Number(item.rank_change)}`;
