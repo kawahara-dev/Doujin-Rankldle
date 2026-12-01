@@ -12,6 +12,9 @@ let dlsiteStatus = null;
 let dlsiteAvailable = true;
 let dlsiteFilter = "all";
 let dlsitePriceFilter = "all";
+let dlsiteTitleEn = {};
+let dlsiteLang = "ja";
+const DLSITE_LANG_KEY = "rankidle-dlsite-lang";
 let rankingData = { "api": { items: [] }, "1h": { items: [] }, "24h": { items: [] } };
 let analyticsData = { "api": { items: [] }, "1h": { items: [] }, "24h": { items: [] } };
 const expandedAnalytics = { "api": new Set(), "1h": new Set(), "24h": new Set() };
@@ -139,6 +142,41 @@ function reviewLabel(item) {
   return `レビュー ${reviews}`;
 }
 
+const DLSITE_TEXT = {
+  ja: {
+    intro: "DLsite公開ランキングTOP20を定期観測しています。順位変動はRankIdleが前回snapshotとの差から算出しています。",
+    note: "販売数・売上・閲覧数を示すものではありません。",
+    empty: "この条件に一致する作品はありません。",
+    notFetched: "未取得",
+    trend: "📡 DLSITE / 公開ランキング TOP20",
+    toggle: "EN",
+    tracking: (count) => `観測中 ${count}作品`,
+  },
+  en: {
+    intro: "Tracking the DLsite public ranking TOP20 on a regular basis. Rank changes are calculated by RankIdle from the difference with the previous snapshot.",
+    note: "Does not indicate sales, revenue, or views.",
+    empty: "No works match these filters.",
+    notFetched: "NOT FETCHED",
+    trend: "📡 DLSITE / PUBLIC RANKING TOP20",
+    toggle: "日本語",
+    tracking: (count) => `TRACKING ${count} WORKS`,
+  },
+};
+
+function dlsiteLangText(key, lang, value) {
+  const table = DLSITE_TEXT[lang] || DLSITE_TEXT.ja;
+  const entry = table[key] ?? DLSITE_TEXT.ja[key];
+  return typeof entry === "function" ? entry(value) : entry;
+}
+
+function dlsiteDisplayTitle(item, titles, lang) {
+  if (lang === "en" && item && typeof item.product_id === "string") {
+    const english = titles ? titles[item.product_id] : null;
+    if (typeof english === "string" && english.trim()) return english;
+  }
+  return item && typeof item.title === "string" ? item.title : "";
+}
+
 function renderCandidates(candidates) {
   if (!candidates.length) return;
   const featured = selectCandidates(candidates);
@@ -185,12 +223,12 @@ function renderDlsiteItems() {
   const items = (dlsiteData.items || []).map(normalizeDlsiteItem).filter(matchesDlsiteFilters);
   el("filteredCount").hidden = dlsiteFilter === "all" && dlsitePriceFilter === "all";
   el("filteredCount").textContent = `FILTERED ${items.length}`;
-  if (!items.length) { el("productList").innerHTML = '<p class="empty">この条件に一致する作品はありません。</p>'; return; }
+  if (!items.length) { el("productList").innerHTML = `<p class="empty">${dlsiteLangText("empty", dlsiteLang)}</p>`; return; }
   el("productList").replaceChildren(...items.map(item => {
     const movement = movementFor(item), row = document.createElement("article"), link = document.createElement("a");
     row.className = `dlsite-product-row rank-${movement.status}${item.rank <= 3 ? " top-three" : ""}`; link.className = "dlsite-product"; link.href = item.affiliate_url || item.url; link.target = "_blank"; link.rel = item.affiliate_url ? "noopener noreferrer sponsored" : "noopener noreferrer";
     const rank=document.createElement("b"), title=document.createElement("strong"), meta=document.createElement("small"), change=document.createElement("b"), price=document.createElement("span");
-    rank.className="rank"; rank.textContent=`#${String(item.rank).padStart(2, "0")}`; title.className="dlsite-title"; title.textContent=item.title;
+    rank.className="rank"; rank.textContent=`#${String(item.rank).padStart(2, "0")}`; title.className="dlsite-title"; title.textContent=dlsiteDisplayTitle(item, dlsiteTitleEn, dlsiteLang);
     meta.className="dlsite-meta"; meta.textContent=[item.previous_rank != null && (movement.status === "up" || movement.status === "down") ? `PREV #${item.previous_rank}` : null, item.product_id].filter(Boolean).join(" · ");
     change.className=`rank-change rank-${movement.status}`; change.textContent=movement.label; price.className="price"; price.textContent=formatPrice(item.price) || "PRICE N/A";
     link.append(rank,change,title,price,meta); row.append(link); return row;
@@ -290,7 +328,7 @@ function renderRising(items) {
     const order = document.createElement("small"); order.className = "rising-order"; order.textContent = `${index + 1}.`;
     const ranks = document.createElement("span"); ranks.className = "rising-ranks"; ranks.textContent = isDlsite ? `#${String(item.current_rank).padStart(2, "0")}` : `#${item.previous_rank} → #${item.current_rank}`;
     const change = document.createElement("strong"); change.className = "rising-change"; change.textContent = `↑ +${Number(item.rank_change)}`;
-    const title = document.createElement("span"); title.className = "rising-title"; title.textContent = item.title;
+    const title = document.createElement("span"); title.className = "rising-title"; title.textContent = isDlsite ? dlsiteDisplayTitle(item, dlsiteTitleEn, dlsiteLang) : item.title;
     const genres = document.createElement("small"); genres.className = "rising-genres"; const genreNames=uniqueGenreNames(meaningfulGenres(item)); genres.textContent=genreNames.length ? `🏷 ${genreNames.slice(0,2).join(" / ")}` : "";
     if (genreNames.length) genres.dataset.mobileText = `🏷 ${genreNames[0]}`;
     const price = document.createElement("span"); price.className = "rising-price"; price.textContent = formatPrice(item.price) || (isDlsite ? "PRICE N/A" : "");
@@ -499,13 +537,28 @@ function updateDlsiteSummary() {
   el("dlsiteStatus").textContent = online ? "ONLINE" : "UNAVAILABLE"; el("dlsiteStatus").classList.toggle("online-text", online);
 }
 
+function applyDlsiteLang(rerender = true) {
+  const toggle = el("dlsiteLangToggle");
+  if (toggle) { toggle.textContent = dlsiteLangText("toggle", dlsiteLang); toggle.setAttribute("aria-pressed", String(dlsiteLang === "en")); }
+  const intro = el("dlsiteIntroText");
+  if (intro) intro.textContent = dlsiteLangText("intro", dlsiteLang);
+  const note = el("dlsiteIntroNote");
+  if (note) note.textContent = dlsiteLangText("note", dlsiteLang);
+  if (!rerender || selectedStore !== "dlsite") return;
+  el("trendLabel").textContent = dlsiteLangText("trend", dlsiteLang);
+  el("observedCount").textContent = dlsiteLangText("tracking", dlsiteLang, (dlsiteData.items || []).length);
+  if (!dlsiteData.fetched_at) el("updatedAt").textContent = dlsiteLangText("notFetched", dlsiteLang);
+  renderRising((dlsiteData.items || []).map(normalizeDlsiteItem));
+  renderDlsiteItems();
+}
+
 function selectStore(store) {
   selectedStore = store === "dlsite" ? "dlsite" : "fanza";
   document.querySelectorAll("[data-store]").forEach(button => { const active=button.dataset.store===selectedStore; button.classList.toggle("active",active); button.setAttribute("aria-pressed",String(active)); });
   const dlsite = selectedStore === "dlsite";
   document.querySelector(".ranking-tabs").hidden=dlsite; document.querySelector(".weekly-note").hidden=dlsite; el("dlsiteIntro").hidden=!dlsite; el("apiFilters").hidden=dlsite; el("dlsiteFilters").hidden=!dlsite; el("weeklyGenreWatch").hidden=dlsite; el("rankingMore").hidden=dlsite;
-  el("risingHeading").textContent=dlsite ? "📈 DLSITE RISING TOP5" : "📈 RISING TOP5"; el("trendLabel").textContent=dlsite ? "📡 DLSITE / 公開ランキング TOP20" : "📡 API RANKING / FANZA API 人気順";
-  if (dlsite) { el("observedCount").hidden=false; el("observedCount").textContent=`観測中 ${(dlsiteData.items||[]).length}作品`; updateDlsiteSummary(); renderRising((dlsiteData.items||[]).map(normalizeDlsiteItem)); renderDlsiteItems(); el("updatedAt").textContent=dlsiteData.fetched_at ? `UPDATED ${new Date(dlsiteData.fetched_at).toLocaleString("ja-JP")}` : "未取得"; }
+  el("risingHeading").textContent=dlsite ? "📈 DLSITE RISING TOP5" : "📈 RISING TOP5"; el("trendLabel").textContent=dlsite ? dlsiteLangText("trend", dlsiteLang) : "📡 API RANKING / FANZA API 人気順";
+  if (dlsite) { el("observedCount").hidden=false; el("observedCount").textContent=dlsiteLangText("tracking", dlsiteLang, (dlsiteData.items||[]).length); updateDlsiteSummary(); renderRising((dlsiteData.items||[]).map(normalizeDlsiteItem)); renderDlsiteItems(); el("updatedAt").textContent=dlsiteData.fetched_at ? `UPDATED ${new Date(dlsiteData.fetched_at).toLocaleString("ja-JP")}` : dlsiteLangText("notFetched", dlsiteLang); }
   else selectRanking(selectedRanking);
 }
 
@@ -513,13 +566,18 @@ async function loadDashboard() {
   if (loading) return;
   loading = true;
   try {
-    const [latestResponse, statusResponse, rankApi, rank1h, rank24h, analyticsApi, analytics1h, analytics24h, weekly, dlCurrent, dlStatus] = await Promise.all([fetch("data/latest.json", { cache: "no-store" }), fetch("data/status.json", { cache: "no-store" }), fetch("data/fanza/api/current.json", { cache: "no-store" }).catch(() => null), fetch("data/fanza/1h/current.json", { cache: "no-store" }).catch(() => null), fetch("data/fanza/24h/current.json", { cache: "no-store" }).catch(() => null), fetch("data/analytics/fanza_api.json", { cache: "no-store" }).catch(() => null), fetch("data/analytics/fanza_1h.json", { cache: "no-store" }).catch(() => null), fetch("data/analytics/fanza_24h.json", { cache: "no-store" }).catch(() => null), fetch("data/reports/weekly/latest.json", { cache: "no-store" }).catch(() => null), fetch("data/dlsite/current.json", {cache:"no-store"}).catch(()=>null), fetch("data/dlsite/status.json", {cache:"no-store"}).catch(()=>null)]);
+    const [latestResponse, statusResponse, rankApi, rank1h, rank24h, analyticsApi, analytics1h, analytics24h, weekly, dlCurrent, dlStatus, dlTitleEn] = await Promise.all([fetch("data/latest.json", { cache: "no-store" }), fetch("data/status.json", { cache: "no-store" }), fetch("data/fanza/api/current.json", { cache: "no-store" }).catch(() => null), fetch("data/fanza/1h/current.json", { cache: "no-store" }).catch(() => null), fetch("data/fanza/24h/current.json", { cache: "no-store" }).catch(() => null), fetch("data/analytics/fanza_api.json", { cache: "no-store" }).catch(() => null), fetch("data/analytics/fanza_1h.json", { cache: "no-store" }).catch(() => null), fetch("data/analytics/fanza_24h.json", { cache: "no-store" }).catch(() => null), fetch("data/reports/weekly/latest.json", { cache: "no-store" }).catch(() => null), fetch("data/dlsite/current.json", {cache:"no-store"}).catch(()=>null), fetch("data/dlsite/status.json", {cache:"no-store"}).catch(()=>null), fetch("data/dlsite/title_en.json", {cache:"no-store"}).catch(()=>null)]);
     if (!latestResponse.ok || !statusResponse.ok) throw new Error("データ取得に失敗しました");
     const [latest, status] = await Promise.all([latestResponse.json(), statusResponse.json()]);
     const items = Array.isArray(latest.items) ? latest.items : [];
     rankingData = { "api": rankApi?.ok ? await rankApi.json() : { items: [] }, "1h": rank1h?.ok ? await rank1h.json() : { items: [] }, "24h": rank24h?.ok ? await rank24h.json() : { items: [] } };
     analyticsData = { "api": analyticsApi?.ok ? await analyticsApi.json() : { items: [] }, "1h": analytics1h?.ok ? await analytics1h.json() : { items: [] }, "24h": analytics24h?.ok ? await analytics24h.json() : { items: [] } };
     dlsiteAvailable=Boolean(dlCurrent?.ok); dlsiteData=dlCurrent?.ok ? await dlCurrent.json() : {items:[]}; dlsiteStatus=dlStatus?.ok ? await dlStatus.json() : null;
+    let titleEnData = null;
+    if (dlTitleEn?.ok) { try { titleEnData = await dlTitleEn.json(); } catch (_) { titleEnData = null; } }
+    dlsiteTitleEn = titleEnData && typeof titleEnData.titles === "object" && titleEnData.titles ? titleEnData.titles : {};
+    try { const saved = window.localStorage.getItem(DLSITE_LANG_KEY); if (saved === "en" || saved === "ja") dlsiteLang = saved; } catch (_) {}
+    applyDlsiteLang(false);
     selectStore(selectedStore);
     renderSaleWatch(rankingData["api"]?.items || []);
     let weeklyReport = null;
@@ -543,6 +601,11 @@ async function loadDashboard() {
 
 document.querySelectorAll("[data-ranking]").forEach(button => button.addEventListener("click", () => selectRanking(button.dataset.ranking)));
 document.querySelectorAll("[data-store]").forEach(button => button.addEventListener("click",()=>selectStore(button.dataset.store)));
+el("dlsiteLangToggle").addEventListener("click", () => {
+  dlsiteLang = dlsiteLang === "en" ? "ja" : "en";
+  try { window.localStorage.setItem(DLSITE_LANG_KEY, dlsiteLang); } catch (_) {}
+  applyDlsiteLang();
+});
 document.querySelectorAll("[data-dlsite-filter]").forEach(button=>button.addEventListener("click",()=>{dlsiteFilter=button.dataset.dlsiteFilter;document.querySelectorAll("[data-dlsite-filter]").forEach(b=>b.classList.toggle("active",b.dataset.dlsiteFilter===dlsiteFilter));renderDlsiteItems();}));
 document.querySelectorAll("[data-dlsite-price]").forEach(button=>button.addEventListener("click",()=>{dlsitePriceFilter=button.dataset.dlsitePrice;document.querySelectorAll("[data-dlsite-price]").forEach(b=>b.classList.toggle("active",b.dataset.dlsitePrice===dlsitePriceFilter));renderDlsiteItems();}));
 document.querySelectorAll("[data-api-filter]").forEach(button => button.addEventListener("click", () => { apiFilter = button.dataset.apiFilter; apiExpanded = false; updateApiControls(rankingData.api.items || []); renderItems(rankingData.api.items || []); }));
