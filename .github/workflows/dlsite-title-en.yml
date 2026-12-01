@@ -1,0 +1,39 @@
+name: Collect DLsite title_en
+
+on:
+  schedule:
+    # 02:35 JST（17:35 UTC）に1日1回。既存の収集枠（FANZA 03:17〜／DLsite 03:40〜）と衝突しない時刻
+    - cron: "35 17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ranking-data-writer
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # スクリプトは標準ライブラリのみ使用するため pip install は不要
+      - name: Collect English titles (resume, up to 50 pages)
+        run: python scripts/collect_dlsite_title_en.py --resume --max-pages 50
+      - name: Commit updated data
+        run: |
+          git add data/dlsite/title_en.json
+          if git diff --cached --quiet; then
+            echo "No title_en changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update DLsite title_en table"
+          git pull --rebase
+          git push
