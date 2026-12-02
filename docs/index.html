@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#11131a">
+  <meta name="theme-color" content="#08090a">
   <meta name="description" content="FANZA Web Service APIランキングを定期観測し、順位変動・ジャンル・価格帯・新作傾向を可視化する非公式ランキング観測サイト。">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="DOUJIN RANKIDLE">
@@ -19,34 +19,119 @@
   <title>DOUJIN RANKIDLE</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="dashboard">
   <main class="shell">
-    <header>
-      <div><p class="eyebrow">AUTONOMOUS DOUJIN WATCHER</p><h1>DOUJIN <span>RANKIDLE</span></h1></div>
+    <header class="top">
+      <h1 class="logo">DOUJIN <span>RANKIDLE</span></h1>
+      <nav class="store-switch" aria-label="ストア切り替え">
+        <button type="button" data-store="fanza" class="active" aria-pressed="true">FANZA</button>
+        <button type="button" data-store="dlsite" aria-pressed="false">DLsite</button>
+      </nav>
     </header>
+
+    <section class="statusbar" aria-label="観測ステータス" tabindex="0">
+      <div id="botStatus" class="status-cell" role="status"><i class="live-dot" aria-hidden="true"></i><span>CHECKING</span></div>
+      <div class="status-cell"><small>LAST SCAN</small><span id="updatedAt">未取得</span></div>
+      <div class="status-cell"><small>NEXT SCAN</small><strong id="countdown">--:--:--</strong><small id="scanState">SCHEDULED</small></div>
+      <strong id="observedCount">観測中 0作品</strong>
+    </section>
+
+    <section id="momentumDeck" class="deck" aria-label="現在のランキング動向">
+      <article class="card spotlight">
+        <div class="thumb" aria-hidden="true">RANK<br>IDLE</div>
+        <div>
+          <h2>現在の1位</h2>
+          <div id="spotlightWork"><p class="empty">データをロード中...</p></div>
+        </div>
+      </article>
+      <article class="card" aria-labelledby="risingHeading">
+        <h2 id="risingHeading">急上昇 TOP3</h2>
+        <div id="risingList"><p class="empty">データをロード中...</p></div>
+      </article>
+    </section>
+
+    <div class="layout">
+      <section class="card ranking-panel" aria-labelledby="rankingHeading">
+        <div class="panel-head">
+          <div><p id="trendLabel" class="eyebrow">API RANKING / FANZA API 人気順</p><h2 id="rankingHeading">商品ランキング</h2></div>
+          <small id="filteredCount" class="mono" hidden>FILTERED 0</small>
+        </div>
+        <div class="ranking-tabs"><button data-ranking="api" class="active">API</button><button data-ranking="1h" hidden>1H</button><button data-ranking="24h" hidden>24H</button></div>
+      <section id="dlsiteIntro" class="dlsite-intro" hidden><p id="dlsiteIntroText">DLsite公開ランキングTOP20を定期観測しています。順位変動はRankIdleが前回snapshotとの差から算出しています。</p><strong id="dlsiteIntroNote">販売数・売上・閲覧数を示すものではありません。</strong><button type="button" id="dlsiteLangToggle" class="lang-toggle" aria-pressed="false">EN</button><div class="dlsite-summary"><span><small>LAST SCAN</small><b id="dlsiteLastScan">--:--</b></span><span><small>ITEMS</small><b id="dlsiteItems">0</b></span><span><small>STATUS</small><b id="dlsiteStatus">CHECKING</b></span></div></section>
+      <div id="apiFilters" class="filters"><div class="filter-group"><span>STATUS</span><div class="ranking-filters" aria-label="APIランキングステータスフィルター"><button type="button" data-api-filter="all" class="active">ALL</button><button type="button" data-api-filter="up">UP</button><button type="button" data-api-filter="new">NEW</button><button type="button" data-api-filter="momentum">MOMENTUM</button><button type="button" data-api-filter="sale">SALE</button></div></div><div class="filter-group"><span>PRICE</span><div class="ranking-filters price-filters" aria-label="APIランキング価格帯フィルター"><button type="button" data-api-price-filter="all" class="active">ALL</button><button type="button" data-api-price-filter="under1000">～999円</button><button type="button" data-api-price-filter="1000to1999">1,000～1,999円</button><button type="button" data-api-price-filter="2000to2999">2,000～2,999円</button><button type="button" data-api-price-filter="3000plus">3,000円～</button></div></div><div class="filter-group"><span>GENRE</span><div id="apiGenreFilters" class="ranking-filters genre-filters" aria-label="APIランキングジャンルフィルター"></div></div></div>
+      <div id="dlsiteFilters" class="filters" hidden><div class="filter-group"><span>STATUS</span><div class="ranking-filters" aria-label="DLsiteランキングステータスフィルター"><button type="button" data-dlsite-filter="all" class="active">ALL</button><button type="button" data-dlsite-filter="up">UP</button><button type="button" data-dlsite-filter="down">DOWN</button><button type="button" data-dlsite-filter="stay">STAY</button><button type="button" data-dlsite-filter="new">NEW</button><button type="button" data-dlsite-filter="reentry">REENTRY</button></div></div><div class="filter-group"><span>PRICE</span><div class="ranking-filters price-filters"><button type="button" data-dlsite-price="all" class="active">ALL</button><button type="button" data-dlsite-price="under1000">≤999</button><button type="button" data-dlsite-price="1000to1999">1000–1999</button><button type="button" data-dlsite-price="2000to2999">2000–2999</button><button type="button" data-dlsite-price="3000plus">3000+</button></div></div></div>
+        <table class="rank" aria-labelledby="rankingHeading">
+          <thead><tr><th scope="col" class="rk">順位</th><th scope="col" class="chg">変動</th><th scope="col">作品</th><th scope="col" class="price">価格</th><th scope="col" class="rev">★評価</th><th scope="col" class="spark">推移（10回）</th></tr></thead>
+          <tbody id="productList"><tr><td colspan="6" class="empty">データをロード中...</td></tr></tbody>
+        </table>
+        <button id="rankingMore" type="button" aria-expanded="false" aria-controls="productList" hidden>もっと見る</button>
+      </section>
+
+      <aside class="rail">
+        <article class="card report-card">
+          <h2>週次レポート：<span class="mono">11/23〜11/29</span>週</h2>
+          <p>ひえ子が<span class="mono">14</span>日連続<span class="mono">1</span>位、最大上昇<span class="mono">+57</span></p>
+          <p class="report-price">¥100</p>
+          <ul class="report-parts">
+            <li><span>Part 1</span> 週のランキングまとめ（1位の推移・急上昇・新登場）</li>
+            <li><span>Part 2</span> サークル向け分析：何が売れたか・なぜ伸びたか（v6号から追加）</li>
+          </ul>
+          <a class="cta" href="https://note.com/doujinrankidle/n/nb0345d8b7a47" target="_blank" rel="noopener">noteで読む</a>
+        </article>
+        <section class="card sale-watch" aria-labelledby="saleHeading">
+          <h2 id="saleHeading">SALE WATCH</h2>
+          <p id="saleMetrics" class="mono"></p>
+          <div id="saleList"><p class="empty">セール情報はまだないよ。</p></div>
+        </section>
+      <section id="weeklyGenreWatch" class="card weekly-genre-watch" aria-labelledby="weeklyGenreHeading">
+        <div class="genre-watch-head"><div><div class="genre-watch-title"><h3 id="weeklyGenreHeading">📊 WEEKLY GENRE WATCH</h3><b id="weeklyGenreStatus" class="weekly-status partial" hidden>PARTIAL DATA</b></div><p>今週のAPIランキング観測傾向</p></div></div>
+        <p id="weeklyGenrePartial" class="genre-watch-partial" hidden>今週途中の暫定集計</p>
+        <div id="weeklyGenreContent"><p class="genre-watch-empty">まだ週次データがないよ。<br>観測データが溜まるのを待ってね📡</p></div>
+        <button id="weeklyGenreDetailsButton" class="genre-watch-details-button" type="button" aria-expanded="false" hidden>DETAILS</button>
+        <div id="weeklyGenreDetails" class="genre-watch-details" hidden>
+          <div class="genre-watch-detail-genres"><h4>🏷 TOP GENRES #4–#10</h4><div id="weeklyGenreDetailList" class="genre-watch-list detail-list"></div></div>
+          <div class="genre-watch-detail-columns"><div><h4>💴 GENRE PRICE MEDIAN</h4><div id="weeklyGenrePrices"></div></div><div><h4>METADATA COVERAGE</h4><div id="weeklyGenreCoverage"></div></div></div>
+          <div class="genre-watch-time"><span id="weeklyGenrePeriod"></span><small id="weeklyGenreUpdated"></small></div>
+          <p id="weeklyGenreMethodology" class="genre-watch-methodology">※RankIdleが保存したFANZA APIランキング観測データによる集計です。<br>販売数・売上を示すものではありません。</p>
+        </div>
+      </section>
+      </aside>
+    </div>
+
+    <section class="card weekly-trend" aria-labelledby="weeklyHeading">
+      <div class="panel-head"><h2 id="weeklyHeading">WEEKLY TREND REPORT</h2><b id="weeklyStatus" class="weekly-status">LOADING</b></div>
+      <p id="weeklyPeriod" class="mono"></p>
+      <div class="weekly-columns">
+        <div><h3>PRICE BUCKETS</h3><div id="weeklyPrices"></div></div>
+        <div><h3>TOP10 STAY</h3><ol id="weeklyStays"></ol></div>
+        <div><h3>MARKET SIGNALS</h3><div id="marketSignals"></div></div>
+      </div>
+      <p class="weekly-note">販売数・売上ではなく、保存されたランキングで観測した傾向です。</p>
+    </section>
 
     <section class="onboarding panel" aria-labelledby="onboardingTitle">
       <div class="onboarding-summary">
         <div>
           <p class="eyebrow">UNOFFICIAL OBSERVATION TOOL</p>
           <h2 id="onboardingTitle">RankIdleとは？</h2>
-          <p>FANZA Web Service APIとDLsite公開ランキングを定期観測し、順位変動などを可視化する<strong>非公式サイト</strong>です。</p>
-          <small>販売数・売上・閲覧数を示すものではありません。</small>
         </div>
         <button id="onboardingToggle" class="onboarding-toggle" type="button" aria-expanded="false" aria-controls="onboardingGuide">HOW TO READ</button>
       </div>
       <div id="onboardingGuide" class="onboarding-guide" aria-hidden="true" hidden>
+        <p>FANZA Web Service APIとDLsite公開ランキングを定期観測し、順位変動などを可視化する<strong>非公式サイト</strong>です。</p>
+        <small>販売数・売上・閲覧数を示すものではありません。</small>
         <div class="guide-intro">
+          <p class="weekly-note"><strong>API RANKING</strong><br>DMM Web Service APIの <code>sort=rank</code> を定期観測しています。<br>※FANZA公式サイトの1時間 / 24時間ランキングとは別のランキング指標です。1H / 24HはSPECIAL OBSERVATIONです。</p>
           <p><strong>API RANKING</strong> — FANZA Web Service APIの <code>sort=rank</code> を定期観測。FANZA公式サイトの1時間 / 24時間ランキングとは別の観測値です。</p>
         </div>
         <div class="term-grid">
-          <article><h3>RISING TOP5</h3><p>前回観測から順位が上昇した作品を、上昇幅順に最大5件表示。NEW / REENTRYは単純比較できないため含みません。</p></article>
+          <article><h3>RISING TOP3</h3><p>前回観測から順位が上昇した作品を、上昇幅順に最大3件表示。NEW / REENTRYは単純比較できないため含みません。</p></article>
           <article><h3>UP / DOWN / STAY</h3><p><b>UP</b> 順位上昇　<b>DOWN</b> 順位下降　<b>STAY</b> 変化なし。いずれも前回観測との比較です。</p></article>
           <article><h3>NEW</h3><p>RankIdleのAPI観測上、今回初めて観測された作品。発売直後という意味ではありません。</p></article>
           <article><h3>REENTRY</h3><p>一度観測外になった後、再びランキング内で観測された作品です。</p></article>
           <article><h3>NEW RELEASE</h3><p><code>release_date</code>をもとにした発売7日以内の作品。ランキングstatusのNEWとは別です。</p></article>
           <article><h3>MOMENTUM</h3><p>直近複数回の観測で継続して順位が上昇している場合に表示。売上増加を意味しません。</p></article>
-        <article><h3>RANK SPARKLINE</h3><p>商品ごとの直近10回の順位推移を小さな折れ線で表示。右上がり（シアン）は順位上昇、右下がり（ピンク）は順位下降。途切れている部分は観測外だった回です。</p></article>
+          <article><h3>RANK SPARKLINE</h3><p>商品ごとの直近10回の順位推移を小さな折れ線で表示。右上がり（シアン）は順位上昇、右下がり（ピンク）は順位下降。途切れている部分は観測外だった回です。</p></article>
           <article><h3>SALE / % OFF</h3><p>DMM APIの価格情報でセール中と判定された作品です。% OFFは通常価格との割引率で、取り消し線の価格が通常価格です。</p></article>
           <article><h3>REVIEW ★</h3><p>商品ごとの★評価とレビュー件数（DMM APIのレビュー情報）。レビューがない作品には表示されません。</p></article>
           <article><h3>TOP10観測率</h3><p>週次観測期間中、対象ジャンル作品のうちTOP10で観測された作品数の比率。販売率・購入率ではありません。</p></article>
@@ -61,45 +146,6 @@
         <button id="onboardingClose" class="onboarding-close" type="button">HIDE GUIDE</button>
       </div>
     </section>
-
-    <section class="status-panel panel">
-      <div><p class="label">BOT STATUS</p><p class="online" id="botStatus"><i></i><span>CHECKING</span></p><p class="demo-note" id="demoNote">SAMPLE DATA / NOT LIVE</p></div>
-      <div class="scan"><p class="label">NEXT SCAN</p><strong id="countdown">--:--:--</strong><small id="scanState">SCHEDULED</small></div>
-    </section>
-
-    <section class="note-banner panel">
-      <div>
-        <p class="eyebrow">WEEKLY REPORT ON NOTE</p>
-        <p>1週間のランキング動向・サークル分析・ジャンル×価格分析をまとめた<strong>週次レポート（¥100）</strong>をnoteで販売中です。</p>
-      </div>
-      <a class="note-banner-link" href="https://note.com/doujinrankidle/n/nb0345d8b7a47" target="_blank" rel="noopener">noteで読む</a>
-    </section>
-
-    <section class="products panel">
-      <nav class="store-switch" aria-label="ストア切り替え"><span>STORE</span><button type="button" data-store="fanza" class="active" aria-pressed="true">FANZA API</button><button type="button" data-store="dlsite" aria-pressed="false">DLsite</button></nav>
-      <div class="section-title"><div><p class="eyebrow" id="trendLabel">📡 API RANKING / FANZA API 人気順</p><div class="ranking-heading"><h2>商品ランキング</h2><div class="ranking-counts"><strong id="observedCount" class="observed-count">観測中 0作品</strong><small id="filteredCount" class="filtered-count" hidden>FILTERED 0</small></div></div><div class="ranking-tabs"><button data-ranking="api" class="active">API</button><button data-ranking="1h" hidden>1H</button><button data-ranking="24h" hidden>24H</button></div><p class="weekly-note"><strong>API RANKING</strong><br>DMM Web Service APIの <code>sort=rank</code> を定期観測しています。<br>※FANZA公式サイトの1時間 / 24時間ランキングとは別のランキング指標です。1H / 24HはSPECIAL OBSERVATIONです。</p></div><span id="updatedAt">未取得</span></div>
-      <section id="dlsiteIntro" class="dlsite-intro" hidden><p id="dlsiteIntroText">DLsite公開ランキングTOP20を定期観測しています。順位変動はRankIdleが前回snapshotとの差から算出しています。</p><strong id="dlsiteIntroNote">販売数・売上・閲覧数を示すものではありません。</strong><button type="button" id="dlsiteLangToggle" class="lang-toggle" aria-pressed="false">EN</button><div class="dlsite-summary"><span><small>LAST SCAN</small><b id="dlsiteLastScan">--:--</b></span><span><small>ITEMS</small><b id="dlsiteItems">0</b></span><span><small>STATUS</small><b id="dlsiteStatus">CHECKING</b></span></div></section>
-      <section id="risingSection" class="rising-section" aria-labelledby="risingHeading"><h3 id="risingHeading">📈 RISING TOP5</h3><div id="risingList" class="rising-list"><p class="rising-empty">まだ急上昇データはないよ。次の観測を待ってね📡</p></div></section>
-      <section id="weeklyGenreWatch" class="weekly-genre-watch" aria-labelledby="weeklyGenreHeading">
-        <div class="genre-watch-head"><div><div class="genre-watch-title"><h3 id="weeklyGenreHeading">📊 WEEKLY GENRE WATCH</h3><b id="weeklyGenreStatus" class="weekly-status partial" hidden>PARTIAL DATA</b></div><p>今週のAPIランキング観測傾向</p></div></div>
-        <p id="weeklyGenrePartial" class="genre-watch-partial" hidden>今週途中の暫定集計</p>
-        <div id="weeklyGenreContent"><p class="genre-watch-empty">まだ週次データがないよ。<br>観測データが溜まるのを待ってね📡</p></div>
-        <button id="weeklyGenreDetailsButton" class="genre-watch-details-button" type="button" aria-expanded="false" hidden>DETAILS</button>
-        <div id="weeklyGenreDetails" class="genre-watch-details" hidden>
-          <div class="genre-watch-detail-genres"><h4>🏷 TOP GENRES #4–#10</h4><div id="weeklyGenreDetailList" class="genre-watch-list detail-list"></div></div>
-          <div class="genre-watch-detail-columns"><div><h4>💴 GENRE PRICE MEDIAN</h4><div id="weeklyGenrePrices"></div></div><div><h4>METADATA COVERAGE</h4><div id="weeklyGenreCoverage"></div></div></div>
-          <div class="genre-watch-time"><span id="weeklyGenrePeriod"></span><small id="weeklyGenreUpdated"></small></div>
-          <p id="weeklyGenreMethodology" class="genre-watch-methodology">※RankIdleが保存したFANZA APIランキング観測データによる集計です。<br>販売数・売上を示すものではありません。</p>
-        </div>
-      </section>
-      <div id="apiFilters" class="api-filter-groups"><div class="filter-group"><span>STATUS</span><div class="ranking-filters" aria-label="APIランキングステータスフィルター"><button type="button" data-api-filter="all" class="active">ALL</button><button type="button" data-api-filter="up">UP</button><button type="button" data-api-filter="new">NEW</button><button type="button" data-api-filter="momentum">MOMENTUM</button><button type="button" data-api-filter="sale">SALE</button></div></div><div class="filter-group"><span>PRICE</span><div class="ranking-filters price-filters" aria-label="APIランキング価格帯フィルター"><button type="button" data-api-price-filter="all" class="active">ALL</button><button type="button" data-api-price-filter="under1000">～999円</button><button type="button" data-api-price-filter="1000to1999">1,000～1,999円</button><button type="button" data-api-price-filter="2000to2999">2,000～2,999円</button><button type="button" data-api-price-filter="3000plus">3,000円～</button></div></div><div class="filter-group"><span>GENRE</span><div id="apiGenreFilters" class="ranking-filters genre-filters" aria-label="APIランキングジャンルフィルター"></div></div></div>
-      <div id="dlsiteFilters" class="api-filter-groups" hidden><div class="filter-group"><span>STATUS</span><div class="ranking-filters" aria-label="DLsiteランキングステータスフィルター"><button type="button" data-dlsite-filter="all" class="active">ALL</button><button type="button" data-dlsite-filter="up">UP</button><button type="button" data-dlsite-filter="down">DOWN</button><button type="button" data-dlsite-filter="stay">STAY</button><button type="button" data-dlsite-filter="new">NEW</button><button type="button" data-dlsite-filter="reentry">REENTRY</button></div></div><div class="filter-group"><span>PRICE</span><div class="ranking-filters price-filters"><button type="button" data-dlsite-price="all" class="active">ALL</button><button type="button" data-dlsite-price="under1000">≤999</button><button type="button" data-dlsite-price="1000to1999">1000–1999</button><button type="button" data-dlsite-price="2000to2999">2000–2999</button><button type="button" data-dlsite-price="3000plus">3000+</button></div></div></div>
-      <div id="productList" class="product-list"><p class="empty">データをロード中...</p></div>
-      <button id="rankingMore" class="ranking-more" type="button">もっと見る（21〜100位）</button>
-    </section>
-    <section class="panel game-section"><div class="section-title"><div><p class="eyebrow">LIVE MOMENTUM</p><h2>MARKET SIGNALS</h2></div></div><div id="marketSignals" class="metrics signals"></div></section>
-    <section class="panel game-section sale-watch"><div class="section-title"><div><p class="eyebrow">SALE ITEMS</p><h2>SALE WATCH</h2></div></div><div id="saleMetrics" class="metrics signals"></div><div id="saleList" class="sale-list"><p class="empty">セール情報はまだないよ。</p></div></section>
-    <section class="panel game-section weekly-report"><div class="section-title"><div><p class="eyebrow">CREATOR INSIGHTS / JST</p><h2>WEEKLY TREND REPORT</h2></div><b id="weeklyStatus" class="weekly-status">LOADING</b></div><p id="weeklyPeriod" class="weekly-period"></p><div id="weeklyMetrics" class="metrics signals"></div><div class="weekly-columns"><div><h3>PRICE BUCKETS</h3><div id="weeklyPrices"></div></div><div><h3>TOP10 STAY</h3><ol id="weeklyStays"></ol></div></div><p class="weekly-note">販売数・売上ではなく、保存されたランキングで観測した傾向です。</p></section>
 
     <footer><strong>UNOFFICIAL OBSERVATION TOOL</strong><br>RankIdle is an unofficial observation tool. Ranking observations do not represent sales or views.<br>ランキング観測は販売数・売上・閲覧数を示すものではありません。<br>FANZA商品へのリンクにはアフィリエイトリンクが含まれます（広告）。<p class="follow-links">毎日のランキング速報はBlueskyで配信中📈 <a href="https://bsky.app/profile/doujinrankidle.bsky.social" target="_blank" rel="noopener">Bluesky｜同人ランク観測所｜RankIdle</a> ・ <a href="https://note.com/doujinrankidle" target="_blank" rel="noopener">note｜週次レポート</a></p></footer>
   </main>
