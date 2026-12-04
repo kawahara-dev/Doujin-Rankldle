@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 import math
 import os
+import re
 from datetime import date, datetime
 from typing import Any
 from urllib.error import HTTPError
@@ -162,6 +163,59 @@ def _campaign(item: dict[str, Any]) -> dict[str, str | None] | None:
     return {"title": title, "date_begin": date_begin, "date_end": date_end}
 
 
+SAMPLE_IMAGE_LIMIT = 3
+
+
+def _sample_image_urls(item: dict[str, Any]) -> list[str]:
+    """Return up to 3 DMM ``sampleImageURL`` image URLs, if present.
+
+    The ItemList schema returns ``sampleImageURL`` as
+    ``{"sample_s": {"image": [...]}, "sample_l": {"image": [...]}}``.
+    Small samples are preferred (Bluesky-friendly size, and the DMM
+    affiliate terms explicitly allow sample images (small)); large samples
+    are the fallback when no small ones are returned. A missing,
+    malformed, or empty value means no samples are known (``[]``), never
+    an error -- the same no-op-safe rule as the other optional fields.
+    """
+    value = item.get("sampleImageURL")
+    if not isinstance(value, dict):
+        return []
+    for size in ("sample_s", "sample_l"):
+        block = value.get(size)
+        images = block.get("image") if isinstance(block, dict) else None
+        if not isinstance(images, list):
+            continue
+        cleaned: list[str] = []
+        for image in images:
+            if isinstance(image, str) and image.strip():
+                url = image.strip()
+                if url not in cleaned:
+                    cleaned.append(url)
+            if len(cleaned) >= SAMPLE_IMAGE_LIMIT:
+                break
+        if cleaned:
+            return cleaned
+    return []
+
+
+_CONTENT_TYPE_RE = re.compile(r"/digital/(comic|game|cg)/")
+
+
+def _content_type(image_url: str) -> str | None:
+    """Return the DMM asset-path work type (``comic``/``game``/``cg``).
+
+    The package image URL embeds DMM's own work-type classification
+    (``https://doujin-assets.dmm.co.jp/digital/comic/...``); ``comic`` is
+    the manga category, which is how the manga-sample post picks its work.
+    The segment was verified against the live ranking (known game
+    d_834498 maps to ``game``; manga series map to ``comic``; a CG
+    collection maps to ``cg``). An URL without that segment means the
+    type is unknown (``None``).
+    """
+    match = _CONTENT_TYPE_RE.search(image_url or "")
+    return match.group(1) if match else None
+
+
 def _named(value: Any) -> dict[str, str | None] | None:
     """Keep only a non-empty DMM id/name pair."""
     if not isinstance(value, dict):
@@ -238,6 +292,7 @@ def normalize_items(raw: Any, *, service: str, floor: str) -> list[dict[str, Any
         on_sale = regular_price is not None and regular_price > price
         discount_rate = round((regular_price - price) / regular_price * 100) if on_sale else None
         campaign = _campaign(item)
+        image_url = str(images.get("large") or images.get("list") or images.get("small") or "")
         # A campaign period only bounds a sale when the price is actually
         # discounted; otherwise it is kept in ``campaign`` for reference.
         sale_end_raw = None
@@ -263,7 +318,9 @@ def normalize_items(raw: Any, *, service: str, floor: str) -> list[dict[str, Any
                 "release_date": _release_date(item.get("date")),
                 "url": str(item.get("URL") or ""),
                 "affiliate_url": str(item.get("affiliateURL") or ""),
-                "image_url": str(images.get("large") or images.get("list") or images.get("small") or ""),
+                "image_url": image_url,
+                "sample_image_urls": _sample_image_urls(item),
+                "content_type": _content_type(image_url),
                 "service": service,
                 "floor": floor,
             }

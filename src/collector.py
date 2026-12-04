@@ -88,7 +88,8 @@ def metadata_fingerprint(items):
   circle=item.get('circle') if isinstance(item.get('circle'),dict) else None
   return {'key':stable_key(item),'title':item.get('title'),'price':item.get('price'),'genres':genres,
    'circle':{'id':str(circle.get('id') or ''),'name':str(circle.get('name') or '').strip()} if circle and str(circle.get('name') or '').strip() else None,
-   'release_date':item.get('release_date'),'affiliate_url':item.get('affiliate_url'),'image_url':item.get('image_url')}
+   'release_date':item.get('release_date'),'affiliate_url':item.get('affiliate_url'),'image_url':item.get('image_url'),
+   'sample_image_urls':item.get('sample_image_urls') or [],'content_type':item.get('content_type')}
  encoded=json.dumps([metadata(x) for x in items],ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()
  return hashlib.sha256(encoded).hexdigest()
 def compare_rankings(items,previous,seen=None,streaks=None,ranking_type=None):

@@ -31,8 +31,42 @@ class StubProvider:
 class VerifyDmmApiTests(unittest.TestCase):
     def test_normalization_and_content_id_key(self):
         result = normalize_items([{"content_id": "d_1", "title": "作品", "prices": {"price": "1,200"}, "URL": "normal", "affiliateURL": "affiliate", "imageURL": {"large": "image"}}], service=DOUJIN_SERVICE, floor=DOUJIN_FLOOR)
-        self.assertEqual(result[0], {"rank": 1, "id": "d_1", "key": "d_1", "title": "作品", "price": 1200, "regular_price": None, "discount_rate": None, "on_sale": False, "campaign": None, "sale_end_raw": None, "sale_end": None, "review_count": None, "review_average": None, "genres": [], "circle": None, "release_date": None, "url": "normal", "affiliate_url": "affiliate", "image_url": "image", "service": "doujin", "floor": "digital_doujin"})
+        self.assertEqual(result[0], {"rank": 1, "id": "d_1", "key": "d_1", "title": "作品", "price": 1200, "regular_price": None, "discount_rate": None, "on_sale": False, "campaign": None, "sale_end_raw": None, "sale_end": None, "review_count": None, "review_average": None, "genres": [], "circle": None, "release_date": None, "url": "normal", "affiliate_url": "affiliate", "image_url": "image", "sample_image_urls": [], "content_type": None, "service": "doujin", "floor": "digital_doujin"})
         self.assertEqual(item_key({"content_id": "d_2"}), "d_2")
+
+    def test_sample_image_urls_prefer_small_and_cap_at_three(self):
+        raw = {"content_id": "d_1", "prices": {"price": "1,000"},
+               "sampleImageURL": {"sample_s": {"image": [" s1 ", "s2", "s1", "s3", "s4"]},
+                                  "sample_l": {"image": ["L1", "L2"]}}}
+        item = normalize_items([raw], service=DOUJIN_SERVICE, floor=DOUJIN_FLOOR)[0]
+        self.assertEqual(item["sample_image_urls"], ["s1", "s2", "s3"])
+
+    def test_sample_image_urls_fall_back_to_large_and_missing_is_safe(self):
+        large_only = normalize_items([{"content_id": "a", "prices": {"price": "1,000"},
+                                       "sampleImageURL": {"sample_l": {"image": ["L1", "L2"]}}}], service=DOUJIN_SERVICE, floor=DOUJIN_FLOOR)[0]
+        self.assertEqual(large_only["sample_image_urls"], ["L1", "L2"])
+        missing = normalize_items([{"content_id": "b", "prices": {"price": "1,000"}}], service=DOUJIN_SERVICE, floor=DOUJIN_FLOOR)[0]
+        self.assertEqual(missing["sample_image_urls"], [])
+        malformed = normalize_items([{"content_id": "c", "prices": {"price": "1,000"},
+                                      "sampleImageURL": {"sample_s": {"image": "not-a-list"},
+                                                         "sample_l": {"image": [42, None, "  "]}}}], service=DOUJIN_SERVICE, floor=DOUJIN_FLOOR)[0]
+        self.assertEqual(malformed["sample_image_urls"], [])
+        wrong_type = normalize_items([{"content_id": "d", "prices": {"price": "1,000"},
+                                       "sampleImageURL": "https://example.invalid/s.jpg"}], service=DOUJIN_SERVICE, floor=DOUJIN_FLOOR)[0]
+        self.assertEqual(wrong_type["sample_image_urls"], [])
+
+    def test_content_type_comes_from_image_url_segment(self):
+        cases = [
+            ("https://doujin-assets.dmm.co.jp/digital/comic/d_1/d_1pl.jpg", "comic"),
+            ("https://doujin-assets.dmm.co.jp/digital/game/d_2/d_2pl.jpg", "game"),
+            ("https://doujin-assets.dmm.co.jp/digital/cg/d_3/d_3pl.jpg", "cg"),
+            ("https://example.invalid/other/d_4.jpg", None),
+            ("", None),
+        ]
+        for url, expected in cases:
+            with self.subTest(url=url):
+                item = normalize_items([{"content_id": "d_1", "prices": {"price": "1,000"}, "imageURL": {"large": url}}], service=DOUJIN_SERVICE, floor=DOUJIN_FLOOR)[0]
+                self.assertEqual(item["content_type"], expected)
 
     def test_list_price_marks_sale_and_discount_rate(self):
         raw = {"content_id": "d_1", "title": "作品", "prices": {"price": "2,200", "list_price": "4,400"},
