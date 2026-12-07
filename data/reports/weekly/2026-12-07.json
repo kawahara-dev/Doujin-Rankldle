@@ -1,7 +1,7 @@
 {
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
-  "generated_at": "2026-12-07T17:16:46+09:00",
+  "generated_at": "2026-12-07T23:25:55+09:00",
   "data_status": "PARTIAL",
   "observed_days": 1,
   "expected_days": 1,
@@ -10,24 +10,24 @@
   },
   "ranking_source": "api",
   "market_overview": {
-    "unique_products": 102,
+    "unique_products": 104,
     "top10_unique_products": 10,
-    "new_entries": 5,
+    "new_entries": 4,
     "reentries": 0,
     "cross_trend_events": 0,
     "max_rank_rise_1h": 0,
     "max_rank_rise_24h": 0,
-    "max_rank_rise_api": 11
+    "max_rank_rise_api": 7
   },
   "price_analysis": {
-    "average_price": 1262,
+    "average_price": 1238,
     "median_price": 990,
     "top10_average_price": 2032,
     "top10_median_price": 1474,
     "price_buckets": [
       {
         "label": "〜499円",
-        "count": 13,
+        "count": 15,
         "top10_count": 0
       },
       {
@@ -53,43 +53,43 @@
     ]
   },
   "sale_analysis": {
-    "sale_product_count": 91,
+    "sale_product_count": 93,
     "sale_share": 89,
     "top10_sale_count": 8,
     "top10_sale_share": 80,
-    "average_discount_rate": 42,
+    "average_discount_rate": 43,
     "max_discount_rate": 99,
     "discount_buckets": {
       "under_20": 12,
       "20_29": 10,
       "30_49": 17,
-      "50_plus": 52
+      "50_plus": 54
     }
   },
   "top_genres": [
     {
       "name": "中出し",
-      "observed_products": 78,
+      "observed_products": 79,
       "top10_products": 9
     },
     {
       "name": "巨乳",
-      "observed_products": 77,
+      "observed_products": 79,
       "top10_products": 9
     },
     {
       "name": "おっぱい",
-      "observed_products": 68,
+      "observed_products": 69,
       "top10_products": 5
     },
     {
       "name": "フェラ",
-      "observed_products": 56,
+      "observed_products": 57,
       "top10_products": 6
     },
     {
       "name": "パイズリ",
-      "observed_products": 39,
+      "observed_products": 40,
       "top10_products": 3
     },
     {
@@ -99,7 +99,7 @@
     },
     {
       "name": "制服",
-      "observed_products": 27,
+      "observed_products": 28,
       "top10_products": 3
     },
     {
@@ -180,6 +180,16 @@
       "flagship_best_rank": 6
     },
     {
+      "name": "COMICアイル",
+      "observed_products": 1,
+      "top10_products": 1,
+      "total_appearances": 4,
+      "best_rank": 7,
+      "top10_appearances": 4,
+      "flagship_title": "【総集編1〜3巻】異世界で最弱スキルしかもらえなかった俺、SSSレアカードを手に入れたのでセックス王を目指すことにする。",
+      "flagship_best_rank": 7
+    },
+    {
       "name": "ちゃえ",
       "observed_products": 1,
       "top10_products": 1,
@@ -188,16 +198,6 @@
       "top10_appearances": 4,
       "flagship_title": "だっさwお前まだ誰ともえっち実習ヤレてねぇのかよwしょーがねぇなァ",
       "flagship_best_rank": 7
-    },
-    {
-      "name": "COMICアイル",
-      "observed_products": 1,
-      "top10_products": 1,
-      "total_appearances": 4,
-      "best_rank": 8,
-      "top10_appearances": 4,
-      "flagship_title": "【総集編1〜3巻】異世界で最弱スキルしかもらえなかった俺、SSSレアカードを手に入れたのでセックス王を目指すことにする。",
-      "flagship_best_rank": 8
     },
     {
       "name": "太郎プロジェクト",
@@ -226,28 +226,28 @@
   "genre_price_summary": [
     {
       "name": "中出し",
-      "product_count": 78,
+      "product_count": 79,
       "median_price": 990
     },
     {
       "name": "巨乳",
-      "product_count": 77,
+      "product_count": 79,
       "median_price": 990
     },
     {
       "name": "おっぱい",
-      "product_count": 68,
+      "product_count": 69,
       "median_price": 990
     },
     {
       "name": "フェラ",
-      "product_count": 56,
-      "median_price": 1034
+      "product_count": 57,
+      "median_price": 990
     },
     {
       "name": "パイズリ",
-      "product_count": 39,
-      "median_price": 1386
+      "product_count": 40,
+      "median_price": 1380
     },
     {
       "name": "寝取り・寝取られ・NTR",
@@ -256,8 +256,8 @@
     },
     {
       "name": "制服",
-      "product_count": 27,
-      "median_price": 924
+      "product_count": 28,
+      "median_price": 917
     },
     {
       "name": "処女",
@@ -279,41 +279,23 @@
     "snapshots_with_circle": 4,
     "total_snapshots": 4,
     "coverage_share": 100,
-    "first_circle_snapshot": "2026-12-07T06:06:50+09:00"
+    "first_circle_snapshot": "2026-12-07T10:26:11+09:00"
   },
   "metadata_coverage": {
-    "genre": 102,
-    "meaningful_genre": 102,
-    "circle": 102,
-    "release_date": 102,
-    "total_products": 102
+    "genre": 104,
+    "meaningful_genre": 104,
+    "circle": 104,
+    "release_date": 104,
+    "total_products": 104
   },
   "ranking_behavior": {
-    "top10_entry_events": 1,
-    "large_rise_5_plus": 11,
-    "large_rise_10_plus": 2,
-    "new_entry_events": 5,
+    "top10_entry_events": 0,
+    "large_rise_5_plus": 8,
+    "large_rise_10_plus": 0,
+    "new_entry_events": 4,
     "reentry_events": 0
   },
   "biggest_movers": [
-    {
-      "id": "d_858858",
-      "title": "EroTok〜フォローしたら全部見せてくれた〜",
-      "ranking_type": "api",
-      "rank_change": 11,
-      "current_rank": 70,
-      "trend_score": 40,
-      "observed_at": "2026-12-07T06:06:50+09:00"
-    },
-    {
-      "id": "d_544599",
-      "title": "めんどくさい巨乳姉妹をセフレにした件",
-      "ranking_type": "api",
-      "rank_change": 11,
-      "current_rank": 81,
-      "trend_score": 50,
-      "observed_at": "2026-12-07T06:06:50+09:00"
-    },
     {
       "id": "d_862050",
       "title": "家庭的な母親とAV男優希望の息子が",
@@ -324,67 +306,85 @@
       "observed_at": "2026-12-07T15:25:34+09:00"
     },
     {
-      "id": "d_705888",
-      "title": "「お前がフった陰キャ女、今じゃフォロワー100万人超えの爆乳グラビアアイドルだぞ？w」3 ―彼女のいる俺をむちむち爆乳ボディで誘惑してきて逆NTR―",
+      "id": "d_858858",
+      "title": "EroTok〜フォローしたら全部見せてくれた〜",
       "ranking_type": "api",
       "rank_change": 6,
-      "current_rank": 77,
+      "current_rank": 64,
       "trend_score": 30,
-      "observed_at": "2026-12-07T06:06:50+09:00"
-    },
-    {
-      "id": "d_824387",
-      "title": "僕の事…戻れなくしてよ",
-      "ranking_type": "api",
-      "rank_change": 6,
-      "current_rank": 79,
-      "trend_score": 30,
-      "observed_at": "2026-12-07T06:06:50+09:00"
-    },
-    {
-      "id": "d_855843",
-      "title": "催●支配された彩南●●全員妊娠",
-      "ranking_type": "api",
-      "rank_change": 6,
-      "current_rank": 90,
-      "trend_score": 20,
-      "observed_at": "2026-12-07T06:06:50+09:00"
-    },
-    {
-      "id": "d_844182",
-      "title": "めんどくさい巨乳姉妹をセフレにした件  総集編",
-      "ranking_type": "api",
-      "rank_change": 5,
-      "current_rank": 47,
-      "trend_score": 30,
-      "observed_at": "2026-12-07T06:06:50+09:00"
+      "observed_at": "2026-12-07T10:26:11+09:00"
     },
     {
       "id": "d_594769",
       "title": "【40作品】デカチンポに即落ちする女達シリーズ総集編",
       "ranking_type": "api",
       "rank_change": 5,
-      "current_rank": 67,
+      "current_rank": 59,
       "trend_score": 30,
-      "observed_at": "2026-12-07T10:26:11+09:00"
+      "observed_at": "2026-12-07T23:25:55+09:00"
     },
     {
-      "id": "d_790691",
-      "title": "【総集編1〜3巻】異世界で最弱スキルしかもらえなかった俺、SSSレアカードを手に入れたのでセックス王を目指すことにする。",
+      "id": "d_844926",
+      "title": "最強女刑事が敵に捕まり堕ちる話  新作＋総集編",
       "ranking_type": "api",
       "rank_change": 4,
-      "current_rank": 8,
-      "trend_score": 30,
-      "observed_at": "2026-12-07T06:06:50+09:00"
-    },
-    {
-      "id": "d_831258",
-      "title": "【フルアニメ×フルボイス】剣道部主将、堕ちる 〜幼馴染が寝取られメス堕ちしていく、15日間の完堕ち性活〜",
-      "ranking_type": "api",
-      "rank_change": 4,
-      "current_rank": 22,
+      "current_rank": 24,
       "trend_score": 10,
-      "observed_at": "2026-12-07T06:06:50+09:00"
+      "observed_at": "2026-12-07T15:25:34+09:00"
+    },
+    {
+      "id": "d_524736",
+      "title": "戦乙女といくさごと！〜戦乙女編〜",
+      "ranking_type": "api",
+      "rank_change": 4,
+      "current_rank": 40,
+      "trend_score": 10,
+      "observed_at": "2026-12-07T23:25:55+09:00"
+    },
+    {
+      "id": "d_544599",
+      "title": "めんどくさい巨乳姉妹をセフレにした件",
+      "ranking_type": "api",
+      "rank_change": 4,
+      "current_rank": 73,
+      "trend_score": 10,
+      "observed_at": "2026-12-07T23:25:55+09:00"
+    },
+    {
+      "id": "d_633399",
+      "title": "黒ギャルメンエス嬢がヤらせてくれる話2",
+      "ranking_type": "api",
+      "rank_change": 4,
+      "current_rank": 83,
+      "trend_score": 10,
+      "observed_at": "2026-12-07T23:25:55+09:00"
+    },
+    {
+      "id": "d_624091",
+      "title": "満員電車でJK2人に逆痴●される話",
+      "ranking_type": "api",
+      "rank_change": 4,
+      "current_rank": 88,
+      "trend_score": 10,
+      "observed_at": "2026-12-07T23:25:55+09:00"
+    },
+    {
+      "id": "d_713409",
+      "title": "紫のショウメイ〜黒い夢中〜",
+      "ranking_type": "api",
+      "rank_change": 4,
+      "current_rank": 90,
+      "trend_score": 10,
+      "observed_at": "2026-12-07T23:25:55+09:00"
+    },
+    {
+      "id": "d_860288",
+      "title": "大手芸能プロダクション社長に転生したおじさん、 アイドルや美女社員たちから枕営業持ちかけられて中出しセックスしまくる2",
+      "ranking_type": "api",
+      "rank_change": 4,
+      "current_rank": 96,
+      "trend_score": 10,
+      "observed_at": "2026-12-07T23:25:55+09:00"
     }
   ],
   "stability_analysis": {
@@ -451,7 +451,7 @@
         "total_snapshots": 4,
         "observation_rate": 100,
         "best_rank": 7,
-        "latest_rank": 7
+        "latest_rank": 8
       },
       {
         "id": "d_790691",
@@ -459,8 +459,8 @@
         "top10_snapshots": 4,
         "total_snapshots": 4,
         "observation_rate": 100,
-        "best_rank": 8,
-        "latest_rank": 8
+        "best_rank": 7,
+        "latest_rank": 7
       },
       {
         "id": "d_712459",
@@ -469,7 +469,7 @@
         "total_snapshots": 4,
         "observation_rate": 100,
         "best_rank": 9,
-        "latest_rank": 10
+        "latest_rank": 9
       },
       {
         "id": "d_850147",
@@ -478,36 +478,10 @@
         "total_snapshots": 4,
         "observation_rate": 100,
         "best_rank": 9,
-        "latest_rank": 9
+        "latest_rank": 10
       }
     ],
     "rise_persistence": [
-      {
-        "id": "d_858858",
-        "title": "EroTok〜フォローしたら全部見せてくれた〜",
-        "ranking_type": "api",
-        "rank_change": 11,
-        "peak_rank": 70,
-        "peak_observed_at": "2026-12-07T06:06:50+09:00",
-        "latest_rank": 58,
-        "latest_observed_at": "2026-12-07T17:16:46+09:00",
-        "rank_after_rise": -12,
-        "persistence": "一過性",
-        "trend_score": 40
-      },
-      {
-        "id": "d_544599",
-        "title": "めんどくさい巨乳姉妹をセフレにした件",
-        "ranking_type": "api",
-        "rank_change": 11,
-        "peak_rank": 81,
-        "peak_observed_at": "2026-12-07T06:06:50+09:00",
-        "latest_rank": 77,
-        "latest_observed_at": "2026-12-07T17:16:46+09:00",
-        "rank_after_rise": -4,
-        "persistence": "一過性",
-        "trend_score": 50
-      },
       {
         "id": "d_862050",
         "title": "家庭的な母親とAV男優希望の息子が",
@@ -515,61 +489,22 @@
         "rank_change": 7,
         "peak_rank": 81,
         "peak_observed_at": "2026-12-07T15:25:34+09:00",
-        "latest_rank": 81,
-        "latest_observed_at": "2026-12-07T17:16:46+09:00",
-        "rank_after_rise": 0,
-        "persistence": "一過性",
-        "trend_score": 30
-      },
-      {
-        "id": "d_705888",
-        "title": "「お前がフった陰キャ女、今じゃフォロワー100万人超えの爆乳グラビアアイドルだぞ？w」3 ―彼女のいる俺をむちむち爆乳ボディで誘惑してきて逆NTR―",
-        "ranking_type": "api",
-        "rank_change": 6,
-        "peak_rank": 77,
-        "peak_observed_at": "2026-12-07T06:06:50+09:00",
         "latest_rank": 76,
-        "latest_observed_at": "2026-12-07T17:16:46+09:00",
-        "rank_after_rise": -1,
-        "persistence": "一過性",
-        "trend_score": 30
-      },
-      {
-        "id": "d_824387",
-        "title": "僕の事…戻れなくしてよ",
-        "ranking_type": "api",
-        "rank_change": 6,
-        "peak_rank": 79,
-        "peak_observed_at": "2026-12-07T06:06:50+09:00",
-        "latest_rank": 80,
-        "latest_observed_at": "2026-12-07T17:16:46+09:00",
-        "rank_after_rise": 1,
-        "persistence": "一過性",
-        "trend_score": 30
-      },
-      {
-        "id": "d_855843",
-        "title": "催●支配された彩南●●全員妊娠",
-        "ranking_type": "api",
-        "rank_change": 6,
-        "peak_rank": 90,
-        "peak_observed_at": "2026-12-07T06:06:50+09:00",
-        "latest_rank": 89,
-        "latest_observed_at": "2026-12-07T17:16:46+09:00",
-        "rank_after_rise": -1,
-        "persistence": "一過性",
-        "trend_score": 20
-      },
-      {
-        "id": "d_844182",
-        "title": "めんどくさい巨乳姉妹をセフレにした件  総集編",
-        "ranking_type": "api",
-        "rank_change": 5,
-        "peak_rank": 47,
-        "peak_observed_at": "2026-12-07T06:06:50+09:00",
-        "latest_rank": 42,
-        "latest_observed_at": "2026-12-07T17:16:46+09:00",
+        "latest_observed_at": "2026-12-07T23:25:55+09:00",
         "rank_after_rise": -5,
+        "persistence": "一過性",
+        "trend_score": 30
+      },
+      {
+        "id": "d_858858",
+        "title": "EroTok〜フォローしたら全部見せてくれた〜",
+        "ranking_type": "api",
+        "rank_change": 6,
+        "peak_rank": 64,
+        "peak_observed_at": "2026-12-07T10:26:11+09:00",
+        "latest_rank": 53,
+        "latest_observed_at": "2026-12-07T23:25:55+09:00",
+        "rank_after_rise": -11,
         "persistence": "一過性",
         "trend_score": 30
       },
@@ -578,38 +513,103 @@
         "title": "【40作品】デカチンポに即落ちする女達シリーズ総集編",
         "ranking_type": "api",
         "rank_change": 5,
-        "peak_rank": 67,
-        "peak_observed_at": "2026-12-07T10:26:11+09:00",
-        "latest_rank": 64,
-        "latest_observed_at": "2026-12-07T17:16:46+09:00",
-        "rank_after_rise": -3,
-        "persistence": "一過性",
+        "peak_rank": 59,
+        "peak_observed_at": "2026-12-07T23:25:55+09:00",
+        "latest_rank": 59,
+        "latest_observed_at": "2026-12-07T23:25:55+09:00",
+        "rank_after_rise": 0,
+        "persistence": "判定保留",
         "trend_score": 30
       },
       {
-        "id": "d_790691",
-        "title": "【総集編1〜3巻】異世界で最弱スキルしかもらえなかった俺、SSSレアカードを手に入れたのでセックス王を目指すことにする。",
+        "id": "d_844926",
+        "title": "最強女刑事が敵に捕まり堕ちる話  新作＋総集編",
         "ranking_type": "api",
         "rank_change": 4,
-        "peak_rank": 8,
-        "peak_observed_at": "2026-12-07T06:06:50+09:00",
-        "latest_rank": 8,
-        "latest_observed_at": "2026-12-07T17:16:46+09:00",
-        "rank_after_rise": 0,
-        "persistence": "持続",
-        "trend_score": 30
-      },
-      {
-        "id": "d_831258",
-        "title": "【フルアニメ×フルボイス】剣道部主将、堕ちる 〜幼馴染が寝取られメス堕ちしていく、15日間の完堕ち性活〜",
-        "ranking_type": "api",
-        "rank_change": 4,
-        "peak_rank": 22,
-        "peak_observed_at": "2026-12-07T06:06:50+09:00",
-        "latest_rank": 22,
-        "latest_observed_at": "2026-12-07T17:16:46+09:00",
+        "peak_rank": 24,
+        "peak_observed_at": "2026-12-07T15:25:34+09:00",
+        "latest_rank": 24,
+        "latest_observed_at": "2026-12-07T23:25:55+09:00",
         "rank_after_rise": 0,
         "persistence": "一過性",
+        "trend_score": 10
+      },
+      {
+        "id": "d_524736",
+        "title": "戦乙女といくさごと！〜戦乙女編〜",
+        "ranking_type": "api",
+        "rank_change": 4,
+        "peak_rank": 40,
+        "peak_observed_at": "2026-12-07T23:25:55+09:00",
+        "latest_rank": 40,
+        "latest_observed_at": "2026-12-07T23:25:55+09:00",
+        "rank_after_rise": 0,
+        "persistence": "判定保留",
+        "trend_score": 10
+      },
+      {
+        "id": "d_544599",
+        "title": "めんどくさい巨乳姉妹をセフレにした件",
+        "ranking_type": "api",
+        "rank_change": 4,
+        "peak_rank": 73,
+        "peak_observed_at": "2026-12-07T23:25:55+09:00",
+        "latest_rank": 73,
+        "latest_observed_at": "2026-12-07T23:25:55+09:00",
+        "rank_after_rise": 0,
+        "persistence": "判定保留",
+        "trend_score": 10
+      },
+      {
+        "id": "d_633399",
+        "title": "黒ギャルメンエス嬢がヤらせてくれる話2",
+        "ranking_type": "api",
+        "rank_change": 4,
+        "peak_rank": 83,
+        "peak_observed_at": "2026-12-07T23:25:55+09:00",
+        "latest_rank": 83,
+        "latest_observed_at": "2026-12-07T23:25:55+09:00",
+        "rank_after_rise": 0,
+        "persistence": "判定保留",
+        "trend_score": 10
+      },
+      {
+        "id": "d_624091",
+        "title": "満員電車でJK2人に逆痴●される話",
+        "ranking_type": "api",
+        "rank_change": 4,
+        "peak_rank": 88,
+        "peak_observed_at": "2026-12-07T23:25:55+09:00",
+        "latest_rank": 88,
+        "latest_observed_at": "2026-12-07T23:25:55+09:00",
+        "rank_after_rise": 0,
+        "persistence": "判定保留",
+        "trend_score": 10
+      },
+      {
+        "id": "d_713409",
+        "title": "紫のショウメイ〜黒い夢中〜",
+        "ranking_type": "api",
+        "rank_change": 4,
+        "peak_rank": 90,
+        "peak_observed_at": "2026-12-07T23:25:55+09:00",
+        "latest_rank": 90,
+        "latest_observed_at": "2026-12-07T23:25:55+09:00",
+        "rank_after_rise": 0,
+        "persistence": "判定保留",
+        "trend_score": 10
+      },
+      {
+        "id": "d_860288",
+        "title": "大手芸能プロダクション社長に転生したおじさん、 アイドルや美女社員たちから枕営業持ちかけられて中出しセックスしまくる2",
+        "ranking_type": "api",
+        "rank_change": 4,
+        "peak_rank": 96,
+        "peak_observed_at": "2026-12-07T23:25:55+09:00",
+        "latest_rank": 96,
+        "latest_observed_at": "2026-12-07T23:25:55+09:00",
+        "rank_after_rise": 0,
+        "persistence": "判定保留",
         "trend_score": 10
       }
     ]
@@ -618,28 +618,28 @@
     "by_genre": [
       {
         "name": "中出し",
-        "product_count": 78,
-        "average_rank": 50,
+        "product_count": 79,
+        "average_rank": 51,
         "median_rank": 48,
         "top10_products": 9,
-        "top10_share": 12,
-        "rise_rate": 26,
+        "top10_share": 11,
+        "rise_rate": 27,
         "average_rank_change": 0
       },
       {
         "name": "巨乳",
-        "product_count": 77,
-        "average_rank": 50,
-        "median_rank": 47,
+        "product_count": 79,
+        "average_rank": 51,
+        "median_rank": 48,
         "top10_products": 9,
-        "top10_share": 12,
+        "top10_share": 11,
         "rise_rate": 29,
         "average_rank_change": 0
       },
       {
         "name": "おっぱい",
-        "product_count": 68,
-        "average_rank": 53,
+        "product_count": 69,
+        "average_rank": 54,
         "median_rank": 56,
         "top10_products": 5,
         "top10_share": 7,
@@ -648,49 +648,49 @@
       },
       {
         "name": "フェラ",
-        "product_count": 56,
-        "average_rank": 47,
-        "median_rank": 44,
+        "product_count": 57,
+        "average_rank": 48,
+        "median_rank": 45,
         "top10_products": 6,
         "top10_share": 11,
-        "rise_rate": 26,
+        "rise_rate": 27,
         "average_rank_change": 0
       },
       {
         "name": "パイズリ",
-        "product_count": 39,
-        "average_rank": 50,
-        "median_rank": 49,
+        "product_count": 40,
+        "average_rank": 51,
+        "median_rank": 51,
         "top10_products": 3,
         "top10_share": 8,
-        "rise_rate": 28,
+        "rise_rate": 30,
         "average_rank_change": 0
       },
       {
         "name": "寝取り・寝取られ・NTR",
         "product_count": 29,
         "average_rank": 48,
-        "median_rank": 45,
+        "median_rank": 44,
         "top10_products": 3,
         "top10_share": 10,
-        "rise_rate": 24,
+        "rise_rate": 23,
         "average_rank_change": 0
       },
       {
         "name": "制服",
-        "product_count": 27,
-        "average_rank": 55,
-        "median_rank": 59,
+        "product_count": 28,
+        "average_rank": 57,
+        "median_rank": 62,
         "top10_products": 3,
         "top10_share": 11,
-        "rise_rate": 20,
+        "rise_rate": 19,
         "average_rank_change": 0
       },
       {
         "name": "処女",
         "product_count": 21,
-        "average_rank": 57,
-        "median_rank": 61,
+        "average_rank": 58,
+        "median_rank": 63,
         "top10_products": 1,
         "top10_share": 5,
         "rise_rate": 26,
@@ -703,7 +703,7 @@
         "median_rank": 43,
         "top10_products": 1,
         "top10_share": 5,
-        "rise_rate": 24,
+        "rise_rate": 29,
         "average_rank_change": 0
       },
       {
@@ -713,18 +713,18 @@
         "median_rank": 38,
         "top10_products": 2,
         "top10_share": 11,
-        "rise_rate": 25,
+        "rise_rate": 28,
         "average_rank_change": 0
       }
     ],
     "by_price_bucket": [
       {
         "label": "〜499円",
-        "product_count": 13,
+        "product_count": 15,
         "top10_count": 0,
         "top10_share": 0,
         "top10_retention_rate": 0,
-        "average_rank": 74
+        "average_rank": 76
       },
       {
         "label": "500〜999円",
@@ -740,7 +740,7 @@
         "top10_count": 2,
         "top10_share": 6,
         "top10_retention_rate": 6,
-        "average_rank": 46
+        "average_rank": 45
       },
       {
         "label": "2000〜2999円",
@@ -748,7 +748,7 @@
         "top10_count": 3,
         "top10_share": 27,
         "top10_retention_rate": 27,
-        "average_rank": 34
+        "average_rank": 35
       },
       {
         "label": "3000円〜",
@@ -812,7 +812,7 @@
         "launch_type": "判定保留",
         "first_rank": 11,
         "best_rank": 11,
-        "latest_rank": 12,
+        "latest_rank": 14,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 4
@@ -823,8 +823,8 @@
         "release_date": "2026-12-04",
         "launch_type": "判定保留",
         "first_rank": 14,
-        "best_rank": 13,
-        "latest_rank": 13,
+        "best_rank": 11,
+        "latest_rank": 11,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 4
@@ -847,8 +847,8 @@
         "release_date": "2026-12-01",
         "launch_type": "判定保留",
         "first_rank": 22,
-        "best_rank": 22,
-        "latest_rank": 22,
+        "best_rank": 21,
+        "latest_rank": 21,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 4
@@ -870,7 +870,7 @@
         "title": "最強女刑事が敵に捕まり堕ちる話  新作＋総集編",
         "release_date": "2026-12-04",
         "launch_type": "判定保留",
-        "first_rank": 29,
+        "first_rank": 28,
         "best_rank": 24,
         "latest_rank": 24,
         "days_to_top10": null,
@@ -882,9 +882,9 @@
         "title": "私立パコハメ学園  〜学園でエッチしまくるハナシ〜",
         "release_date": "2026-12-06",
         "launch_type": "判定保留",
-        "first_rank": 35,
-        "best_rank": 32,
-        "latest_rank": 32,
+        "first_rank": 33,
+        "best_rank": 31,
+        "latest_rank": 31,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 4
@@ -894,7 +894,7 @@
         "title": "配信で稼ぎたい塩ギャルと陰キャの俺3",
         "release_date": "2026-12-05",
         "launch_type": "判定保留",
-        "first_rank": 37,
+        "first_rank": 36,
         "best_rank": 36,
         "latest_rank": 36,
         "days_to_top10": null,
@@ -908,6 +908,18 @@
         "launch_type": "判定保留",
         "first_rank": 38,
         "best_rank": 38,
+        "latest_rank": 46,
+        "days_to_top10": null,
+        "top10_snapshots": 0,
+        "total_snapshots": 4
+      },
+      {
+        "id": "d_844182",
+        "title": "めんどくさい巨乳姉妹をセフレにした件  総集編",
+        "release_date": "2026-12-05",
+        "launch_type": "判定保留",
+        "first_rank": 44,
+        "best_rank": 39,
         "latest_rank": 39,
         "days_to_top10": null,
         "top10_snapshots": 0,
@@ -926,25 +938,13 @@
         "total_snapshots": 4
       },
       {
-        "id": "d_844182",
-        "title": "めんどくさい巨乳姉妹をセフレにした件  総集編",
-        "release_date": "2026-12-05",
-        "launch_type": "判定保留",
-        "first_rank": 47,
-        "best_rank": 42,
-        "latest_rank": 42,
-        "days_to_top10": null,
-        "top10_snapshots": 0,
-        "total_snapshots": 4
-      },
-      {
         "id": "d_847770",
         "title": "君はコレから僕の家畜2",
         "release_date": "2026-12-02",
         "launch_type": "判定保留",
         "first_rank": 49,
-        "best_rank": 48,
-        "latest_rank": 48,
+        "best_rank": 45,
+        "latest_rank": 45,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 4
@@ -954,7 +954,7 @@
         "title": "おじキラーギャル（強め）朝まで生イキ敗北。",
         "release_date": "2026-12-04",
         "launch_type": "判定保留",
-        "first_rank": 51,
+        "first_rank": 50,
         "best_rank": 50,
         "latest_rank": 50,
         "days_to_top10": null,
@@ -966,9 +966,9 @@
         "title": "EroTok〜フォローしたら全部見せてくれた〜",
         "release_date": "2026-12-01",
         "launch_type": "判定保留",
-        "first_rank": 70,
-        "best_rank": 58,
-        "latest_rank": 58,
+        "first_rank": 64,
+        "best_rank": 53,
+        "latest_rank": 53,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 4
@@ -978,9 +978,9 @@
         "title": "同級生風俗3",
         "release_date": "2026-12-01",
         "launch_type": "判定保留",
-        "first_rank": 62,
+        "first_rank": 61,
         "best_rank": 61,
-        "latest_rank": 61,
+        "latest_rank": 63,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 4
@@ -990,9 +990,21 @@
         "title": "【同人誌2冊セット】『魔王があらわれた！』/『発情期につき、ご注意ください。』",
         "release_date": "2026-12-02",
         "launch_type": "判定保留",
-        "first_rank": 64,
-        "best_rank": 63,
-        "latest_rank": 63,
+        "first_rank": 63,
+        "best_rank": 61,
+        "latest_rank": 61,
+        "days_to_top10": null,
+        "top10_snapshots": 0,
+        "total_snapshots": 4
+      },
+      {
+        "id": "d_862050",
+        "title": "家庭的な母親とAV男優希望の息子が",
+        "release_date": "2026-12-06",
+        "launch_type": "判定保留",
+        "first_rank": 88,
+        "best_rank": 76,
+        "latest_rank": 76,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 4
@@ -1004,7 +1016,7 @@
         "launch_type": "判定保留",
         "first_rank": 78,
         "best_rank": 78,
-        "latest_rank": 79,
+        "latest_rank": 81,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 4
@@ -1016,19 +1028,7 @@
         "launch_type": "判定保留",
         "first_rank": 79,
         "best_rank": 79,
-        "latest_rank": 80,
-        "days_to_top10": null,
-        "top10_snapshots": 0,
-        "total_snapshots": 4
-      },
-      {
-        "id": "d_862050",
-        "title": "家庭的な母親とAV男優希望の息子が",
-        "release_date": "2026-12-06",
-        "launch_type": "判定保留",
-        "first_rank": 95,
-        "best_rank": 81,
-        "latest_rank": 81,
+        "latest_rank": 79,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 4
@@ -1038,9 +1038,9 @@
         "title": "乳圧MAX！！ 爆乳専門芸能事務所 爆乳プロ【レビュー特典あり】",
         "release_date": "2026-12-02",
         "launch_type": "判定保留",
-        "first_rank": 84,
-        "best_rank": 82,
-        "latest_rank": 82,
+        "first_rank": 82,
+        "best_rank": 80,
+        "latest_rank": 80,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 4
@@ -1050,9 +1050,9 @@
         "title": "ナンパマスター3〜151人のナンパ図鑑完成を目指せ！！〜豪華客船＆無人島編 透視メガネで丸見えSP【いきなり極限リーチ！！ 即興奮！！脳汁ドバドバナンパゲーム！！】",
         "release_date": "2026-12-04",
         "launch_type": "判定保留",
-        "first_rank": 87,
-        "best_rank": 86,
-        "latest_rank": 86,
+        "first_rank": 86,
+        "best_rank": 84,
+        "latest_rank": 84,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 4
@@ -1063,8 +1063,8 @@
         "release_date": "2026-12-02",
         "launch_type": "判定保留",
         "first_rank": 90,
-        "best_rank": 89,
-        "latest_rank": 89,
+        "best_rank": 87,
+        "latest_rank": 87,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 4
@@ -1075,77 +1075,77 @@
         "release_date": "2026-12-05",
         "launch_type": "判定保留",
         "first_rank": 100,
-        "best_rank": 100,
-        "latest_rank": 100,
+        "best_rank": 96,
+        "latest_rank": 96,
         "days_to_top10": null,
         "top10_snapshots": 0,
-        "total_snapshots": 2
+        "total_snapshots": 3
       }
     ]
   },
   "dlsite_analysis": {
-    "snapshot_count": 3,
-    "unique_products": 21,
+    "snapshot_count": 5,
+    "unique_products": 23,
     "top10_stays": [
       {
         "id": "RJ01339608",
         "title": "修道女ソフィーと魔女の呪い",
-        "top10_snapshots": 3,
-        "observation_rate": 100
-      },
-      {
-        "id": "RJ01473408",
-        "title": "できる後輩アオイちゃん！ ～二人ぐらし始まっちゃいました～",
-        "top10_snapshots": 3,
+        "top10_snapshots": 5,
         "observation_rate": 100
       },
       {
         "id": "RJ01499436",
         "title": "淫呪の迷宮 ～ミラと遊蕩の主～",
-        "top10_snapshots": 3,
+        "top10_snapshots": 5,
         "observation_rate": 100
       },
       {
         "id": "RJ01636910",
         "title": "ルナと色欲の孤島",
-        "top10_snapshots": 3,
+        "top10_snapshots": 5,
         "observation_rate": 100
       },
       {
         "id": "RJ01704529",
         "title": "クロネのとなり～あなたと暮らす魔女見習い～",
-        "top10_snapshots": 3,
+        "top10_snapshots": 5,
         "observation_rate": 100
       },
       {
         "id": "RJ01735542",
         "title": "【献身支配ASMR】罪を舐めて、光を装う。【CV.羊宮妃那】",
-        "top10_snapshots": 3,
+        "top10_snapshots": 5,
         "observation_rate": 100
       },
       {
         "id": "RJ01738837",
         "title": "69番通路",
-        "top10_snapshots": 3,
+        "top10_snapshots": 5,
         "observation_rate": 100
       },
       {
         "id": "RJ01751033",
         "title": "【15時間】『裏坂ひくめ』の\"ガチ実演\"オナニー録～2025【支援サイトまとめ】",
-        "top10_snapshots": 3,
+        "top10_snapshots": 5,
         "observation_rate": 100
       },
       {
         "id": "RJ01761034",
         "title": "修道女ソフィーと魔女の呪い - Append -",
-        "top10_snapshots": 3,
+        "top10_snapshots": 5,
         "observation_rate": 100
       },
       {
-        "id": "RJ01644040",
-        "title": "天使の早漏治療クリニック",
-        "top10_snapshots": 1,
-        "observation_rate": 33
+        "id": "RJ01473408",
+        "title": "できる後輩アオイちゃん！ ～二人ぐらし始まっちゃいました～",
+        "top10_snapshots": 4,
+        "observation_rate": 80
+      },
+      {
+        "id": "RJ01751739",
+        "title": "淫祠屋敷 ~艶なる祟りの供物~",
+        "top10_snapshots": 3,
+        "observation_rate": 60
       }
     ],
     "biggest_movers": [
@@ -1177,6 +1177,15 @@
         "observed_at": "2026-12-07T10:26:30+09:00"
       },
       {
+        "id": "RJ01784736",
+        "title": "【13時間ASMR】寝台特急スターライトジャーニー【耳かき(竹・チタン・鼓膜刺激)/耳マッサージ/シャンプー/カクテル/肩叩き/ヘッドマッサージ/声:丹下桜・こりす】",
+        "ranking_type": "dlsite",
+        "rank_change": 2,
+        "current_rank": 12,
+        "trend_score": null,
+        "observed_at": "2026-12-07T17:55:45+09:00"
+      },
+      {
         "id": "RJ01738837",
         "title": "69番通路",
         "ranking_type": "dlsite",
@@ -1184,6 +1193,15 @@
         "current_rank": 6,
         "trend_score": null,
         "observed_at": "2026-12-07T16:25:31+09:00"
+      },
+      {
+        "id": "RJ01751033",
+        "title": "【15時間】『裏坂ひくめ』の\"ガチ実演\"オナニー録～2025【支援サイトまとめ】",
+        "ranking_type": "dlsite",
+        "rank_change": 1,
+        "current_rank": 7,
+        "trend_score": null,
+        "observed_at": "2026-12-07T22:26:20+09:00"
       },
       {
         "id": "RJ01473408",
@@ -1213,17 +1231,17 @@
         "observed_at": "2026-12-07T10:26:30+09:00"
       },
       {
-        "id": "RJ01720363",
-        "title": "マナーランド～豚の自由を謳う行進曲～",
+        "id": "RJ01731934",
+        "title": "レス妻 初めての玩具を買う。",
         "ranking_type": "dlsite",
         "rank_change": 1,
-        "current_rank": 17,
+        "current_rank": 15,
         "trend_score": null,
-        "observed_at": "2026-12-07T10:26:30+09:00"
+        "observed_at": "2026-12-07T22:26:20+09:00"
       }
     ],
     "price_analysis": {
-      "average_price": 1890,
+      "average_price": 1889,
       "median_price": 1925,
       "price_buckets": [
         {
@@ -1238,12 +1256,12 @@
         },
         {
           "label": "1000〜1999円",
-          "count": 10,
-          "top10_count": 4
+          "count": 11,
+          "top10_count": 5
         },
         {
           "label": "2000〜2999円",
-          "count": 5,
+          "count": 6,
           "top10_count": 4
         },
         {
@@ -1254,19 +1272,19 @@
       ]
     },
     "new_entries": 2,
-    "reentries": 0
+    "reentries": 2
   },
   "cross_platform": {
     "matched_products": 1,
-    "match_rate": 5,
+    "match_rate": 4,
     "rows": []
   },
   "creator_insights": [
-    "今週の最大上昇はAPIランキングで+11でした。",
+    "今週の最大上昇はAPIランキングで+7でした。",
     "APIランキング上位で10作品を観測しました。",
-    "NEWを5件、REENTRYを0件観測しました。"
+    "NEWを4件、REENTRYを0件観測しました。"
   ],
-  "x_post_text": "📊 今週のFANZA同人トレンド\n\n今週途中の暫定集計だよ〜！\n\n🔥 最大上昇 +11\n🆕 NEW 5件\n🔄 REENTRY 0件\n📡 CROSS 0件\n💸 SALE作品比率 89%\n💰 中央価格 ¥990\n\nNEWを5件、REENTRYを0件観測しました。ちょい注目だね👀\n\n※RankIdle観測データによる集計",
+  "x_post_text": "📊 今週のFANZA同人トレンド\n\n今週途中の暫定集計だよ〜！\n\n🔥 最大上昇 +7\n🆕 NEW 4件\n🔄 REENTRY 0件\n📡 CROSS 0件\n💸 SALE作品比率 89%\n💰 中央価格 ¥990\n\nNEWを4件、REENTRYを0件観測しました。ちょい注目だね👀\n\n※RankIdle観測データによる集計",
   "stable_top10": [
     {
       "id": "d_703543",
