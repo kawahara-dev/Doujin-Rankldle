@@ -144,6 +144,109 @@ function reviewLabel(item) {
   return `レビュー ${reviews}`;
 }
 
+// ==== K1: リンク操作イベント計測（2026-12-09） ====
+// 既存の直リンク（af_id rankidle-990 等）は維持したまま、訪問と作品リンク
+// 操作をダッシュボード側でも記録し、DMM 集計と並べて見るための計測。
+// 設計・前提は workers/events/README.md を参照。特に、ブラウザ側イベント
+// にも欠測・自動操作はあり得るため、DMM 件数との差をそのままボット件数
+// には換算できない（2026-12-05 精査でのチャッピー指摘）。
+// 計測の失敗がリンク遷移や表示を妨げることは絶対にないよう、送信処理は
+// すべて try/catch で隔離し、例外を外へ出さない。
+const MEASUREMENT_ENDPOINT = "https://rankidle-events.kawahara-musiku.workers.dev/event";
+const MEASUREMENT_SECTIONS = new Set(["spotlight", "rising", "ranking", "sale_watch"]);
+const MEASUREMENT_SESSION_KEY = "rankidle-measurement-session";
+let measurementSessionId = null;
+
+function referrerCategory(referrer, ownHost) {
+  if (!referrer) return "direct";
+  let url;
+  try {
+    url = new URL(referrer);
+  } catch (_) {
+    return "unknown";
+  }
+  const host = url.hostname || "";
+  if (host && ownHost && host === ownHost) return "internal";
+  if (host === "bsky.app" || host.endsWith(".bsky.app") || host === "bsky.social" || host.endsWith(".bsky.social")) return "bluesky";
+  if (host === "note.com" || host.endsWith(".note.com")) return "note";
+  if (/(^|\.)google\./.test(host) || host === "www.bing.com" || host === "duckduckgo.com" || /(^|\.)yahoo\./.test(host)) return "search";
+  return "external";
+}
+
+function measurementItemId(item) {
+  const raw = String(item?.key || item?.id || item?.product_id || "").split("?")[0];
+  return /^[A-Za-z0-9_-]{1,64}$/.test(raw) ? raw : null;
+}
+
+function buildMeasurementEvent(kind, fields = {}) {
+  const ref = fields.ref || "unknown";
+  if (kind === "view") return { type: "view", ref };
+  if (kind !== "click") return null;
+  if (!MEASUREMENT_SECTIONS.has(fields.section)) return null;
+  if (!fields.itemId) return null;
+  return {
+    type: "click",
+    item_id: fields.itemId,
+    section: fields.section,
+    store: fields.store === "dlsite" ? "dlsite" : "fanza",
+    ref,
+  };
+}
+
+function measurementSession() {
+  if (measurementSessionId) return measurementSessionId;
+  try {
+    let saved = window.sessionStorage.getItem(MEASUREMENT_SESSION_KEY);
+    if (!saved) {
+      saved = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 12)}`;
+      window.sessionStorage.setItem(MEASUREMENT_SESSION_KEY, saved);
+    }
+    measurementSessionId = saved;
+  } catch (_) {
+    measurementSessionId = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 12)}`;
+  }
+  return measurementSessionId;
+}
+
+function sendMeasurement(event) {
+  if (!event) return;
+  try {
+    const payload = JSON.stringify({ ...event, session: measurementSession() });
+    if (typeof navigator !== "undefined" && typeof navigator.sendBeacon === "function") {
+      const blob = new Blob([payload], { type: "text/plain;charset=UTF-8" });
+      if (navigator.sendBeacon(MEASUREMENT_ENDPOINT, blob)) return;
+    }
+    fetch(MEASUREMENT_ENDPOINT, {
+      method: "POST",
+      body: payload,
+      headers: { "Content-Type": "text/plain;charset=UTF-8" },
+      keepalive: true,
+      mode: "no-cors",
+    }).catch(() => {});
+  } catch (_) {
+    // 計測の失敗は本体の動作に影響させない
+  }
+}
+
+function trackPageView() {
+  try {
+    const ref = referrerCategory(document.referrer, window.location.hostname);
+    sendMeasurement(buildMeasurementEvent("view", { ref }));
+  } catch (_) {}
+}
+
+function trackWorkClick(item, section, isDlsite) {
+  try {
+    const itemId = measurementItemId(item);
+    if (!itemId) return;
+    sendMeasurement(buildMeasurementEvent("click", {
+      itemId,
+      section,
+      store: isDlsite ? "dlsite" : "fanza",
+    }));
+  } catch (_) {}
+}
+
 const DLSITE_TEXT = {
   ja: {
     intro: "DLsite公開ランキングTOP20を定期観測しています。順位変動はRankIdleが前回snapshotとの差から算出しています。",
@@ -297,12 +400,16 @@ function textElement(tag, className, content) {
   return element;
 }
 
-function workLink(item, isDlsite, className, useAffiliate = true) {
+function workLink(item, isDlsite, className, useAffiliate = true, section = null) {
   const link = document.createElement("a");
   link.className = className;
   link.href = (useAffiliate && item.affiliate_url) || item.url;
   link.target = "_blank";
   link.rel = isDlsite && !item.affiliate_url ? "noopener noreferrer" : "noopener noreferrer sponsored";
+  // K1: リンクの見た目・遷移先は変えず、開いた操作だけを計測する
+  if (section && MEASUREMENT_SECTIONS.has(section)) {
+    link.addEventListener("click", () => trackWorkClick(item, section, isDlsite));
+  }
   return link;
 }
 
@@ -335,7 +442,7 @@ function renderSpotlight(items) {
   }
 
   const isDlsite = selectedStore === "dlsite";
-  const link = workLink(item, isDlsite, "spot-title");
+  const link = workLink(item, isDlsite, "spot-title", true, "spotlight");
   link.textContent = workTitle(item, isDlsite);
   const meta = document.createElement("div");
   meta.className = "spot-meta";
@@ -372,7 +479,7 @@ function renderRising(items) {
   }
 
   el("risingList").replaceChildren(...rising.map(item => {
-    const link = workLink(item, isDlsite, "rising-row");
+    const link = workLink(item, isDlsite, "rising-row", true, "rising");
     const change = textElement("strong", "delta", `+${Number(item.rank_change)}`);
     const rank = item.current_rank ?? item.rank;
     const ranks = item.previous_rank == null ? `#${rank}` : `#${item.previous_rank} → #${rank}`;
@@ -401,7 +508,7 @@ function createRankingRow(item, isDlsite) {
   const change = textElement("td", `chg rank-${movement.status}`, "");
   change.append(textElement("span", "movement", movement.label));
   const work = document.createElement("td");
-  const link = workLink(item, isDlsite, "work-title", isDlsite || selectedRanking === "api");
+  const link = workLink(item, isDlsite, "work-title", isDlsite || selectedRanking === "api", "ranking");
   link.textContent = workTitle(item, isDlsite);
   work.append(link);
   const circle = circleName(item);
@@ -558,7 +665,7 @@ function renderSaleWatch(items) {
     return;
   }
   el("saleList").replaceChildren(...chosen.map(item => {
-    const link = workLink(item, false, "sale-row");
+    const link = workLink(item, false, "sale-row", true, "sale_watch");
     link.append(textElement("span", "sale-title", item.title),
       textElement("b", "sale-discount", `${number(item.discount_rate)}% OFF`));
     return link;
@@ -768,3 +875,5 @@ function setOnboardingExpanded(expanded) {
 el("onboardingToggle").addEventListener("click", () => setOnboardingExpanded(!onboardingExpanded));
 el("onboardingClose").addEventListener("click", () => setOnboardingExpanded(false));
 updateCountdown(); setInterval(updateCountdown, 1000); setInterval(loadDashboard, POLL_INTERVAL); loadDashboard();
+// K1: 訪問（ページビュー）はページ読み込み時に1回だけ数える（ポーリングでは数えない）
+trackPageView();
