@@ -2,57 +2,57 @@
   "source": "dlsite",
   "ranking_type": "public_ranking",
   "category": "maniax",
-  "fetched_at": "2026-12-12T18:54:52+09:00",
+  "fetched_at": "2026-12-12T22:25:49+09:00",
   "items": [
     {
       "rank": 1,
-      "product_id": "RJ01739131",
-      "title": "ナツノアト ～年上幼なじみとの田舎暮らし～",
-      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01739131.html",
-      "price": 2079,
-      "previous_rank": 1,
-      "rank_change": 0,
-      "status": "stay"
-    },
-    {
-      "rank": 2,
       "product_id": "RJ01645156",
       "title": "藍華絢濫",
       "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01645156.html",
       "price": 2673,
       "previous_rank": 2,
-      "rank_change": 0,
-      "status": "stay"
+      "rank_change": 1,
+      "status": "up"
+    },
+    {
+      "rank": 2,
+      "product_id": "RJ01739131",
+      "title": "ナツノアト ～年上幼なじみとの田舎暮らし～",
+      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01739131.html",
+      "price": 2079,
+      "previous_rank": 1,
+      "rank_change": -1,
+      "status": "down"
     },
     {
       "rank": 3,
+      "product_id": "RJ01760920",
+      "title": "清掃員伝説EX",
+      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01760920.html",
+      "price": 1782,
+      "previous_rank": 12,
+      "rank_change": 9,
+      "status": "up"
+    },
+    {
+      "rank": 4,
       "product_id": "RJ01764742",
       "title": "GUNZ PROPHET",
       "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01764742.html",
       "price": 1683,
       "previous_rank": 3,
-      "rank_change": 0,
-      "status": "stay"
+      "rank_change": -1,
+      "status": "down"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "product_id": "RJ01788606",
       "title": "【立体怪談会】道草屋-芹9-夏下がりの濃麦茶【ハッカ耳かき】",
       "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01788606.html",
       "price": 880,
       "previous_rank": 4,
-      "rank_change": 0,
-      "status": "stay"
-    },
-    {
-      "rank": 5,
-      "product_id": "RJ01748604",
-      "title": "もみんちゅ！ ～個人マッサージ店はセイコウ中～",
-      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01748604.html",
-      "price": 2970,
-      "previous_rank": 5,
-      "rank_change": 0,
-      "status": "stay"
+      "rank_change": -1,
+      "status": "down"
     },
     {
       "rank": 6,
@@ -60,18 +60,18 @@
       "title": "デスクトップハート ～PCに住んでる、お着替えっちな彼女～",
       "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01732315.html",
       "price": 2673,
-      "previous_rank": 8,
-      "rank_change": 2,
-      "status": "up"
+      "previous_rank": 6,
+      "rank_change": 0,
+      "status": "stay"
     },
     {
       "rank": 7,
-      "product_id": "RJ01753461",
-      "title": "エピックメイデンズ",
-      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01753461.html",
-      "price": 1782,
-      "previous_rank": 6,
-      "rank_change": -1,
+      "product_id": "RJ01748604",
+      "title": "もみんちゅ！ ～個人マッサージ店はセイコウ中～",
+      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01748604.html",
+      "price": 2970,
+      "previous_rank": 5,
+      "rank_change": -2,
       "status": "down"
     },
     {
@@ -80,19 +80,19 @@
       "title": "喫茶グリンド",
       "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01739708.html",
       "price": 2178,
-      "previous_rank": 7,
-      "rank_change": -1,
-      "status": "down"
+      "previous_rank": 8,
+      "rank_change": 0,
+      "status": "stay"
     },
     {
       "rank": 9,
-      "product_id": "RJ01757674",
-      "title": "ショータイム！・ショーダウン - SHOWTIME!SHOWDOWN -",
-      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01757674.html",
-      "price": 1980,
-      "previous_rank": 9,
-      "rank_change": 0,
-      "status": "stay"
+      "product_id": "RJ01753461",
+      "title": "エピックメイデンズ",
+      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01753461.html",
+      "price": 1782,
+      "previous_rank": 7,
+      "rank_change": -2,
+      "status": "down"
     },
     {
       "rank": 10,
@@ -100,79 +100,79 @@
       "title": "Christmas of Succubus -クリスマスオブサキュバス-",
       "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01777938.html",
       "price": 891,
-      "previous_rank": 11,
-      "rank_change": 1,
-      "status": "up"
+      "previous_rank": 10,
+      "rank_change": 0,
+      "status": "stay"
     },
     {
       "rank": 11,
-      "product_id": "RJ01751033",
-      "title": "【15時間】『裏坂ひくめ』の\"ガチ実演\"オナニー録～2025【支援サイトまとめ】",
-      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01751033.html",
-      "price": 5940,
-      "previous_rank": 10,
-      "rank_change": -1,
+      "product_id": "RJ01757674",
+      "title": "ショータイム！・ショーダウン - SHOWTIME!SHOWDOWN -",
+      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01757674.html",
+      "price": 1980,
+      "previous_rank": 9,
+      "rank_change": -2,
       "status": "down"
     },
     {
       "rank": 12,
-      "product_id": "RJ01760920",
-      "title": "清掃員伝説EX",
-      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01760920.html",
-      "price": 1782,
-      "previous_rank": null,
-      "rank_change": null,
-      "status": "new"
-    },
-    {
-      "rank": 13,
       "product_id": "RJ01786223",
       "title": "あなたのチンポへの認識がズレているドスケベアンドロイド達の無慈悲な射精禁止相反囁き責めオナニーコントロール♡♡♡【吐息責め・耳フェラ・シコシコボイス・耳舐め】",
       "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01786223.html",
       "price": 1287,
       "previous_rank": 13,
-      "rank_change": 0,
-      "status": "stay"
+      "rank_change": 1,
+      "status": "up"
     },
     {
-      "rank": 14,
+      "rank": 13,
       "product_id": "RJ01734892",
       "title": "【BSS/下品オホ】最愛の魔族っ子がいじめっ子の女になるまで",
       "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01734892.html",
       "price": 1188,
-      "previous_rank": 12,
-      "rank_change": -2,
-      "status": "down"
-    },
-    {
-      "rank": 15,
-      "product_id": "RJ01704529",
-      "title": "クロネのとなり～あなたと暮らす魔女見習い～",
-      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01704529.html",
-      "price": 2376,
-      "previous_rank": 15,
-      "rank_change": 0,
-      "status": "stay"
-    },
-    {
-      "rank": 16,
-      "product_id": "RJ01499436",
-      "title": "淫呪の迷宮 ～ミラと遊蕩の主～",
-      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01499436.html",
-      "price": 1672,
       "previous_rank": 14,
-      "rank_change": -2,
-      "status": "down"
+      "rank_change": 1,
+      "status": "up"
     },
     {
-      "rank": 17,
+      "rank": 14,
       "product_id": "RJ01787905",
       "title": "【お布団の中で超密着】囁き添い寝イベントの破壊力がヤバすぎた。【生誕祭記念/4時間20分↑】",
       "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01787905.html",
       "price": 990,
       "previous_rank": 17,
-      "rank_change": 0,
-      "status": "stay"
+      "rank_change": 3,
+      "status": "up"
+    },
+    {
+      "rank": 15,
+      "product_id": "RJ01499436",
+      "title": "淫呪の迷宮 ～ミラと遊蕩の主～",
+      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01499436.html",
+      "price": 1672,
+      "previous_rank": 16,
+      "rank_change": 1,
+      "status": "up"
+    },
+    {
+      "rank": 16,
+      "product_id": "RJ01704529",
+      "title": "クロネのとなり～あなたと暮らす魔女見習い～",
+      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01704529.html",
+      "price": 2376,
+      "previous_rank": 15,
+      "rank_change": -1,
+      "status": "down"
+    },
+    {
+      "rank": 17,
+      "product_id": "RJ01751033",
+      "title": "【15時間】『裏坂ひくめ』の\"ガチ実演\"オナニー録～2025【支援サイトまとめ】",
+      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01751033.html",
+      "price": 5940,
+      "previous_rank": 11,
+      "rank_change": -6,
+      "status": "down"
     },
     {
       "rank": 18,
@@ -190,19 +190,19 @@
       "title": "上級サキュバスVtuberのあなたの日常を侵食する洗脳射精管理",
       "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01770008.html",
       "price": 1386,
-      "previous_rank": 16,
-      "rank_change": -3,
-      "status": "down"
+      "previous_rank": 19,
+      "rank_change": 0,
+      "status": "stay"
     },
     {
       "rank": 20,
-      "product_id": "RJ01789570",
-      "title": "【ASMR】人付き合いが苦手な未亡人の雪女さんと…デート後のラブホテルで、限界まで求められるお話【雪乃さんif】",
-      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01789570.html",
-      "price": 1584,
-      "previous_rank": 19,
-      "rank_change": -1,
-      "status": "down"
+      "product_id": "RJ01715593",
+      "title": "低音イケボな強オスふたなりに妻を寝取らせて、夫婦で仲良くザーメンティッシュになる音声♡",
+      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01715593.html",
+      "price": 1386,
+      "previous_rank": null,
+      "rank_change": null,
+      "status": "new"
     }
   ]
 }
