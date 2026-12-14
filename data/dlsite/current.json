@@ -2,7 +2,7 @@
   "source": "dlsite",
   "ranking_type": "public_ranking",
   "category": "maniax",
-  "fetched_at": "2026-12-14T07:14:36+09:00",
+  "fetched_at": "2026-12-14T10:26:07+09:00",
   "items": [
     {
       "rank": 1,
@@ -26,23 +26,23 @@
     },
     {
       "rank": 3,
-      "product_id": "RJ01645156",
-      "title": "藍華絢濫",
-      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01645156.html",
-      "price": 2673,
-      "previous_rank": 3,
-      "rank_change": 0,
-      "status": "stay"
-    },
-    {
-      "rank": 4,
       "product_id": "RJ01732315",
       "title": "デスクトップハート ～PCに住んでる、お着替えっちな彼女～",
       "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01732315.html",
       "price": 2673,
       "previous_rank": 4,
-      "rank_change": 0,
-      "status": "stay"
+      "rank_change": 1,
+      "status": "up"
+    },
+    {
+      "rank": 4,
+      "product_id": "RJ01645156",
+      "title": "藍華絢濫",
+      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01645156.html",
+      "price": 2673,
+      "previous_rank": 3,
+      "rank_change": -1,
+      "status": "down"
     },
     {
       "rank": 5,
@@ -50,9 +50,9 @@
       "title": "GUNZ PROPHET",
       "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01764742.html",
       "price": 1683,
-      "previous_rank": 6,
-      "rank_change": 1,
-      "status": "up"
+      "previous_rank": 5,
+      "rank_change": 0,
+      "status": "stay"
     },
     {
       "rank": 6,
@@ -60,9 +60,9 @@
       "title": "【姉なるもの】姉なるものASMR  蕩けるささやき 夜明けまでお姉ちゃんと【CV:鈴代紗弓】",
       "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01790062.html",
       "price": 1386,
-      "previous_rank": 5,
-      "rank_change": -1,
-      "status": "down"
+      "previous_rank": 6,
+      "rank_change": 0,
+      "status": "stay"
     },
     {
       "rank": 7,
@@ -106,23 +106,23 @@
     },
     {
       "rank": 11,
-      "product_id": "RJ01794717",
-      "title": "天から落ちた死",
-      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01794717.html",
-      "price": 693,
-      "previous_rank": 11,
-      "rank_change": 0,
-      "status": "stay"
-    },
-    {
-      "rank": 12,
       "product_id": "RJ01757674",
       "title": "ショータイム！・ショーダウン - SHOWTIME!SHOWDOWN -",
       "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01757674.html",
       "price": 1980,
       "previous_rank": 12,
-      "rank_change": 0,
-      "status": "stay"
+      "rank_change": 1,
+      "status": "up"
+    },
+    {
+      "rank": 12,
+      "product_id": "RJ01794717",
+      "title": "天から落ちた死",
+      "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01794717.html",
+      "price": 693,
+      "previous_rank": 11,
+      "rank_change": -1,
+      "status": "down"
     },
     {
       "rank": 13,
@@ -140,9 +140,9 @@
       "title": "クロネのとなり～あなたと暮らす魔女見習い～",
       "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01704529.html",
       "price": 2376,
-      "previous_rank": 15,
-      "rank_change": 1,
-      "status": "up"
+      "previous_rank": 14,
+      "rank_change": 0,
+      "status": "stay"
     },
     {
       "rank": 15,
@@ -150,9 +150,9 @@
       "title": "ルナと色欲の孤島",
       "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01636910.html",
       "price": 2024,
-      "previous_rank": 16,
-      "rank_change": 1,
-      "status": "up"
+      "previous_rank": 15,
+      "rank_change": 0,
+      "status": "stay"
     },
     {
       "rank": 16,
@@ -160,9 +160,9 @@
       "title": "【立体怪談会】道草屋-芹9-夏下がりの濃麦茶【ハッカ耳かき】",
       "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ01788606.html",
       "price": 880,
-      "previous_rank": 14,
-      "rank_change": -2,
-      "status": "down"
+      "previous_rank": 16,
+      "rank_change": 0,
+      "status": "stay"
     },
     {
       "rank": 17,
