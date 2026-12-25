@@ -141,7 +141,9 @@ def collect(provider=None, now: datetime | None = None, data_dir: Path = DATA_DI
         status = {"last_run": stamp, "last_success": stamp, "last_error": None,
                   "items": len(raw), "http_status": provider.http_status,
                   "total_successful_snapshots": successful, "duplicate": duplicate,
-                  "warning": "partial ranking (expected 20)" if len(raw) < 20 else None}
+                  "warning": "partial ranking (expected 20)" if len(raw) < 20 else None,
+                  # 回復後も直近の失敗理由は残す（成否の判定には last_success を使う）
+                  "consecutive_failures": 0, "last_failure": status.get("last_failure")}
         atomic_write(status_path, status)
         sync_docs(data_dir, docs_dir)
         print(f"DLsite: {len(raw)} items (duplicate={str(duplicate).lower()})")
@@ -149,10 +151,13 @@ def collect(provider=None, now: datetime | None = None, data_dir: Path = DATA_DI
     except Exception as exc:
         http_status = getattr(exc, "http_status", getattr(provider, "http_status", None))
         failed = {**status, "last_run": stamp, "last_error": str(exc), "http_status": http_status,
-                  "duplicate": False}
+                  "duplicate": False,
+                  "consecutive_failures": int(status.get("consecutive_failures") or 0) + 1,
+                  "last_failure": {"at": stamp, "error": str(exc), "http_status": http_status,
+                                   **getattr(provider, "diagnostics", {})}}
         atomic_write(status_path, failed)
         sync_docs(data_dir, docs_dir)
-        print(f"DLsite collection failed: {exc}")
+        print(f"DLsite collection failed: {failed['last_failure']}")
         return failed
 
 
