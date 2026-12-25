@@ -24,8 +24,11 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Collect one public ranking page
+        id: collect
         run: python -m src.dlsite_collector
+      # 収集に失敗しても理由を書いた status.json を残す。run 自体は failure のまま終わる。
       - name: Commit updated data
+        if: ${{ !cancelled() && (steps.collect.outcome == 'success' || steps.collect.outcome == 'failure') }}
         run: |
           git add data/dlsite docs/data/dlsite
           if git diff --cached --quiet; then
@@ -34,6 +37,10 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: update DLsite ranking snapshot"
+          if [ "${{ steps.collect.outcome }}" = "success" ]; then
+            git commit -m "chore: update DLsite ranking snapshot"
+          else
+            git commit -m "chore: record DLsite ranking failure"
+          fi
           git pull --rebase
           git push
