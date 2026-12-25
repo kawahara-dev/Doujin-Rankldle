@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T10:26:02+09:00",
+  "fetched_at": "2026-12-25T15:03:06+09:00",
   "ranking_type": "api",
   "items": [
     {
@@ -87,11 +87,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 1,
-      "previous_rank": 2,
-      "rank_change": 1,
-      "status": "up",
+      "previous_rank": 1,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 33,
+      "consecutive_appearances": 34,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -188,11 +188,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 2,
-      "previous_rank": 1,
-      "rank_change": -1,
-      "status": "down",
+      "previous_rank": 2,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 65,
+      "consecutive_appearances": 66,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -212,7 +212,7 @@
       "campaign": null,
       "sale_end_raw": null,
       "sale_end": null,
-      "review_count": 370,
+      "review_count": 373,
       "review_average": 4.46,
       "genres": [
         {
@@ -293,7 +293,7 @@
       "rank_change": 0,
       "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 90,
+      "consecutive_appearances": 91,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -390,7 +390,7 @@
       "rank_change": 0,
       "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 83,
+      "consecutive_appearances": 84,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -483,12 +483,12 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 5,
-      "previous_rank": 7,
-      "rank_change": 2,
-      "status": "up",
+      "previous_rank": 5,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 9,
-      "momentum": "UP",
+      "consecutive_appearances": 10,
+      "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
       "hot_sale": true,
@@ -584,7 +584,7 @@
       "rank_change": 0,
       "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 18,
+      "consecutive_appearances": 19,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -681,11 +681,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 7,
-      "previous_rank": 5,
-      "rank_change": -2,
-      "status": "down",
+      "previous_rank": 7,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 69,
+      "consecutive_appearances": 70,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -705,7 +705,7 @@
       "campaign": null,
       "sale_end_raw": null,
       "sale_end": null,
-      "review_count": 3244,
+      "review_count": 3247,
       "review_average": 4.6,
       "genres": [
         {
@@ -786,7 +786,7 @@
       "rank_change": 0,
       "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 147,
+      "consecutive_appearances": 148,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -879,7 +879,7 @@
       "rank_change": 0,
       "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 65,
+      "consecutive_appearances": 66,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -899,7 +899,7 @@
       "campaign": null,
       "sale_end_raw": null,
       "sale_end": null,
-      "review_count": 1815,
+      "review_count": 1826,
       "review_average": 4.68,
       "genres": [
         {
@@ -980,7 +980,7 @@
       "rank_change": 0,
       "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 94,
+      "consecutive_appearances": 95,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -1077,7 +1077,7 @@
       "rank_change": 0,
       "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 23,
+      "consecutive_appearances": 24,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -1170,12 +1170,12 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 12,
-      "previous_rank": 13,
-      "rank_change": 1,
-      "status": "up",
+      "previous_rank": 12,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 23,
-      "momentum": "UP",
+      "consecutive_appearances": 24,
+      "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
       "hot_sale": false,
@@ -1267,11 +1267,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 13,
-      "previous_rank": 12,
-      "rank_change": -1,
-      "status": "down",
+      "previous_rank": 13,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 57,
+      "consecutive_appearances": 58,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -1281,6 +1281,91 @@
     },
     {
       "rank": 14,
+      "id": "d_823484",
+      "key": "d_823484",
+      "title": "メイド教育-没落貴族・瑠璃川椿とメイドたち-",
+      "price": 2024,
+      "regular_price": 2530,
+      "discount_rate": 20,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 4,
+      "review_average": 5.0,
+      "genres": [
+        {
+          "id": "155001",
+          "name": "おさわり"
+        },
+        {
+          "id": "527",
+          "name": "お嬢様・令嬢"
+        },
+        {
+          "id": "160112",
+          "name": "ご奉仕"
+        },
+        {
+          "id": "153012",
+          "name": "デジタルノベル"
+        },
+        {
+          "id": "1008",
+          "name": "メイド"
+        },
+        {
+          "id": "156021",
+          "name": "専売"
+        },
+        {
+          "id": "160146",
+          "name": "快楽堕ち"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        },
+        {
+          "id": "27",
+          "name": "辱め"
+        }
+      ],
+      "circle": {
+        "id": "72460",
+        "name": "きょくちょ局"
+      },
+      "release_date": "2026-12-25",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_823484/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_823484%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_823484/d_823484pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/game/d_823484/d_823484jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_823484/d_823484jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_823484/d_823484jp-003.jpg"
+      ],
+      "content_type": "game",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 14,
+      "previous_rank": 22,
+      "rank_change": 8,
+      "status": "up",
+      "trend_score": 30,
+      "consecutive_appearances": 3,
+      "momentum": "UP",
+      "strong_momentum": true,
+      "sale_events": [],
+      "hot_sale": true,
+      "strong_hot_sale": false,
+      "sale_score": 20
+    },
+    {
+      "rank": 15,
       "id": "d_698295",
       "key": "d_698295",
       "title": "COMICアイル 総集編 vol.3",
@@ -1363,107 +1448,18 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 14,
-      "previous_rank": 15,
-      "rank_change": 1,
-      "status": "up",
+      "current_rank": 15,
+      "previous_rank": 14,
+      "rank_change": -1,
+      "status": "down",
       "trend_score": 10,
-      "consecutive_appearances": 40,
+      "consecutive_appearances": 41,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
       "hot_sale": true,
       "strong_hot_sale": false,
       "sale_score": 25
-    },
-    {
-      "rank": 15,
-      "id": "d_762475",
-      "key": "d_762475",
-      "title": "クール清楚ちゃんは初恋の人と義理の姉弟になってしまった",
-      "price": 1028,
-      "regular_price": 1210,
-      "discount_rate": 15,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 14,
-      "review_average": 5.0,
-      "genres": [
-        {
-          "id": "153003",
-          "name": "おっぱい"
-        },
-        {
-          "id": "5003",
-          "name": "ぶっかけ"
-        },
-        {
-          "id": "160278",
-          "name": "コミケ109（2026冬）"
-        },
-        {
-          "id": "5019",
-          "name": "パイズリ"
-        },
-        {
-          "id": "5002",
-          "name": "フェラ"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "156021",
-          "name": "専売"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "160035",
-          "name": "独占"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        }
-      ],
-      "circle": {
-        "id": "25193",
-        "name": "森宮缶"
-      },
-      "release_date": "2026-12-18",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_762475/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_762475%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_762475/d_762475pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_762475/d_762475jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_762475/d_762475jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_762475/d_762475jp-003.jpg"
-      ],
-      "content_type": "comic",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 15,
-      "previous_rank": 14,
-      "rank_change": -1,
-      "status": "down",
-      "trend_score": 10,
-      "consecutive_appearances": 36,
-      "momentum": "NONE",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": false,
-      "strong_hot_sale": false,
-      "sale_score": 0
     },
     {
       "rank": 16,
@@ -1550,7 +1546,7 @@
       "rank_change": 0,
       "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 36,
+      "consecutive_appearances": 37,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -1570,7 +1566,7 @@
       "campaign": null,
       "sale_end_raw": null,
       "sale_end": null,
-      "review_count": 13,
+      "review_count": 14,
       "review_average": 5.0,
       "genres": [
         {
@@ -1647,7 +1643,7 @@
       "rank_change": 0,
       "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 30,
+      "consecutive_appearances": 31,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -1657,6 +1653,95 @@
     },
     {
       "rank": 18,
+      "id": "d_762475",
+      "key": "d_762475",
+      "title": "クール清楚ちゃんは初恋の人と義理の姉弟になってしまった",
+      "price": 1028,
+      "regular_price": 1210,
+      "discount_rate": 15,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 14,
+      "review_average": 5.0,
+      "genres": [
+        {
+          "id": "153003",
+          "name": "おっぱい"
+        },
+        {
+          "id": "5003",
+          "name": "ぶっかけ"
+        },
+        {
+          "id": "160278",
+          "name": "コミケ109（2026冬）"
+        },
+        {
+          "id": "5019",
+          "name": "パイズリ"
+        },
+        {
+          "id": "5002",
+          "name": "フェラ"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "156021",
+          "name": "専売"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "160035",
+          "name": "独占"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        }
+      ],
+      "circle": {
+        "id": "25193",
+        "name": "森宮缶"
+      },
+      "release_date": "2026-12-18",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_762475/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_762475%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_762475/d_762475pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_762475/d_762475jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_762475/d_762475jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_762475/d_762475jp-003.jpg"
+      ],
+      "content_type": "comic",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 18,
+      "previous_rank": 15,
+      "rank_change": -3,
+      "status": "down",
+      "trend_score": 10,
+      "consecutive_appearances": 37,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": false,
+      "strong_hot_sale": false,
+      "sale_score": 0
+    },
+    {
+      "rank": 19,
       "id": "d_849280",
       "key": "d_849280",
       "title": "強化警察 壱 -警部補 上志波美琴-",
@@ -1743,119 +1828,18 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 18,
-      "previous_rank": 21,
-      "rank_change": 3,
-      "status": "up",
-      "trend_score": 10,
-      "consecutive_appearances": 5,
-      "momentum": "UP",
-      "strong_momentum": true,
-      "sale_events": [],
-      "hot_sale": false,
-      "strong_hot_sale": false,
-      "sale_score": 0
-    },
-    {
-      "rank": 19,
-      "id": "d_834498",
-      "key": "d_834498",
-      "title": "【スマホ対応】AVメーカーをつくろう！ 〜本格AVメーカー経営シミュレーション×体位開発おさわりクリッカーゲーム〜",
-      "price": 1980,
-      "regular_price": 3960,
-      "discount_rate": 50,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 64,
-      "review_average": 4.53,
-      "genres": [
-        {
-          "id": "153003",
-          "name": "おっぱい"
-        },
-        {
-          "id": "153008",
-          "name": "その他ゲーム"
-        },
-        {
-          "id": "5003",
-          "name": "ぶっかけ"
-        },
-        {
-          "id": "5005",
-          "name": "アナル"
-        },
-        {
-          "id": "5019",
-          "name": "パイズリ"
-        },
-        {
-          "id": "5002",
-          "name": "フェラ"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "1039",
-          "name": "人妻・主婦"
-        },
-        {
-          "id": "13",
-          "name": "動画・アニメーション"
-        },
-        {
-          "id": "156021",
-          "name": "専売"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        },
-        {
-          "id": "27",
-          "name": "辱め"
-        }
-      ],
-      "circle": {
-        "id": "223678",
-        "name": "あんまん工房"
-      },
-      "release_date": "2026-11-24",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_834498/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_834498%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_834498/d_834498pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/game/d_834498/d_834498jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_834498/d_834498jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_834498/d_834498jp-003.jpg"
-      ],
-      "content_type": "game",
-      "service": "doujin",
-      "floor": "digital_doujin",
       "current_rank": 19,
       "previous_rank": 18,
       "rank_change": -1,
       "status": "down",
       "trend_score": 10,
-      "consecutive_appearances": 127,
+      "consecutive_appearances": 6,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
-      "hot_sale": true,
+      "hot_sale": false,
       "strong_hot_sale": false,
-      "sale_score": 25
+      "sale_score": 0
     },
     {
       "rank": 20,
@@ -1942,11 +1926,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 20,
-      "previous_rank": 19,
-      "rank_change": -1,
-      "status": "down",
+      "previous_rank": 20,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 23,
+      "consecutive_appearances": 24,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -1956,6 +1940,107 @@
     },
     {
       "rank": 21,
+      "id": "d_834498",
+      "key": "d_834498",
+      "title": "【スマホ対応】AVメーカーをつくろう！ 〜本格AVメーカー経営シミュレーション×体位開発おさわりクリッカーゲーム〜",
+      "price": 1980,
+      "regular_price": 3960,
+      "discount_rate": 50,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 64,
+      "review_average": 4.53,
+      "genres": [
+        {
+          "id": "153003",
+          "name": "おっぱい"
+        },
+        {
+          "id": "153008",
+          "name": "その他ゲーム"
+        },
+        {
+          "id": "5003",
+          "name": "ぶっかけ"
+        },
+        {
+          "id": "5005",
+          "name": "アナル"
+        },
+        {
+          "id": "5019",
+          "name": "パイズリ"
+        },
+        {
+          "id": "5002",
+          "name": "フェラ"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "1039",
+          "name": "人妻・主婦"
+        },
+        {
+          "id": "13",
+          "name": "動画・アニメーション"
+        },
+        {
+          "id": "156021",
+          "name": "専売"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        },
+        {
+          "id": "27",
+          "name": "辱め"
+        }
+      ],
+      "circle": {
+        "id": "223678",
+        "name": "あんまん工房"
+      },
+      "release_date": "2026-11-24",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_834498/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_834498%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_834498/d_834498pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/game/d_834498/d_834498jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_834498/d_834498jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_834498/d_834498jp-003.jpg"
+      ],
+      "content_type": "game",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 21,
+      "previous_rank": 19,
+      "rank_change": -2,
+      "status": "down",
+      "trend_score": 10,
+      "consecutive_appearances": 128,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": true,
+      "strong_hot_sale": false,
+      "sale_score": 25
+    },
+    {
+      "rank": 22,
       "id": "d_824853",
       "key": "d_824853",
       "title": "バレンタインにダウナー系銀髪ギャルから魔法のオナホをもらったから使い倒してイチャラブセックスしまくる。",
@@ -2034,12 +2119,12 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 21,
-      "previous_rank": 20,
+      "current_rank": 22,
+      "previous_rank": 21,
       "rank_change": -1,
       "status": "down",
       "trend_score": 10,
-      "consecutive_appearances": 288,
+      "consecutive_appearances": 289,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -2048,47 +2133,51 @@
       "sale_score": 15
     },
     {
-      "rank": 22,
-      "id": "d_823484",
-      "key": "d_823484",
-      "title": "メイド教育-没落貴族・瑠璃川椿とメイドたち-",
-      "price": 2024,
-      "regular_price": 2530,
-      "discount_rate": 20,
+      "rank": 23,
+      "id": "d_835981",
+      "key": "d_835981",
+      "title": "人妻になった日高 彩（35）が夫の頼みでクリスマスにセクハラ客と寝る話  人妻日高総集編",
+      "price": 1386,
+      "regular_price": 1980,
+      "discount_rate": 30,
       "on_sale": true,
       "campaign": null,
       "sale_end_raw": null,
       "sale_end": null,
-      "review_count": 2,
+      "review_count": 5,
       "review_average": 5.0,
       "genres": [
         {
-          "id": "155001",
-          "name": "おさわり"
+          "id": "153003",
+          "name": "おっぱい"
         },
         {
-          "id": "527",
-          "name": "お嬢様・令嬢"
+          "id": "4031",
+          "name": "コスプレ"
         },
         {
-          "id": "160112",
-          "name": "ご奉仕"
+          "id": "5002",
+          "name": "フェラ"
         },
         {
-          "id": "153012",
-          "name": "デジタルノベル"
+          "id": "5001",
+          "name": "中出し"
         },
         {
-          "id": "1008",
-          "name": "メイド"
+          "id": "1039",
+          "name": "人妻・主婦"
         },
         {
-          "id": "156021",
-          "name": "専売"
+          "id": "160225",
+          "name": "寝取らせ"
         },
         {
-          "id": "160146",
-          "name": "快楽堕ち"
+          "id": "4111",
+          "name": "寝取り・寝取られ・NTR"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
         },
         {
           "id": "156023",
@@ -2099,41 +2188,45 @@
           "name": "男性向け"
         },
         {
+          "id": "160161",
+          "name": "種付けプレス"
+        },
+        {
           "id": "27",
           "name": "辱め"
         }
       ],
       "circle": {
-        "id": "72460",
-        "name": "きょくちょ局"
+        "id": "229761",
+        "name": "69ちゃんねる"
       },
-      "release_date": "2026-12-25",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_823484/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_823484%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_823484/d_823484pl.jpg",
+      "release_date": "2026-12-24",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_835981/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_835981%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_835981/d_835981pl.jpg",
       "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/game/d_823484/d_823484jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_823484/d_823484jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_823484/d_823484jp-003.jpg"
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_835981/d_835981jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_835981/d_835981jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_835981/d_835981jp-003.jpg"
       ],
-      "content_type": "game",
+      "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 22,
-      "previous_rank": 54,
-      "rank_change": 32,
+      "current_rank": 23,
+      "previous_rank": 26,
+      "rank_change": 3,
       "status": "up",
-      "trend_score": 55,
-      "consecutive_appearances": 2,
-      "momentum": "NONE",
+      "trend_score": 10,
+      "consecutive_appearances": 4,
+      "momentum": "UP",
       "strong_momentum": false,
       "sale_events": [],
       "hot_sale": true,
       "strong_hot_sale": false,
-      "sale_score": 20
+      "sale_score": 15
     },
     {
-      "rank": 23,
+      "rank": 24,
       "id": "d_763930",
       "key": "d_763930",
       "title": "【FANZA限定】ド田舎兄妹_アペンドコンプリートセット",
@@ -2220,13 +2313,13 @@
       "content_type": "game",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 23,
-      "previous_rank": 25,
-      "rank_change": 2,
-      "status": "up",
+      "current_rank": 24,
+      "previous_rank": 23,
+      "rank_change": -1,
+      "status": "down",
       "trend_score": 10,
-      "consecutive_appearances": 11,
-      "momentum": "UP",
+      "consecutive_appearances": 12,
+      "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
       "hot_sale": true,
@@ -2234,7 +2327,112 @@
       "sale_score": 25
     },
     {
-      "rank": 24,
+      "rank": 25,
+      "id": "d_852379",
+      "key": "d_852379",
+      "title": "【スマホ対応】爆乳混浴〜秘湯だョ！全員集合！38人の爆乳美女と14日間ヤリまくり〜",
+      "price": 1980,
+      "regular_price": 3960,
+      "discount_rate": 50,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 540,
+      "review_average": 4.45,
+      "genres": [
+        {
+          "id": "153003",
+          "name": "おっぱい"
+        },
+        {
+          "id": "7110",
+          "name": "シミュレーション"
+        },
+        {
+          "id": "5019",
+          "name": "パイズリ"
+        },
+        {
+          "id": "5002",
+          "name": "フェラ"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "1039",
+          "name": "人妻・主婦"
+        },
+        {
+          "id": "55",
+          "name": "処女"
+        },
+        {
+          "id": "4111",
+          "name": "寝取り・寝取られ・NTR"
+        },
+        {
+          "id": "156021",
+          "name": "専売"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "160140",
+          "name": "新規サークル"
+        },
+        {
+          "id": "160221",
+          "name": "温泉・銭湯・お風呂"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        },
+        {
+          "id": "4020",
+          "name": "野外・露出"
+        }
+      ],
+      "circle": {
+        "id": "239418",
+        "name": "爆乳本舗"
+      },
+      "release_date": "2026-11-28",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_852379/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_852379%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_852379/d_852379pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/game/d_852379/d_852379jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_852379/d_852379jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_852379/d_852379jp-003.jpg"
+      ],
+      "content_type": "game",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 25,
+      "previous_rank": 25,
+      "rank_change": 0,
+      "status": "stay",
+      "trend_score": 10,
+      "consecutive_appearances": 92,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": true,
+      "strong_hot_sale": false,
+      "sale_score": 25
+    },
+    {
+      "rank": 26,
       "id": "d_846757",
       "key": "d_846757",
       "title": "金欠ギャルバイトにセックス業務をお願いした結果",
@@ -2317,216 +2515,18 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 24,
-      "previous_rank": 22,
+      "current_rank": 26,
+      "previous_rank": 24,
       "rank_change": -2,
       "status": "down",
       "trend_score": 10,
-      "consecutive_appearances": 46,
+      "consecutive_appearances": 47,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
       "hot_sale": false,
       "strong_hot_sale": false,
       "sale_score": 0
-    },
-    {
-      "rank": 25,
-      "id": "d_852379",
-      "key": "d_852379",
-      "title": "【スマホ対応】爆乳混浴〜秘湯だョ！全員集合！38人の爆乳美女と14日間ヤリまくり〜",
-      "price": 1980,
-      "regular_price": 3960,
-      "discount_rate": 50,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 537,
-      "review_average": 4.45,
-      "genres": [
-        {
-          "id": "153003",
-          "name": "おっぱい"
-        },
-        {
-          "id": "7110",
-          "name": "シミュレーション"
-        },
-        {
-          "id": "5019",
-          "name": "パイズリ"
-        },
-        {
-          "id": "5002",
-          "name": "フェラ"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "1039",
-          "name": "人妻・主婦"
-        },
-        {
-          "id": "55",
-          "name": "処女"
-        },
-        {
-          "id": "4111",
-          "name": "寝取り・寝取られ・NTR"
-        },
-        {
-          "id": "156021",
-          "name": "専売"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "160140",
-          "name": "新規サークル"
-        },
-        {
-          "id": "160221",
-          "name": "温泉・銭湯・お風呂"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        },
-        {
-          "id": "4020",
-          "name": "野外・露出"
-        }
-      ],
-      "circle": {
-        "id": "239418",
-        "name": "爆乳本舗"
-      },
-      "release_date": "2026-11-28",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_852379/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_852379%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_852379/d_852379pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/game/d_852379/d_852379jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_852379/d_852379jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_852379/d_852379jp-003.jpg"
-      ],
-      "content_type": "game",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 25,
-      "previous_rank": 23,
-      "rank_change": -2,
-      "status": "down",
-      "trend_score": 10,
-      "consecutive_appearances": 91,
-      "momentum": "NONE",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": true,
-      "strong_hot_sale": false,
-      "sale_score": 25
-    },
-    {
-      "rank": 26,
-      "id": "d_835981",
-      "key": "d_835981",
-      "title": "人妻になった日高 彩（35）が夫の頼みでクリスマスにセクハラ客と寝る話  人妻日高総集編",
-      "price": 1386,
-      "regular_price": 1980,
-      "discount_rate": 30,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 5,
-      "review_average": 5.0,
-      "genres": [
-        {
-          "id": "153003",
-          "name": "おっぱい"
-        },
-        {
-          "id": "4031",
-          "name": "コスプレ"
-        },
-        {
-          "id": "5002",
-          "name": "フェラ"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "1039",
-          "name": "人妻・主婦"
-        },
-        {
-          "id": "160225",
-          "name": "寝取らせ"
-        },
-        {
-          "id": "4111",
-          "name": "寝取り・寝取られ・NTR"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        },
-        {
-          "id": "160161",
-          "name": "種付けプレス"
-        },
-        {
-          "id": "27",
-          "name": "辱め"
-        }
-      ],
-      "circle": {
-        "id": "229761",
-        "name": "69ちゃんねる"
-      },
-      "release_date": "2026-12-24",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_835981/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_835981%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_835981/d_835981pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_835981/d_835981jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_835981/d_835981jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_835981/d_835981jp-003.jpg"
-      ],
-      "content_type": "comic",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 26,
-      "previous_rank": 27,
-      "rank_change": 1,
-      "status": "up",
-      "trend_score": 10,
-      "consecutive_appearances": 3,
-      "momentum": "UP",
-      "strong_momentum": true,
-      "sale_events": [],
-      "hot_sale": true,
-      "strong_hot_sale": false,
-      "sale_score": 15
     },
     {
       "rank": 27,
@@ -2613,11 +2613,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 27,
-      "previous_rank": 24,
-      "rank_change": -3,
-      "status": "down",
+      "previous_rank": 27,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 34,
+      "consecutive_appearances": 35,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -2627,103 +2627,6 @@
     },
     {
       "rank": 28,
-      "id": "d_761881",
-      "key": "d_761881",
-      "title": "オタク友達とのセックスは最高に気持ちいい 総集編I",
-      "price": 3080,
-      "regular_price": 4400,
-      "discount_rate": 30,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 40,
-      "review_average": 5.0,
-      "genres": [
-        {
-          "id": "5017",
-          "name": "おもちゃ"
-        },
-        {
-          "id": "5003",
-          "name": "ぶっかけ"
-        },
-        {
-          "id": "5005",
-          "name": "アナル"
-        },
-        {
-          "id": "5068",
-          "name": "イラマチオ"
-        },
-        {
-          "id": "5008",
-          "name": "オナニー"
-        },
-        {
-          "id": "4031",
-          "name": "コスプレ"
-        },
-        {
-          "id": "160272",
-          "name": "コミケ108（2026夏）"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "25",
-          "name": "拘束"
-        },
-        {
-          "id": "155021",
-          "name": "焦らし"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        }
-      ],
-      "circle": {
-        "id": "78332",
-        "name": "リンゴヤ"
-      },
-      "release_date": "2026-08-19",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_761881/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_761881%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_761881/d_761881pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_761881/d_761881jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_761881/d_761881jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_761881/d_761881jp-003.jpg"
-      ],
-      "content_type": "comic",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 28,
-      "previous_rank": 26,
-      "rank_change": -2,
-      "status": "down",
-      "trend_score": 10,
-      "consecutive_appearances": 111,
-      "momentum": "NONE",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": true,
-      "strong_hot_sale": false,
-      "sale_score": 15
-    },
-    {
-      "rank": 29,
       "id": "d_733800",
       "key": "d_733800",
       "title": "友達の妹をデリバリーしちゃった話3",
@@ -2806,18 +2709,115 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 29,
-      "previous_rank": 31,
-      "rank_change": 2,
+      "current_rank": 28,
+      "previous_rank": 29,
+      "rank_change": 1,
       "status": "up",
       "trend_score": 10,
-      "consecutive_appearances": 11,
+      "consecutive_appearances": 12,
       "momentum": "UP",
       "strong_momentum": false,
       "sale_events": [],
       "hot_sale": false,
       "strong_hot_sale": false,
       "sale_score": 0
+    },
+    {
+      "rank": 29,
+      "id": "d_761881",
+      "key": "d_761881",
+      "title": "オタク友達とのセックスは最高に気持ちいい 総集編I",
+      "price": 3080,
+      "regular_price": 4400,
+      "discount_rate": 30,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 40,
+      "review_average": 5.0,
+      "genres": [
+        {
+          "id": "5017",
+          "name": "おもちゃ"
+        },
+        {
+          "id": "5003",
+          "name": "ぶっかけ"
+        },
+        {
+          "id": "5005",
+          "name": "アナル"
+        },
+        {
+          "id": "5068",
+          "name": "イラマチオ"
+        },
+        {
+          "id": "5008",
+          "name": "オナニー"
+        },
+        {
+          "id": "4031",
+          "name": "コスプレ"
+        },
+        {
+          "id": "160272",
+          "name": "コミケ108（2026夏）"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "25",
+          "name": "拘束"
+        },
+        {
+          "id": "155021",
+          "name": "焦らし"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        }
+      ],
+      "circle": {
+        "id": "78332",
+        "name": "リンゴヤ"
+      },
+      "release_date": "2026-08-19",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_761881/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_761881%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_761881/d_761881pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_761881/d_761881jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_761881/d_761881jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_761881/d_761881jp-003.jpg"
+      ],
+      "content_type": "comic",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 29,
+      "previous_rank": 28,
+      "rank_change": -1,
+      "status": "down",
+      "trend_score": 10,
+      "consecutive_appearances": 112,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": true,
+      "strong_hot_sale": false,
+      "sale_score": 15
     },
     {
       "rank": 30,
@@ -2908,11 +2908,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 30,
-      "previous_rank": 29,
-      "rank_change": -1,
-      "status": "down",
+      "previous_rank": 30,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 29,
+      "consecutive_appearances": 30,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -3001,11 +3001,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 31,
-      "previous_rank": 30,
-      "rank_change": -1,
-      "status": "down",
+      "previous_rank": 31,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 128,
+      "consecutive_appearances": 129,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -3015,6 +3015,87 @@
     },
     {
       "rank": 32,
+      "id": "d_859471",
+      "key": "d_859471",
+      "title": "爆乳生ハメガールズバー攻略記〜24人の看板娘と毎日朝まで中出し性活〜",
+      "price": 1540,
+      "regular_price": 2200,
+      "discount_rate": 30,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 63,
+      "review_average": 4.46,
+      "genres": [
+        {
+          "id": "153003",
+          "name": "おっぱい"
+        },
+        {
+          "id": "7110",
+          "name": "シミュレーション"
+        },
+        {
+          "id": "5019",
+          "name": "パイズリ"
+        },
+        {
+          "id": "5002",
+          "name": "フェラ"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "156021",
+          "name": "専売"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        }
+      ],
+      "circle": {
+        "id": "240123",
+        "name": "うなくーる"
+      },
+      "release_date": "2026-12-04",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_859471/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_859471%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_859471/d_859471pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/game/d_859471/d_859471jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_859471/d_859471jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_859471/d_859471jp-003.jpg"
+      ],
+      "content_type": "game",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 32,
+      "previous_rank": 33,
+      "rank_change": 1,
+      "status": "up",
+      "trend_score": 10,
+      "consecutive_appearances": 91,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": true,
+      "strong_hot_sale": false,
+      "sale_score": 15
+    },
+    {
+      "rank": 33,
       "id": "d_871305",
       "key": "d_871305",
       "title": "夢繋がり機で夢に侵入されてイかされまくる女の子EX",
@@ -3085,99 +3166,18 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 32,
-      "previous_rank": 28,
-      "rank_change": -4,
+      "current_rank": 33,
+      "previous_rank": 32,
+      "rank_change": -1,
       "status": "down",
       "trend_score": 10,
-      "consecutive_appearances": 52,
+      "consecutive_appearances": 53,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
       "hot_sale": false,
       "strong_hot_sale": false,
       "sale_score": 0
-    },
-    {
-      "rank": 33,
-      "id": "d_859471",
-      "key": "d_859471",
-      "title": "爆乳生ハメガールズバー攻略記〜24人の看板娘と毎日朝まで中出し性活〜",
-      "price": 1540,
-      "regular_price": 2200,
-      "discount_rate": 30,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 63,
-      "review_average": 4.46,
-      "genres": [
-        {
-          "id": "153003",
-          "name": "おっぱい"
-        },
-        {
-          "id": "7110",
-          "name": "シミュレーション"
-        },
-        {
-          "id": "5019",
-          "name": "パイズリ"
-        },
-        {
-          "id": "5002",
-          "name": "フェラ"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "156021",
-          "name": "専売"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        }
-      ],
-      "circle": {
-        "id": "240123",
-        "name": "うなくーる"
-      },
-      "release_date": "2026-12-04",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_859471/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_859471%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_859471/d_859471pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/game/d_859471/d_859471jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_859471/d_859471jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_859471/d_859471jp-003.jpg"
-      ],
-      "content_type": "game",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 33,
-      "previous_rank": 32,
-      "rank_change": -1,
-      "status": "down",
-      "trend_score": 10,
-      "consecutive_appearances": 90,
-      "momentum": "NONE",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": true,
-      "strong_hot_sale": false,
-      "sale_score": 15
     },
     {
       "rank": 34,
@@ -3191,8 +3191,8 @@
       "campaign": null,
       "sale_end_raw": null,
       "sale_end": null,
-      "review_count": 652,
-      "review_average": 4.56,
+      "review_count": 656,
+      "review_average": 4.55,
       "genres": [
         {
           "id": "153003",
@@ -3272,7 +3272,7 @@
       "rank_change": 0,
       "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 56,
+      "consecutive_appearances": 57,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -3365,11 +3365,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 35,
-      "previous_rank": 33,
-      "rank_change": -2,
-      "status": "down",
+      "previous_rank": 35,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 44,
+      "consecutive_appearances": 45,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -3379,6 +3379,99 @@
     },
     {
       "rank": 36,
+      "id": "d_803929",
+      "key": "d_803929",
+      "title": "目隠師〜女刑事を連れ去って目隠し拘束調教する男〜【新人刑事肉人形化編】",
+      "price": 990,
+      "regular_price": 1980,
+      "discount_rate": 50,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 7,
+      "review_average": 4.86,
+      "genres": [
+        {
+          "id": "5017",
+          "name": "おもちゃ"
+        },
+        {
+          "id": "5006",
+          "name": "バイブ"
+        },
+        {
+          "id": "151011",
+          "name": "ピアス・装飾品"
+        },
+        {
+          "id": "154014",
+          "name": "ポニーテール"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "160144",
+          "name": "乳首責め"
+        },
+        {
+          "id": "160204",
+          "name": "寸止め"
+        },
+        {
+          "id": "156021",
+          "name": "専売"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "25",
+          "name": "拘束"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        },
+        {
+          "id": "160075",
+          "name": "警察/刑事"
+        }
+      ],
+      "circle": {
+        "id": "229695",
+        "name": "妄想体験コミック@MTコミック"
+      },
+      "release_date": "2026-08-15",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_803929/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_803929%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_803929/d_803929pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_803929/d_803929jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_803929/d_803929jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_803929/d_803929jp-003.jpg"
+      ],
+      "content_type": "comic",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 36,
+      "previous_rank": 40,
+      "rank_change": 4,
+      "status": "up",
+      "trend_score": 10,
+      "consecutive_appearances": 67,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": true,
+      "strong_hot_sale": false,
+      "sale_score": 25
+    },
+    {
+      "rank": 37,
       "id": "d_861807",
       "key": "d_861807",
       "title": "避妊禁止法 〜本日より、コンドームは違法です〜",
@@ -3389,7 +3482,7 @@
       "campaign": null,
       "sale_end_raw": null,
       "sale_end": null,
-      "review_count": 539,
+      "review_count": 541,
       "review_average": 4.41,
       "genres": [
         {
@@ -3465,12 +3558,12 @@
       "content_type": "game",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 36,
-      "previous_rank": 35,
+      "current_rank": 37,
+      "previous_rank": 36,
       "rank_change": -1,
       "status": "down",
       "trend_score": 10,
-      "consecutive_appearances": 70,
+      "consecutive_appearances": 71,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -3479,7 +3572,7 @@
       "sale_score": 15
     },
     {
-      "rank": 37,
+      "rank": 38,
       "id": "d_759976",
       "key": "d_759976",
       "title": "人妻になった日高 彩（38）が娘の彼氏を寝取る話",
@@ -3558,12 +3651,12 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 37,
-      "previous_rank": 36,
+      "current_rank": 38,
+      "previous_rank": 37,
       "rank_change": -1,
       "status": "down",
       "trend_score": 10,
-      "consecutive_appearances": 23,
+      "consecutive_appearances": 24,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -3572,7 +3665,7 @@
       "sale_score": 15
     },
     {
-      "rank": 38,
+      "rank": 39,
       "id": "d_843391",
       "key": "d_843391",
       "title": "憧れのひとはもう終わり！絶叫交尾",
@@ -3655,12 +3748,12 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 38,
+      "current_rank": 39,
       "previous_rank": 38,
-      "rank_change": 0,
-      "status": "stay",
+      "rank_change": -1,
+      "status": "down",
       "trend_score": 10,
-      "consecutive_appearances": 26,
+      "consecutive_appearances": 27,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -3669,7 +3762,7 @@
       "sale_score": 0
     },
     {
-      "rank": 39,
+      "rank": 40,
       "id": "d_711425",
       "key": "d_711425",
       "title": "陰キャ転校生はセックス最強2 - ハメられた合同合宿編 -",
@@ -3748,12 +3841,12 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 39,
-      "previous_rank": 37,
-      "rank_change": -2,
+      "current_rank": 40,
+      "previous_rank": 39,
+      "rank_change": -1,
       "status": "down",
       "trend_score": 10,
-      "consecutive_appearances": 37,
+      "consecutive_appearances": 38,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -3762,152 +3855,31 @@
       "sale_score": 15
     },
     {
-      "rank": 40,
-      "id": "d_803929",
-      "key": "d_803929",
-      "title": "目隠師〜女刑事を連れ去って目隠し拘束調教する男〜【新人刑事肉人形化編】",
-      "price": 990,
-      "regular_price": 1980,
-      "discount_rate": 50,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 7,
-      "review_average": 4.86,
-      "genres": [
-        {
-          "id": "5017",
-          "name": "おもちゃ"
-        },
-        {
-          "id": "5006",
-          "name": "バイブ"
-        },
-        {
-          "id": "151011",
-          "name": "ピアス・装飾品"
-        },
-        {
-          "id": "154014",
-          "name": "ポニーテール"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "160144",
-          "name": "乳首責め"
-        },
-        {
-          "id": "160204",
-          "name": "寸止め"
-        },
-        {
-          "id": "156021",
-          "name": "専売"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "25",
-          "name": "拘束"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        },
-        {
-          "id": "160075",
-          "name": "警察/刑事"
-        }
-      ],
-      "circle": {
-        "id": "229695",
-        "name": "妄想体験コミック@MTコミック"
-      },
-      "release_date": "2026-08-15",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_803929/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_803929%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_803929/d_803929pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_803929/d_803929jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_803929/d_803929jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_803929/d_803929jp-003.jpg"
-      ],
-      "content_type": "comic",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 40,
-      "previous_rank": 40,
-      "rank_change": 0,
-      "status": "stay",
-      "trend_score": 10,
-      "consecutive_appearances": 66,
-      "momentum": "NONE",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": true,
-      "strong_hot_sale": false,
-      "sale_score": 25
-    },
-    {
       "rank": 41,
-      "id": "d_850147",
-      "key": "d_850147",
-      "title": "懺悔穴総集編",
-      "price": 2310,
-      "regular_price": 3300,
-      "discount_rate": 30,
+      "id": "d_859544",
+      "key": "d_859544",
+      "title": "【スマホ対応】もっと電車でむりやりっくす！2 side に●さ●じ【痴〇お触りSLG】",
+      "price": 1650,
+      "regular_price": 2750,
+      "discount_rate": 40,
       "on_sale": true,
       "campaign": null,
       "sale_end_raw": null,
       "sale_end": null,
-      "review_count": 8,
-      "review_average": 4.75,
+      "review_count": 5,
+      "review_average": 3.4,
       "genres": [
         {
-          "id": "153003",
-          "name": "おっぱい"
-        },
-        {
-          "id": "5005",
-          "name": "アナル"
-        },
-        {
-          "id": "160042",
-          "name": "アヘ顔"
-        },
-        {
-          "id": "160099",
-          "name": "オホ声"
-        },
-        {
-          "id": "1042",
-          "name": "シスター"
-        },
-        {
-          "id": "5002",
-          "name": "フェラ"
+          "id": "7110",
+          "name": "シミュレーション"
         },
         {
           "id": "5001",
           "name": "中出し"
         },
         {
-          "id": "156021",
-          "name": "専売"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "160146",
-          "name": "快楽堕ち"
+          "id": "48",
+          "name": "制服"
         },
         {
           "id": "156023",
@@ -3918,33 +3890,37 @@
           "name": "男性向け"
         },
         {
-          "id": "160156",
-          "name": "肉便器"
+          "id": "27",
+          "name": "辱め"
+        },
+        {
+          "id": "152012",
+          "name": "電車"
         }
       ],
       "circle": {
-        "id": "79705",
-        "name": "自家発電処"
+        "id": "227921",
+        "name": "AI暴君nERO"
       },
-      "release_date": "2026-11-29",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_850147/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_850147%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_850147/d_850147pl.jpg",
+      "release_date": "2026-11-28",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_859544/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_859544%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_859544/d_859544pl.jpg",
       "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_850147/d_850147jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_850147/d_850147jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_850147/d_850147jp-003.jpg"
+        "https://doujin-assets.dmm.co.jp/digital/game/d_859544/d_859544jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_859544/d_859544jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_859544/d_859544jp-003.jpg"
       ],
-      "content_type": "comic",
+      "content_type": "game",
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 41,
-      "previous_rank": 39,
-      "rank_change": -2,
-      "status": "down",
+      "previous_rank": 45,
+      "rank_change": 4,
+      "status": "up",
       "trend_score": 10,
-      "consecutive_appearances": 117,
-      "momentum": "NONE",
+      "consecutive_appearances": 3,
+      "momentum": "UP",
       "strong_momentum": false,
       "sale_events": [],
       "hot_sale": true,
@@ -4044,7 +4020,7 @@
       "rank_change": 0,
       "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 45,
+      "consecutive_appearances": 46,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -4054,46 +4030,46 @@
     },
     {
       "rank": 43,
-      "id": "d_859360",
-      "key": "d_859360",
-      "title": "異世界関係者パパ活中",
-      "price": 2442,
-      "regular_price": 6600,
-      "discount_rate": 63,
+      "id": "d_850147",
+      "key": "d_850147",
+      "title": "懺悔穴総集編",
+      "price": 2310,
+      "regular_price": 3300,
+      "discount_rate": 30,
       "on_sale": true,
       "campaign": null,
       "sale_end_raw": null,
       "sale_end": null,
-      "review_count": 1,
-      "review_average": 5.0,
+      "review_count": 8,
+      "review_average": 4.75,
       "genres": [
+        {
+          "id": "153003",
+          "name": "おっぱい"
+        },
         {
           "id": "5005",
           "name": "アナル"
         },
         {
-          "id": "154002",
-          "name": "エルフ・妖精"
+          "id": "160042",
+          "name": "アヘ顔"
         },
         {
-          "id": "160128",
-          "name": "ダウナー"
+          "id": "160099",
+          "name": "オホ声"
         },
         {
-          "id": "17",
-          "name": "ファンタジー"
+          "id": "1042",
+          "name": "シスター"
         },
         {
-          "id": "6003",
-          "name": "ベスト・総集編"
+          "id": "5002",
+          "name": "フェラ"
         },
         {
           "id": "5001",
           "name": "中出し"
-        },
-        {
-          "id": "152015",
-          "name": "売春・援交"
         },
         {
           "id": "156021",
@@ -4104,6 +4080,10 @@
           "name": "巨乳"
         },
         {
+          "id": "160146",
+          "name": "快楽堕ち"
+        },
+        {
           "id": "156023",
           "name": "成人向け"
         },
@@ -4112,26 +4092,22 @@
           "name": "男性向け"
         },
         {
-          "id": "160037",
-          "name": "陰キャ・地味"
-        },
-        {
-          "id": "160083",
-          "name": "魔法使い/魔女"
+          "id": "160156",
+          "name": "肉便器"
         }
       ],
       "circle": {
-        "id": "78185",
-        "name": "ナイーブタ"
+        "id": "79705",
+        "name": "自家発電処"
       },
-      "release_date": "2026-12-17",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_859360/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_859360%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_859360/d_859360pl.jpg",
+      "release_date": "2026-11-29",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_850147/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_850147%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_850147/d_850147pl.jpg",
       "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_859360/d_859360jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_859360/d_859360jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_859360/d_859360jp-003.jpg"
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_850147/d_850147jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_850147/d_850147jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_850147/d_850147jp-003.jpg"
       ],
       "content_type": "comic",
       "service": "doujin",
@@ -4141,13 +4117,13 @@
       "rank_change": -2,
       "status": "down",
       "trend_score": 10,
-      "consecutive_appearances": 35,
+      "consecutive_appearances": 118,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
       "hot_sale": true,
       "strong_hot_sale": false,
-      "sale_score": 25
+      "sale_score": 15
     },
     {
       "rank": 44,
@@ -4234,11 +4210,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 44,
-      "previous_rank": 43,
-      "rank_change": -1,
-      "status": "down",
+      "previous_rank": 44,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 72,
+      "consecutive_appearances": 73,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -4248,30 +4224,54 @@
     },
     {
       "rank": 45,
-      "id": "d_859544",
-      "key": "d_859544",
-      "title": "【スマホ対応】もっと電車でむりやりっくす！2 side に●さ●じ【痴〇お触りSLG】",
-      "price": 1650,
-      "regular_price": 2750,
-      "discount_rate": 40,
+      "id": "d_859360",
+      "key": "d_859360",
+      "title": "異世界関係者パパ活中",
+      "price": 2442,
+      "regular_price": 6600,
+      "discount_rate": 63,
       "on_sale": true,
       "campaign": null,
       "sale_end_raw": null,
       "sale_end": null,
-      "review_count": 5,
-      "review_average": 3.4,
+      "review_count": 1,
+      "review_average": 5.0,
       "genres": [
         {
-          "id": "7110",
-          "name": "シミュレーション"
+          "id": "5005",
+          "name": "アナル"
+        },
+        {
+          "id": "154002",
+          "name": "エルフ・妖精"
+        },
+        {
+          "id": "160128",
+          "name": "ダウナー"
+        },
+        {
+          "id": "17",
+          "name": "ファンタジー"
+        },
+        {
+          "id": "6003",
+          "name": "ベスト・総集編"
         },
         {
           "id": "5001",
           "name": "中出し"
         },
         {
-          "id": "48",
-          "name": "制服"
+          "id": "152015",
+          "name": "売春・援交"
+        },
+        {
+          "id": "156021",
+          "name": "専売"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
         },
         {
           "id": "156023",
@@ -4282,36 +4282,36 @@
           "name": "男性向け"
         },
         {
-          "id": "27",
-          "name": "辱め"
+          "id": "160037",
+          "name": "陰キャ・地味"
         },
         {
-          "id": "152012",
-          "name": "電車"
+          "id": "160083",
+          "name": "魔法使い/魔女"
         }
       ],
       "circle": {
-        "id": "227921",
-        "name": "AI暴君nERO"
+        "id": "78185",
+        "name": "ナイーブタ"
       },
-      "release_date": "2026-11-28",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_859544/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_859544%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_859544/d_859544pl.jpg",
+      "release_date": "2026-12-17",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_859360/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_859360%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_859360/d_859360pl.jpg",
       "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/game/d_859544/d_859544jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_859544/d_859544jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_859544/d_859544jp-003.jpg"
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_859360/d_859360jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_859360/d_859360jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_859360/d_859360jp-003.jpg"
       ],
-      "content_type": "game",
+      "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 45,
-      "previous_rank": 50,
-      "rank_change": 5,
-      "status": "up",
-      "trend_score": 20,
-      "consecutive_appearances": 2,
+      "previous_rank": 43,
+      "rank_change": -2,
+      "status": "down",
+      "trend_score": 10,
+      "consecutive_appearances": 36,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -4404,11 +4404,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 46,
-      "previous_rank": 45,
-      "rank_change": -1,
-      "status": "down",
+      "previous_rank": 46,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 27,
+      "consecutive_appearances": 28,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -4505,11 +4505,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 47,
-      "previous_rank": 44,
-      "rank_change": -3,
-      "status": "down",
+      "previous_rank": 47,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 57,
+      "consecutive_appearances": 58,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -4606,11 +4606,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 48,
-      "previous_rank": 47,
-      "rank_change": -1,
-      "status": "down",
+      "previous_rank": 48,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 18,
+      "consecutive_appearances": 19,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -4620,99 +4620,6 @@
     },
     {
       "rank": 49,
-      "id": "d_850787",
-      "key": "d_850787",
-      "title": "爆乳双子ギャルJKチノリノの不可避なラブあま長チンオタク弄り",
-      "price": 858,
-      "regular_price": 1430,
-      "discount_rate": 40,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 68,
-      "review_average": 4.9,
-      "genres": [
-        {
-          "id": "153003",
-          "name": "おっぱい"
-        },
-        {
-          "id": "153001",
-          "name": "オールハッピー"
-        },
-        {
-          "id": "1034",
-          "name": "ギャル"
-        },
-        {
-          "id": "5071",
-          "name": "ハーレム"
-        },
-        {
-          "id": "5019",
-          "name": "パイズリ"
-        },
-        {
-          "id": "5002",
-          "name": "フェラ"
-        },
-        {
-          "id": "569",
-          "name": "ラブコメ"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "154024",
-          "name": "巨根"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        }
-      ],
-      "circle": {
-        "id": "77273",
-        "name": "親子丼"
-      },
-      "release_date": "2026-12-10",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_850787/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_850787%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_850787/d_850787pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_850787/d_850787jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_850787/d_850787jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_850787/d_850787jp-003.jpg"
-      ],
-      "content_type": "comic",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 49,
-      "previous_rank": 46,
-      "rank_change": -3,
-      "status": "down",
-      "trend_score": 10,
-      "consecutive_appearances": 71,
-      "momentum": "NONE",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": true,
-      "strong_hot_sale": false,
-      "sale_score": 15
-    },
-    {
-      "rank": 50,
       "id": "d_769959",
       "key": "d_769959",
       "title": "ダウナー巨乳の先輩が発明した性欲測定器でむっつりバレしてマゾチンポ開発された件",
@@ -4791,12 +4698,12 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 50,
-      "previous_rank": 49,
-      "rank_change": -1,
-      "status": "down",
+      "current_rank": 49,
+      "previous_rank": 50,
+      "rank_change": 1,
+      "status": "up",
       "trend_score": 10,
-      "consecutive_appearances": 66,
+      "consecutive_appearances": 67,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -4805,35 +4712,35 @@
       "sale_score": 25
     },
     {
-      "rank": 51,
-      "id": "d_848845",
-      "key": "d_848845",
-      "title": "孕ませ？アイドル育成シミュレーター  〜悪魔と契約して、濃厚精子を子宮に注いで1億人のファンを作れ！〜",
-      "price": 4950,
-      "regular_price": 4950,
-      "discount_rate": null,
-      "on_sale": false,
+      "rank": 50,
+      "id": "d_850787",
+      "key": "d_850787",
+      "title": "爆乳双子ギャルJKチノリノの不可避なラブあま長チンオタク弄り",
+      "price": 858,
+      "regular_price": 1430,
+      "discount_rate": 40,
+      "on_sale": true,
       "campaign": null,
       "sale_end_raw": null,
       "sale_end": null,
-      "review_count": 7837,
-      "review_average": 4.68,
+      "review_count": 68,
+      "review_average": 4.9,
       "genres": [
         {
           "id": "153003",
           "name": "おっぱい"
         },
         {
-          "id": "4118",
-          "name": "アイドル・芸能人"
+          "id": "153001",
+          "name": "オールハッピー"
         },
         {
-          "id": "4031",
-          "name": "コスプレ"
+          "id": "1034",
+          "name": "ギャル"
         },
         {
-          "id": "7110",
-          "name": "シミュレーション"
+          "id": "5071",
+          "name": "ハーレム"
         },
         {
           "id": "5019",
@@ -4844,24 +4751,20 @@
           "name": "フェラ"
         },
         {
-          "id": "152004",
-          "name": "ラブラブ・あまあま"
+          "id": "569",
+          "name": "ラブコメ"
         },
         {
           "id": "5001",
           "name": "中出し"
         },
         {
-          "id": "48",
-          "name": "制服"
-        },
-        {
-          "id": "156021",
-          "name": "専売"
-        },
-        {
           "id": "2001",
           "name": "巨乳"
+        },
+        {
+          "id": "154024",
+          "name": "巨根"
         },
         {
           "id": "156023",
@@ -4870,43 +4773,39 @@
         {
           "id": "156022",
           "name": "男性向け"
-        },
-        {
-          "id": "153021",
-          "name": "芸能"
         }
       ],
       "circle": {
-        "id": "237457",
-        "name": "ひえ子"
+        "id": "77273",
+        "name": "親子丼"
       },
-      "release_date": "2026-11-13",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_848845/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_848845%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_848845/d_848845pl.jpg",
+      "release_date": "2026-12-10",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_850787/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_850787%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_850787/d_850787pl.jpg",
       "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/game/d_848845/d_848845jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_848845/d_848845jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_848845/d_848845jp-003.jpg"
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_850787/d_850787jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_850787/d_850787jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_850787/d_850787jp-003.jpg"
       ],
-      "content_type": "game",
+      "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 51,
-      "previous_rank": 48,
-      "rank_change": -3,
+      "current_rank": 50,
+      "previous_rank": 49,
+      "rank_change": -1,
       "status": "down",
       "trend_score": 10,
-      "consecutive_appearances": 179,
+      "consecutive_appearances": 72,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
-      "hot_sale": false,
+      "hot_sale": true,
       "strong_hot_sale": false,
-      "sale_score": 0
+      "sale_score": 15
     },
     {
-      "rank": 52,
+      "rank": 51,
       "id": "d_837399",
       "key": "d_837399",
       "title": "【スマホ対応】時間停止催●でJKにいたずらし放題な件について2【早期購入＆レビュー特典あり】",
@@ -4993,18 +4892,119 @@
       "content_type": "game",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 52,
-      "previous_rank": 51,
-      "rank_change": -1,
-      "status": "down",
+      "current_rank": 51,
+      "previous_rank": 52,
+      "rank_change": 1,
+      "status": "up",
       "trend_score": 10,
-      "consecutive_appearances": 218,
+      "consecutive_appearances": 219,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
       "hot_sale": true,
       "strong_hot_sale": false,
       "sale_score": 25
+    },
+    {
+      "rank": 52,
+      "id": "d_848845",
+      "key": "d_848845",
+      "title": "孕ませ？アイドル育成シミュレーター  〜悪魔と契約して、濃厚精子を子宮に注いで1億人のファンを作れ！〜",
+      "price": 4950,
+      "regular_price": 4950,
+      "discount_rate": null,
+      "on_sale": false,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 7837,
+      "review_average": 4.68,
+      "genres": [
+        {
+          "id": "153003",
+          "name": "おっぱい"
+        },
+        {
+          "id": "4118",
+          "name": "アイドル・芸能人"
+        },
+        {
+          "id": "4031",
+          "name": "コスプレ"
+        },
+        {
+          "id": "7110",
+          "name": "シミュレーション"
+        },
+        {
+          "id": "5019",
+          "name": "パイズリ"
+        },
+        {
+          "id": "5002",
+          "name": "フェラ"
+        },
+        {
+          "id": "152004",
+          "name": "ラブラブ・あまあま"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "48",
+          "name": "制服"
+        },
+        {
+          "id": "156021",
+          "name": "専売"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        },
+        {
+          "id": "153021",
+          "name": "芸能"
+        }
+      ],
+      "circle": {
+        "id": "237457",
+        "name": "ひえ子"
+      },
+      "release_date": "2026-11-13",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_848845/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_848845%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_848845/d_848845pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/game/d_848845/d_848845jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_848845/d_848845jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_848845/d_848845jp-003.jpg"
+      ],
+      "content_type": "game",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 52,
+      "previous_rank": 51,
+      "rank_change": -1,
+      "status": "down",
+      "trend_score": 10,
+      "consecutive_appearances": 180,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": false,
+      "strong_hot_sale": false,
+      "sale_score": 0
     },
     {
       "rank": 53,
@@ -5087,11 +5087,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 53,
-      "previous_rank": 52,
-      "rank_change": -1,
-      "status": "down",
+      "previous_rank": 53,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 58,
+      "consecutive_appearances": 59,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -5101,86 +5101,6 @@
     },
     {
       "rank": 54,
-      "id": "d_865728",
-      "key": "d_865728",
-      "title": "だから、先輩のオナホにして。",
-      "price": 10,
-      "regular_price": 770,
-      "discount_rate": 99,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 14,
-      "review_average": 4.5,
-      "genres": [
-        {
-          "id": "160278",
-          "name": "コミケ109（2026冬）"
-        },
-        {
-          "id": "154009",
-          "name": "ツインテール"
-        },
-        {
-          "id": "5002",
-          "name": "フェラ"
-        },
-        {
-          "id": "152004",
-          "name": "ラブラブ・あまあま"
-        },
-        {
-          "id": "156021",
-          "name": "専売"
-        },
-        {
-          "id": "154026",
-          "name": "後輩"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "160157",
-          "name": "正常位"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        }
-      ],
-      "circle": {
-        "id": "225895",
-        "name": "もちもちお鍋"
-      },
-      "release_date": "2026-12-06",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_865728/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_865728%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_865728/d_865728pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_865728/d_865728jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_865728/d_865728jp-002.jpg"
-      ],
-      "content_type": "comic",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 54,
-      "previous_rank": 55,
-      "rank_change": 1,
-      "status": "up",
-      "trend_score": 10,
-      "consecutive_appearances": 17,
-      "momentum": "UP",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": true,
-      "strong_hot_sale": false,
-      "sale_score": 25
-    },
-    {
-      "rank": 55,
       "id": "d_851186",
       "key": "d_851186",
       "title": "【スマホ対応】ラッキースケベ 〜あの子とハプニング〜【早期購入＆レビュー特典あり】",
@@ -5191,7 +5111,7 @@
       "campaign": null,
       "sale_end_raw": null,
       "sale_end": null,
-      "review_count": 540,
+      "review_count": 543,
       "review_average": 4.58,
       "genres": [
         {
@@ -5267,12 +5187,12 @@
       "content_type": "game",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 55,
-      "previous_rank": 56,
+      "current_rank": 54,
+      "previous_rank": 55,
       "rank_change": 1,
       "status": "up",
       "trend_score": 10,
-      "consecutive_appearances": 15,
+      "consecutive_appearances": 16,
       "momentum": "UP",
       "strong_momentum": false,
       "sale_events": [],
@@ -5281,201 +5201,89 @@
       "sale_score": 25
     },
     {
-      "rank": 56,
-      "id": "d_802256",
-      "key": "d_802256",
-      "title": "天使と悪魔は僕をぬきたくてしょうがない2",
-      "price": 1056,
-      "regular_price": 1320,
-      "discount_rate": 20,
-      "on_sale": true,
+      "rank": 55,
+      "id": "d_865728",
+      "key": "d_865728",
+      "title": "だから、先輩のオナホにして。",
+      "price": 770,
+      "regular_price": 770,
+      "discount_rate": null,
+      "on_sale": false,
       "campaign": null,
       "sale_end_raw": null,
       "sale_end": null,
-      "review_count": 5,
-      "review_average": 5.0,
+      "review_count": 14,
+      "review_average": 4.5,
       "genres": [
         {
-          "id": "153003",
-          "name": "おっぱい"
+          "id": "160278",
+          "name": "コミケ109（2026冬）"
         },
         {
-          "id": "1034",
-          "name": "ギャル"
-        },
-        {
-          "id": "5019",
-          "name": "パイズリ"
-        },
-        {
-          "id": "152004",
-          "name": "ラブラブ・あまあま"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "154039",
-          "name": "天使・悪魔"
-        },
-        {
-          "id": "156021",
-          "name": "専売"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "160064",
-          "name": "男性受け"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        },
-        {
-          "id": "153022",
-          "name": "純愛"
-        },
-        {
-          "id": "154021",
-          "name": "褐色・日焼け"
-        }
-      ],
-      "circle": {
-        "id": "75234",
-        "name": "In The Sky"
-      },
-      "release_date": "2026-12-17",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_802256/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_802256%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_802256/d_802256pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_802256/d_802256jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_802256/d_802256jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_802256/d_802256jp-003.jpg"
-      ],
-      "content_type": "comic",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 56,
-      "previous_rank": 53,
-      "rank_change": -3,
-      "status": "down",
-      "trend_score": 10,
-      "consecutive_appearances": 39,
-      "momentum": "NONE",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": false,
-      "strong_hot_sale": false,
-      "sale_score": 10
-    },
-    {
-      "rank": 57,
-      "id": "d_822431",
-      "key": "d_822431",
-      "title": "王女クラリス 魔物堕ち〜国民を守りたかった王女の記録〜",
-      "price": 924,
-      "regular_price": 1320,
-      "discount_rate": 30,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 3,
-      "review_average": 5.0,
-      "genres": [
-        {
-          "id": "153003",
-          "name": "おっぱい"
-        },
-        {
-          "id": "5005",
-          "name": "アナル"
-        },
-        {
-          "id": "17",
-          "name": "ファンタジー"
+          "id": "154009",
+          "name": "ツインテール"
         },
         {
           "id": "5002",
           "name": "フェラ"
         },
         {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "55",
-          "name": "処女"
+          "id": "152004",
+          "name": "ラブラブ・あまあま"
         },
         {
           "id": "156021",
           "name": "専売"
         },
         {
-          "id": "2001",
-          "name": "巨乳"
+          "id": "154026",
+          "name": "後輩"
         },
         {
           "id": "156023",
           "name": "成人向け"
         },
         {
-          "id": "155019",
-          "name": "産卵"
+          "id": "160157",
+          "name": "正常位"
         },
         {
           "id": "156022",
           "name": "男性向け"
-        },
-        {
-          "id": "27",
-          "name": "辱め"
-        },
-        {
-          "id": "4020",
-          "name": "野外・露出"
         }
       ],
       "circle": {
-        "id": "224306",
-        "name": "翔太"
+        "id": "225895",
+        "name": "もちもちお鍋"
       },
-      "release_date": "2026-12-11",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_822431/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_822431%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_822431/d_822431pl.jpg",
+      "release_date": "2026-12-06",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_865728/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_865728%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_865728/d_865728pl.jpg",
       "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_822431/d_822431jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_822431/d_822431jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_822431/d_822431jp-003.jpg"
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_865728/d_865728jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_865728/d_865728jp-002.jpg"
       ],
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 57,
-      "previous_rank": 57,
-      "rank_change": 0,
-      "status": "stay",
+      "current_rank": 55,
+      "previous_rank": 54,
+      "rank_change": -1,
+      "status": "down",
       "trend_score": 10,
-      "consecutive_appearances": 57,
+      "consecutive_appearances": 18,
       "momentum": "NONE",
       "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": true,
+      "sale_events": [
+        "sale_end"
+      ],
+      "hot_sale": false,
       "strong_hot_sale": false,
-      "sale_score": 15
+      "sale_score": 0
     },
     {
-      "rank": 58,
+      "rank": 56,
       "id": "d_673325",
       "key": "d_673325",
       "title": "バ先の勝ち気な先輩主婦（36）はご無沙汰で… 〜酔って普段塩対応とは思えない濃厚生セックスで搾り取られた話〜",
@@ -5562,12 +5370,12 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 58,
+      "current_rank": 56,
       "previous_rank": 58,
-      "rank_change": 0,
-      "status": "stay",
+      "rank_change": 2,
+      "status": "up",
       "trend_score": 10,
-      "consecutive_appearances": 76,
+      "consecutive_appearances": 77,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -5576,7 +5384,7 @@
       "sale_score": 15
     },
     {
-      "rank": 59,
+      "rank": 57,
       "id": "d_651094",
       "key": "d_651094",
       "title": "クラスの清楚な委員長とヤリ友になった話2",
@@ -5659,12 +5467,12 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 59,
+      "current_rank": 57,
       "previous_rank": 59,
-      "rank_change": 0,
-      "status": "stay",
+      "rank_change": 2,
+      "status": "up",
       "trend_score": 10,
-      "consecutive_appearances": 50,
+      "consecutive_appearances": 51,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -5673,7 +5481,7 @@
       "sale_score": 25
     },
     {
-      "rank": 60,
+      "rank": 58,
       "id": "d_833982",
       "key": "d_833982",
       "title": "俺だけが動ける街",
@@ -5684,7 +5492,7 @@
       "campaign": null,
       "sale_end_raw": null,
       "sale_end": null,
-      "review_count": 926,
+      "review_count": 930,
       "review_average": 4.5,
       "genres": [
         {
@@ -5760,12 +5568,12 @@
       "content_type": "game",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 60,
+      "current_rank": 58,
       "previous_rank": 60,
-      "rank_change": 0,
-      "status": "stay",
+      "rank_change": 2,
+      "status": "up",
       "trend_score": 10,
-      "consecutive_appearances": 251,
+      "consecutive_appearances": 252,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -5774,7 +5582,104 @@
       "sale_score": 25
     },
     {
-      "rank": 61,
+      "rank": 59,
+      "id": "d_802256",
+      "key": "d_802256",
+      "title": "天使と悪魔は僕をぬきたくてしょうがない2",
+      "price": 1056,
+      "regular_price": 1320,
+      "discount_rate": 20,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 5,
+      "review_average": 5.0,
+      "genres": [
+        {
+          "id": "153003",
+          "name": "おっぱい"
+        },
+        {
+          "id": "1034",
+          "name": "ギャル"
+        },
+        {
+          "id": "5019",
+          "name": "パイズリ"
+        },
+        {
+          "id": "152004",
+          "name": "ラブラブ・あまあま"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "154039",
+          "name": "天使・悪魔"
+        },
+        {
+          "id": "156021",
+          "name": "専売"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "160064",
+          "name": "男性受け"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        },
+        {
+          "id": "153022",
+          "name": "純愛"
+        },
+        {
+          "id": "154021",
+          "name": "褐色・日焼け"
+        }
+      ],
+      "circle": {
+        "id": "75234",
+        "name": "In The Sky"
+      },
+      "release_date": "2026-12-17",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_802256/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_802256%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_802256/d_802256pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_802256/d_802256jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_802256/d_802256jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_802256/d_802256jp-003.jpg"
+      ],
+      "content_type": "comic",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 59,
+      "previous_rank": 56,
+      "rank_change": -3,
+      "status": "down",
+      "trend_score": 10,
+      "consecutive_appearances": 40,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": false,
+      "strong_hot_sale": false,
+      "sale_score": 10
+    },
+    {
+      "rank": 60,
       "id": "d_743733",
       "key": "d_743733",
       "title": "むっちり成長した幼馴染みと友達セックスする話",
@@ -5853,13 +5758,110 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 61,
-      "previous_rank": 63,
-      "rank_change": 2,
+      "current_rank": 60,
+      "previous_rank": 61,
+      "rank_change": 1,
       "status": "up",
       "trend_score": 10,
-      "consecutive_appearances": 7,
+      "consecutive_appearances": 8,
       "momentum": "UP",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": true,
+      "strong_hot_sale": false,
+      "sale_score": 15
+    },
+    {
+      "rank": 61,
+      "id": "d_822431",
+      "key": "d_822431",
+      "title": "王女クラリス 魔物堕ち〜国民を守りたかった王女の記録〜",
+      "price": 924,
+      "regular_price": 1320,
+      "discount_rate": 30,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 3,
+      "review_average": 5.0,
+      "genres": [
+        {
+          "id": "153003",
+          "name": "おっぱい"
+        },
+        {
+          "id": "5005",
+          "name": "アナル"
+        },
+        {
+          "id": "17",
+          "name": "ファンタジー"
+        },
+        {
+          "id": "5002",
+          "name": "フェラ"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "55",
+          "name": "処女"
+        },
+        {
+          "id": "156021",
+          "name": "専売"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "155019",
+          "name": "産卵"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        },
+        {
+          "id": "27",
+          "name": "辱め"
+        },
+        {
+          "id": "4020",
+          "name": "野外・露出"
+        }
+      ],
+      "circle": {
+        "id": "224306",
+        "name": "翔太"
+      },
+      "release_date": "2026-12-11",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_822431/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_822431%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_822431/d_822431pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_822431/d_822431jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_822431/d_822431jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_822431/d_822431jp-003.jpg"
+      ],
+      "content_type": "comic",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 61,
+      "previous_rank": 57,
+      "rank_change": -4,
+      "status": "down",
+      "trend_score": 10,
+      "consecutive_appearances": 58,
+      "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
       "hot_sale": true,
@@ -5955,7 +5957,7 @@
       "rank_change": 0,
       "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 57,
+      "consecutive_appearances": 58,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -6048,11 +6050,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 63,
-      "previous_rank": 61,
-      "rank_change": -2,
-      "status": "down",
+      "previous_rank": 63,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 60,
+      "consecutive_appearances": 61,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -6062,200 +6064,6 @@
     },
     {
       "rank": 64,
-      "id": "d_843664",
-      "key": "d_843664",
-      "title": "もみんちゅ！ 〜個人マッサージ店はセイコウ中〜",
-      "price": 2970,
-      "regular_price": 3300,
-      "discount_rate": 10,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 11,
-      "review_average": 4.91,
-      "genres": [
-        {
-          "id": "12",
-          "name": "3DCG"
-        },
-        {
-          "id": "155001",
-          "name": "おさわり"
-        },
-        {
-          "id": "5003",
-          "name": "ぶっかけ"
-        },
-        {
-          "id": "160207",
-          "name": "エステ"
-        },
-        {
-          "id": "160099",
-          "name": "オホ声"
-        },
-        {
-          "id": "1034",
-          "name": "ギャル"
-        },
-        {
-          "id": "7110",
-          "name": "シミュレーション"
-        },
-        {
-          "id": "160253",
-          "name": "マッサージ"
-        },
-        {
-          "id": "152004",
-          "name": "ラブラブ・あまあま"
-        },
-        {
-          "id": "160144",
-          "name": "乳首責め"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        }
-      ],
-      "circle": {
-        "id": "214599",
-        "name": "OKKSG"
-      },
-      "release_date": "2026-12-09",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_843664/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_843664%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_843664/d_843664pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/game/d_843664/d_843664jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_843664/d_843664jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_843664/d_843664jp-003.jpg"
-      ],
-      "content_type": "game",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 64,
-      "previous_rank": 65,
-      "rank_change": 1,
-      "status": "up",
-      "trend_score": 10,
-      "consecutive_appearances": 72,
-      "momentum": "NONE",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": false,
-      "strong_hot_sale": false,
-      "sale_score": 0
-    },
-    {
-      "rank": 65,
-      "id": "d_858388",
-      "key": "d_858388",
-      "title": "冒険者ちゃんとえっちな冒険6",
-      "price": 1402,
-      "regular_price": 1650,
-      "discount_rate": 15,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 3,
-      "review_average": 3.0,
-      "genres": [
-        {
-          "id": "153003",
-          "name": "おっぱい"
-        },
-        {
-          "id": "5005",
-          "name": "アナル"
-        },
-        {
-          "id": "5019",
-          "name": "パイズリ"
-        },
-        {
-          "id": "17",
-          "name": "ファンタジー"
-        },
-        {
-          "id": "5002",
-          "name": "フェラ"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "156021",
-          "name": "専売"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "25",
-          "name": "拘束"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        },
-        {
-          "id": "5010",
-          "name": "監禁"
-        },
-        {
-          "id": "4020",
-          "name": "野外・露出"
-        }
-      ],
-      "circle": {
-        "id": "73114",
-        "name": "しぐれえび"
-      },
-      "release_date": "2026-12-15",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_858388/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_858388%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_858388/d_858388pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_858388/d_858388jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_858388/d_858388jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_858388/d_858388jp-003.jpg"
-      ],
-      "content_type": "comic",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 65,
-      "previous_rank": 64,
-      "rank_change": -1,
-      "status": "down",
-      "trend_score": 10,
-      "consecutive_appearances": 50,
-      "momentum": "NONE",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": false,
-      "strong_hot_sale": false,
-      "sale_score": 0
-    },
-    {
-      "rank": 66,
       "id": "d_871252",
       "key": "d_871252",
       "title": "催●オフィス 〜催●アプリで女上司・同期・受付嬢・女社長 社内の女8人を言いなりにする20日間〜",
@@ -6338,12 +6146,12 @@
       "content_type": "game",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 66,
+      "current_rank": 64,
       "previous_rank": 66,
-      "rank_change": 0,
-      "status": "stay",
+      "rank_change": 2,
+      "status": "up",
       "trend_score": 10,
-      "consecutive_appearances": 20,
+      "consecutive_appearances": 21,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -6352,7 +6160,7 @@
       "sale_score": 10
     },
     {
-      "rank": 67,
+      "rank": 65,
       "id": "d_871001",
       "key": "d_871001",
       "title": "最中かーる大全集",
@@ -6435,12 +6243,12 @@
       "content_type": "cg",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 67,
+      "current_rank": 65,
       "previous_rank": 67,
-      "rank_change": 0,
-      "status": "stay",
+      "rank_change": 2,
+      "status": "up",
       "trend_score": 10,
-      "consecutive_appearances": 16,
+      "consecutive_appearances": 17,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -6449,7 +6257,104 @@
       "sale_score": 15
     },
     {
-      "rank": 68,
+      "rank": 66,
+      "id": "d_843664",
+      "key": "d_843664",
+      "title": "もみんちゅ！ 〜個人マッサージ店はセイコウ中〜",
+      "price": 2970,
+      "regular_price": 3300,
+      "discount_rate": 10,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 11,
+      "review_average": 4.91,
+      "genres": [
+        {
+          "id": "12",
+          "name": "3DCG"
+        },
+        {
+          "id": "155001",
+          "name": "おさわり"
+        },
+        {
+          "id": "5003",
+          "name": "ぶっかけ"
+        },
+        {
+          "id": "160207",
+          "name": "エステ"
+        },
+        {
+          "id": "160099",
+          "name": "オホ声"
+        },
+        {
+          "id": "1034",
+          "name": "ギャル"
+        },
+        {
+          "id": "7110",
+          "name": "シミュレーション"
+        },
+        {
+          "id": "160253",
+          "name": "マッサージ"
+        },
+        {
+          "id": "152004",
+          "name": "ラブラブ・あまあま"
+        },
+        {
+          "id": "160144",
+          "name": "乳首責め"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        }
+      ],
+      "circle": {
+        "id": "214599",
+        "name": "OKKSG"
+      },
+      "release_date": "2026-12-09",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_843664/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_843664%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_843664/d_843664pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/game/d_843664/d_843664jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_843664/d_843664jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_843664/d_843664jp-003.jpg"
+      ],
+      "content_type": "game",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 66,
+      "previous_rank": 64,
+      "rank_change": -2,
+      "status": "down",
+      "trend_score": 10,
+      "consecutive_appearances": 73,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": false,
+      "strong_hot_sale": false,
+      "sale_score": 0
+    },
+    {
+      "rank": 67,
       "id": "d_864159",
       "key": "d_864159",
       "title": "妹と性行為実習することになった話2",
@@ -6532,12 +6437,210 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 68,
-      "previous_rank": 70,
-      "rank_change": 2,
+      "current_rank": 67,
+      "previous_rank": 68,
+      "rank_change": 1,
       "status": "up",
       "trend_score": 10,
-      "consecutive_appearances": 16,
+      "consecutive_appearances": 17,
+      "momentum": "UP",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": false,
+      "strong_hot_sale": false,
+      "sale_score": 0
+    },
+    {
+      "rank": 68,
+      "id": "d_844519",
+      "key": "d_844519",
+      "title": "【フルアニメ×フルボイス】ギャル上等〜「セックスOK」の恋愛リアリティーショーで童貞が巨根無双する話〜",
+      "price": 1980,
+      "regular_price": 3960,
+      "discount_rate": 50,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 1706,
+      "review_average": 4.76,
+      "genres": [
+        {
+          "id": "5022",
+          "name": "3P・4P"
+        },
+        {
+          "id": "4127",
+          "name": "アドベンチャー"
+        },
+        {
+          "id": "1034",
+          "name": "ギャル"
+        },
+        {
+          "id": "5071",
+          "name": "ハーレム"
+        },
+        {
+          "id": "5019",
+          "name": "パイズリ"
+        },
+        {
+          "id": "5002",
+          "name": "フェラ"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "48",
+          "name": "制服"
+        },
+        {
+          "id": "156021",
+          "name": "専売"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "3008",
+          "name": "水着"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        },
+        {
+          "id": "4020",
+          "name": "野外・露出"
+        }
+      ],
+      "circle": {
+        "id": "210532",
+        "name": "okita"
+      },
+      "release_date": "2026-11-13",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_844519/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_844519%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_844519/d_844519pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/game/d_844519/d_844519jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_844519/d_844519jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_844519/d_844519jp-003.jpg"
+      ],
+      "content_type": "game",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 68,
+      "previous_rank": 71,
+      "rank_change": 3,
+      "status": "up",
+      "trend_score": 10,
+      "consecutive_appearances": 178,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": true,
+      "strong_hot_sale": false,
+      "sale_score": 25
+    },
+    {
+      "rank": 69,
+      "id": "d_858388",
+      "key": "d_858388",
+      "title": "冒険者ちゃんとえっちな冒険6",
+      "price": 1402,
+      "regular_price": 1650,
+      "discount_rate": 15,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 3,
+      "review_average": 3.0,
+      "genres": [
+        {
+          "id": "153003",
+          "name": "おっぱい"
+        },
+        {
+          "id": "5005",
+          "name": "アナル"
+        },
+        {
+          "id": "5019",
+          "name": "パイズリ"
+        },
+        {
+          "id": "17",
+          "name": "ファンタジー"
+        },
+        {
+          "id": "5002",
+          "name": "フェラ"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "156021",
+          "name": "専売"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "25",
+          "name": "拘束"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        },
+        {
+          "id": "5010",
+          "name": "監禁"
+        },
+        {
+          "id": "4020",
+          "name": "野外・露出"
+        }
+      ],
+      "circle": {
+        "id": "73114",
+        "name": "しぐれえび"
+      },
+      "release_date": "2026-12-15",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_858388/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_858388%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_858388/d_858388pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_858388/d_858388jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_858388/d_858388jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_858388/d_858388jp-003.jpg"
+      ],
+      "content_type": "comic",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 69,
+      "previous_rank": 65,
+      "rank_change": -4,
+      "status": "down",
+      "trend_score": 10,
+      "consecutive_appearances": 51,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -6546,7 +6649,100 @@
       "sale_score": 0
     },
     {
-      "rank": 69,
+      "rank": 70,
+      "id": "d_562633",
+      "key": "d_562633",
+      "title": "デカ乳ギャルな親友の妹に抜かれまくったなんて絶対に言えない！",
+      "price": 66,
+      "regular_price": 660,
+      "discount_rate": 90,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 13,
+      "review_average": 4.85,
+      "genres": [
+        {
+          "id": "5019",
+          "name": "パイズリ"
+        },
+        {
+          "id": "5002",
+          "name": "フェラ"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "48",
+          "name": "制服"
+        },
+        {
+          "id": "160057",
+          "name": "口内射精"
+        },
+        {
+          "id": "155026",
+          "name": "和姦"
+        },
+        {
+          "id": "160106",
+          "name": "女性優位"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "3008",
+          "name": "水着"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        },
+        {
+          "id": "160228",
+          "name": "白ギャル"
+        },
+        {
+          "id": "153022",
+          "name": "純愛"
+        }
+      ],
+      "circle": {
+        "id": "202935",
+        "name": "みっつまん"
+      },
+      "release_date": "2025-04-27",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_562633/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_562633%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_562633/d_562633pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_562633/d_562633jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_562633/d_562633jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_562633/d_562633jp-003.jpg"
+      ],
+      "content_type": "comic",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 70,
+      "previous_rank": 70,
+      "rank_change": 0,
+      "status": "stay",
+      "trend_score": 10,
+      "consecutive_appearances": 15,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": true,
+      "strong_hot_sale": false,
+      "sale_score": 25
+    },
+    {
+      "rank": 71,
       "id": "d_788967",
       "key": "d_788967",
       "title": "ぼくのみだらななつやすみ",
@@ -6633,206 +6829,12 @@
       "content_type": "game",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 69,
-      "previous_rank": 68,
-      "rank_change": -1,
+      "current_rank": 71,
+      "previous_rank": 69,
+      "rank_change": -2,
       "status": "down",
       "trend_score": 10,
-      "consecutive_appearances": 121,
-      "momentum": "NONE",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": true,
-      "strong_hot_sale": false,
-      "sale_score": 25
-    },
-    {
-      "rank": 70,
-      "id": "d_562633",
-      "key": "d_562633",
-      "title": "デカ乳ギャルな親友の妹に抜かれまくったなんて絶対に言えない！",
-      "price": 10,
-      "regular_price": 660,
-      "discount_rate": 98,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 13,
-      "review_average": 4.85,
-      "genres": [
-        {
-          "id": "5019",
-          "name": "パイズリ"
-        },
-        {
-          "id": "5002",
-          "name": "フェラ"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "48",
-          "name": "制服"
-        },
-        {
-          "id": "160057",
-          "name": "口内射精"
-        },
-        {
-          "id": "155026",
-          "name": "和姦"
-        },
-        {
-          "id": "160106",
-          "name": "女性優位"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "3008",
-          "name": "水着"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        },
-        {
-          "id": "160228",
-          "name": "白ギャル"
-        },
-        {
-          "id": "153022",
-          "name": "純愛"
-        }
-      ],
-      "circle": {
-        "id": "202935",
-        "name": "みっつまん"
-      },
-      "release_date": "2025-04-27",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_562633/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_562633%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_562633/d_562633pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_562633/d_562633jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_562633/d_562633jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_562633/d_562633jp-003.jpg"
-      ],
-      "content_type": "comic",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 70,
-      "previous_rank": 73,
-      "rank_change": 3,
-      "status": "up",
-      "trend_score": 10,
-      "consecutive_appearances": 14,
-      "momentum": "UP",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": true,
-      "strong_hot_sale": false,
-      "sale_score": 25
-    },
-    {
-      "rank": 71,
-      "id": "d_844519",
-      "key": "d_844519",
-      "title": "【フルアニメ×フルボイス】ギャル上等〜「セックスOK」の恋愛リアリティーショーで童貞が巨根無双する話〜",
-      "price": 1980,
-      "regular_price": 3960,
-      "discount_rate": 50,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 1698,
-      "review_average": 4.76,
-      "genres": [
-        {
-          "id": "5022",
-          "name": "3P・4P"
-        },
-        {
-          "id": "4127",
-          "name": "アドベンチャー"
-        },
-        {
-          "id": "1034",
-          "name": "ギャル"
-        },
-        {
-          "id": "5071",
-          "name": "ハーレム"
-        },
-        {
-          "id": "5019",
-          "name": "パイズリ"
-        },
-        {
-          "id": "5002",
-          "name": "フェラ"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "48",
-          "name": "制服"
-        },
-        {
-          "id": "156021",
-          "name": "専売"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "3008",
-          "name": "水着"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        },
-        {
-          "id": "4020",
-          "name": "野外・露出"
-        }
-      ],
-      "circle": {
-        "id": "210532",
-        "name": "okita"
-      },
-      "release_date": "2026-11-13",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_844519/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_844519%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_844519/d_844519pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/game/d_844519/d_844519jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_844519/d_844519jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_844519/d_844519jp-003.jpg"
-      ],
-      "content_type": "game",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 71,
-      "previous_rank": 71,
-      "rank_change": 0,
-      "status": "stay",
-      "trend_score": 10,
-      "consecutive_appearances": 177,
+      "consecutive_appearances": 122,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -6925,11 +6927,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 72,
-      "previous_rank": 69,
-      "rank_change": -3,
-      "status": "down",
+      "previous_rank": 72,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 44,
+      "consecutive_appearances": 45,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -6939,374 +6941,6 @@
     },
     {
       "rank": 73,
-      "id": "d_869991",
-      "key": "d_869991",
-      "title": "NTRエステ  〜突け！人妻の秘孔！〜",
-      "price": 2898,
-      "regular_price": 3410,
-      "discount_rate": 15,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 5,
-      "review_average": 4.8,
-      "genres": [
-        {
-          "id": "155001",
-          "name": "おさわり"
-        },
-        {
-          "id": "160145",
-          "name": "クリ責め"
-        },
-        {
-          "id": "7110",
-          "name": "シミュレーション"
-        },
-        {
-          "id": "160253",
-          "name": "マッサージ"
-        },
-        {
-          "id": "160144",
-          "name": "乳首責め"
-        },
-        {
-          "id": "1039",
-          "name": "人妻・主婦"
-        },
-        {
-          "id": "160195",
-          "name": "壁尻"
-        },
-        {
-          "id": "160223",
-          "name": "寝取り・NTR"
-        },
-        {
-          "id": "4111",
-          "name": "寝取り・寝取られ・NTR"
-        },
-        {
-          "id": "160208",
-          "name": "感覚遮断"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        },
-        {
-          "id": "160061",
-          "name": "睡眠姦"
-        }
-      ],
-      "circle": {
-        "id": "240571",
-        "name": "ぱこぱんb"
-      },
-      "release_date": "2026-12-18",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_869991/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_869991%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_869991/d_869991pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/game/d_869991/d_869991jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_869991/d_869991jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_869991/d_869991jp-003.jpg"
-      ],
-      "content_type": "game",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 73,
-      "previous_rank": 74,
-      "rank_change": 1,
-      "status": "up",
-      "trend_score": 10,
-      "consecutive_appearances": 10,
-      "momentum": "NONE",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": false,
-      "strong_hot_sale": false,
-      "sale_score": 0
-    },
-    {
-      "rank": 74,
-      "id": "d_312890",
-      "key": "d_312890",
-      "title": "女子寮管理人の僕はギャル寮生に振り回されてます",
-      "price": 10,
-      "regular_price": 880,
-      "discount_rate": 99,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 49,
-      "review_average": 4.73,
-      "genres": [
-        {
-          "id": "153003",
-          "name": "おっぱい"
-        },
-        {
-          "id": "1034",
-          "name": "ギャル"
-        },
-        {
-          "id": "5071",
-          "name": "ハーレム"
-        },
-        {
-          "id": "5002",
-          "name": "フェラ"
-        },
-        {
-          "id": "160092",
-          "name": "ロングヘア"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "48",
-          "name": "制服"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "152014",
-          "name": "日常・生活"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        },
-        {
-          "id": "154025",
-          "name": "金髪"
-        }
-      ],
-      "circle": {
-        "id": "201991",
-        "name": "猫耳と黒マスク"
-      },
-      "release_date": "2023-12-05",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_312890/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_312890%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_312890/d_312890pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_312890/d_312890jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_312890/d_312890jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_312890/d_312890jp-003.jpg"
-      ],
-      "content_type": "comic",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 74,
-      "previous_rank": 78,
-      "rank_change": 4,
-      "status": "up",
-      "trend_score": 10,
-      "consecutive_appearances": 11,
-      "momentum": "UP",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": true,
-      "strong_hot_sale": false,
-      "sale_score": 25
-    },
-    {
-      "rank": 75,
-      "id": "d_830658",
-      "key": "d_830658",
-      "title": "デスクトップハート 〜PCに住んでる、お着替えっちな彼女〜",
-      "price": 2673,
-      "regular_price": 2970,
-      "discount_rate": 10,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 9,
-      "review_average": 4.56,
-      "genres": [
-        {
-          "id": "12",
-          "name": "3DCG"
-        },
-        {
-          "id": "153003",
-          "name": "おっぱい"
-        },
-        {
-          "id": "5017",
-          "name": "おもちゃ"
-        },
-        {
-          "id": "4031",
-          "name": "コスプレ"
-        },
-        {
-          "id": "7110",
-          "name": "シミュレーション"
-        },
-        {
-          "id": "37",
-          "name": "デモ・体験版あり"
-        },
-        {
-          "id": "1008",
-          "name": "メイド"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        },
-        {
-          "id": "153031",
-          "name": "萌え"
-        },
-        {
-          "id": "6149",
-          "name": "超乳"
-        },
-        {
-          "id": "15",
-          "name": "音声付き"
-        }
-      ],
-      "circle": {
-        "id": "234292",
-        "name": "ぴんくペンギン"
-      },
-      "release_date": "2026-12-12",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_830658/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_830658%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_830658/d_830658pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/game/d_830658/d_830658jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_830658/d_830658jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/game/d_830658/d_830658jp-003.jpg"
-      ],
-      "content_type": "game",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 75,
-      "previous_rank": 75,
-      "rank_change": 0,
-      "status": "stay",
-      "trend_score": 10,
-      "consecutive_appearances": 54,
-      "momentum": "NONE",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": false,
-      "strong_hot_sale": false,
-      "sale_score": 0
-    },
-    {
-      "rank": 76,
-      "id": "d_128696",
-      "key": "d_128696",
-      "title": "週末のたわわ7ハーレムルート",
-      "price": 10,
-      "regular_price": 660,
-      "discount_rate": 98,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 20,
-      "review_average": 4.55,
-      "genres": [
-        {
-          "id": "153003",
-          "name": "おっぱい"
-        },
-        {
-          "id": "4019",
-          "name": "パイパン"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "1039",
-          "name": "人妻・主婦"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "154044",
-          "name": "母親"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        },
-        {
-          "id": "6149",
-          "name": "超乳"
-        }
-      ],
-      "circle": {
-        "id": "72750",
-        "name": "生クリームびより"
-      },
-      "release_date": "2018-05-01",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_128696/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_128696%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_128696/d_128696pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_128696/d_128696jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_128696/d_128696jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_128696/d_128696jp-003.jpg"
-      ],
-      "content_type": "comic",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 76,
-      "previous_rank": 79,
-      "rank_change": 3,
-      "status": "up",
-      "trend_score": 10,
-      "consecutive_appearances": 11,
-      "momentum": "UP",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": true,
-      "strong_hot_sale": false,
-      "sale_score": 25
-    },
-    {
-      "rank": 77,
       "id": "d_812773",
       "key": "d_812773",
       "title": "新妻、堕ちる2",
@@ -7393,12 +7027,12 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 77,
-      "previous_rank": 80,
-      "rank_change": 3,
+      "current_rank": 73,
+      "previous_rank": 77,
+      "rank_change": 4,
       "status": "up",
       "trend_score": 10,
-      "consecutive_appearances": 5,
+      "consecutive_appearances": 6,
       "momentum": "UP",
       "strong_momentum": false,
       "sale_events": [],
@@ -7407,47 +7041,51 @@
       "sale_score": 15
     },
     {
-      "rank": 78,
-      "id": "d_863826",
-      "key": "d_863826",
-      "title": "セフレのクールなダウナーお姉さんに惚れ薬を飲ませたら「孕ませて」と泣きつかれたんだが",
-      "price": 990,
-      "regular_price": 1980,
-      "discount_rate": 50,
+      "rank": 74,
+      "id": "d_830658",
+      "key": "d_830658",
+      "title": "デスクトップハート 〜PCに住んでる、お着替えっちな彼女〜",
+      "price": 2673,
+      "regular_price": 2970,
+      "discount_rate": 10,
       "on_sale": true,
       "campaign": null,
       "sale_end_raw": null,
       "sale_end": null,
-      "review_count": null,
-      "review_average": null,
+      "review_count": 9,
+      "review_average": 4.56,
       "genres": [
+        {
+          "id": "12",
+          "name": "3DCG"
+        },
         {
           "id": "153003",
           "name": "おっぱい"
         },
         {
-          "id": "5002",
-          "name": "フェラ"
+          "id": "5017",
+          "name": "おもちゃ"
         },
         {
-          "id": "152004",
-          "name": "ラブラブ・あまあま"
+          "id": "4031",
+          "name": "コスプレ"
         },
         {
-          "id": "5001",
-          "name": "中出し"
+          "id": "7110",
+          "name": "シミュレーション"
         },
         {
-          "id": "154034",
-          "name": "先輩"
+          "id": "37",
+          "name": "デモ・体験版あり"
         },
         {
-          "id": "156021",
-          "name": "専売"
+          "id": "1008",
+          "name": "メイド"
         },
         {
-          "id": "160159",
-          "name": "後背位／バック"
+          "id": "2001",
+          "name": "巨乳"
         },
         {
           "id": "156023",
@@ -7456,27 +7094,132 @@
         {
           "id": "156022",
           "name": "男性向け"
+        },
+        {
+          "id": "153031",
+          "name": "萌え"
+        },
+        {
+          "id": "6149",
+          "name": "超乳"
+        },
+        {
+          "id": "15",
+          "name": "音声付き"
         }
       ],
       "circle": {
-        "id": "229695",
-        "name": "妄想体験コミック@MTコミック"
+        "id": "234292",
+        "name": "ぴんくペンギン"
       },
-      "release_date": "2026-12-11",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_863826/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_863826%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_863826/d_863826pl.jpg",
+      "release_date": "2026-12-12",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_830658/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_830658%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_830658/d_830658pl.jpg",
       "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_863826/d_863826jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_863826/d_863826jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_863826/d_863826jp-003.jpg"
+        "https://doujin-assets.dmm.co.jp/digital/game/d_830658/d_830658jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_830658/d_830658jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_830658/d_830658jp-003.jpg"
+      ],
+      "content_type": "game",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 74,
+      "previous_rank": 75,
+      "rank_change": 1,
+      "status": "up",
+      "trend_score": 10,
+      "consecutive_appearances": 55,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": false,
+      "strong_hot_sale": false,
+      "sale_score": 0
+    },
+    {
+      "rank": 75,
+      "id": "d_312890",
+      "key": "d_312890",
+      "title": "女子寮管理人の僕はギャル寮生に振り回されてます",
+      "price": 440,
+      "regular_price": 880,
+      "discount_rate": 50,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 49,
+      "review_average": 4.73,
+      "genres": [
+        {
+          "id": "153003",
+          "name": "おっぱい"
+        },
+        {
+          "id": "1034",
+          "name": "ギャル"
+        },
+        {
+          "id": "5071",
+          "name": "ハーレム"
+        },
+        {
+          "id": "5002",
+          "name": "フェラ"
+        },
+        {
+          "id": "160092",
+          "name": "ロングヘア"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "48",
+          "name": "制服"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "152014",
+          "name": "日常・生活"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        },
+        {
+          "id": "154025",
+          "name": "金髪"
+        }
+      ],
+      "circle": {
+        "id": "201991",
+        "name": "猫耳と黒マスク"
+      },
+      "release_date": "2023-12-05",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_312890/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_312890%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_312890/d_312890pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_312890/d_312890jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_312890/d_312890jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_312890/d_312890jp-003.jpg"
       ],
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 78,
-      "previous_rank": 72,
-      "rank_change": -6,
+      "current_rank": 75,
+      "previous_rank": 74,
+      "rank_change": -1,
       "status": "down",
       "trend_score": 10,
       "consecutive_appearances": 12,
@@ -7488,7 +7231,185 @@
       "sale_score": 25
     },
     {
-      "rank": 79,
+      "rank": 76,
+      "id": "d_128696",
+      "key": "d_128696",
+      "title": "週末のたわわ7ハーレムルート",
+      "price": 330,
+      "regular_price": 660,
+      "discount_rate": 50,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 20,
+      "review_average": 4.55,
+      "genres": [
+        {
+          "id": "153003",
+          "name": "おっぱい"
+        },
+        {
+          "id": "4019",
+          "name": "パイパン"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "1039",
+          "name": "人妻・主婦"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "154044",
+          "name": "母親"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        },
+        {
+          "id": "6149",
+          "name": "超乳"
+        }
+      ],
+      "circle": {
+        "id": "72750",
+        "name": "生クリームびより"
+      },
+      "release_date": "2018-05-01",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_128696/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_128696%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_128696/d_128696pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_128696/d_128696jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_128696/d_128696jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_128696/d_128696jp-003.jpg"
+      ],
+      "content_type": "comic",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 76,
+      "previous_rank": 76,
+      "rank_change": 0,
+      "status": "stay",
+      "trend_score": 10,
+      "consecutive_appearances": 12,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": true,
+      "strong_hot_sale": false,
+      "sale_score": 25
+    },
+    {
+      "rank": 77,
+      "id": "d_869991",
+      "key": "d_869991",
+      "title": "NTRエステ  〜突け！人妻の秘孔！〜",
+      "price": 2898,
+      "regular_price": 3410,
+      "discount_rate": 15,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 5,
+      "review_average": 4.8,
+      "genres": [
+        {
+          "id": "155001",
+          "name": "おさわり"
+        },
+        {
+          "id": "160145",
+          "name": "クリ責め"
+        },
+        {
+          "id": "7110",
+          "name": "シミュレーション"
+        },
+        {
+          "id": "160253",
+          "name": "マッサージ"
+        },
+        {
+          "id": "160144",
+          "name": "乳首責め"
+        },
+        {
+          "id": "1039",
+          "name": "人妻・主婦"
+        },
+        {
+          "id": "160195",
+          "name": "壁尻"
+        },
+        {
+          "id": "160223",
+          "name": "寝取り・NTR"
+        },
+        {
+          "id": "4111",
+          "name": "寝取り・寝取られ・NTR"
+        },
+        {
+          "id": "160208",
+          "name": "感覚遮断"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        },
+        {
+          "id": "160061",
+          "name": "睡眠姦"
+        }
+      ],
+      "circle": {
+        "id": "240571",
+        "name": "ぱこぱんb"
+      },
+      "release_date": "2026-12-18",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_869991/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_869991%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/game/d_869991/d_869991pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/game/d_869991/d_869991jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_869991/d_869991jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/game/d_869991/d_869991jp-003.jpg"
+      ],
+      "content_type": "game",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 77,
+      "previous_rank": 73,
+      "rank_change": -4,
+      "status": "down",
+      "trend_score": 10,
+      "consecutive_appearances": 11,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": false,
+      "strong_hot_sale": false,
+      "sale_score": 0
+    },
+    {
+      "rank": 78,
       "id": "d_828017",
       "key": "d_828017",
       "title": "憧れの爆乳奥さんに生でびゅるびゅるする中出し不倫生活",
@@ -7567,12 +7488,12 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 79,
-      "previous_rank": 77,
-      "rank_change": -2,
-      "status": "down",
+      "current_rank": 78,
+      "previous_rank": 79,
+      "rank_change": 1,
+      "status": "up",
       "trend_score": 10,
-      "consecutive_appearances": 175,
+      "consecutive_appearances": 176,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -7581,7 +7502,7 @@
       "sale_score": 25
     },
     {
-      "rank": 80,
+      "rank": 79,
       "id": "d_617678",
       "key": "d_617678",
       "title": "冒険者ちゃんとえっちな冒険 総集編",
@@ -7660,199 +7581,13 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 80,
-      "previous_rank": 76,
-      "rank_change": -4,
-      "status": "down",
-      "trend_score": 10,
-      "consecutive_appearances": 44,
-      "momentum": "NONE",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": true,
-      "strong_hot_sale": false,
-      "sale_score": 25
-    },
-    {
-      "rank": 81,
-      "id": "d_690707",
-      "key": "d_690707",
-      "title": "陰キャ転校生はセックス最強 - 仕組まれた性交祭編 -",
-      "price": 792,
-      "regular_price": 990,
-      "discount_rate": 20,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 6,
-      "review_average": 4.83,
-      "genres": [
-        {
-          "id": "153003",
-          "name": "おっぱい"
-        },
-        {
-          "id": "153004",
-          "name": "お尻・ヒップ"
-        },
-        {
-          "id": "153001",
-          "name": "オールハッピー"
-        },
-        {
-          "id": "4096",
-          "name": "スポーツ"
-        },
-        {
-          "id": "5002",
-          "name": "フェラ"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "3001",
-          "name": "体操着・ブルマ"
-        },
-        {
-          "id": "553",
-          "name": "学園もの"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        },
-        {
-          "id": "160052",
-          "name": "青姦"
-        }
-      ],
-      "circle": {
-        "id": "216523",
-        "name": "こっとろん"
-      },
-      "release_date": "2025-12-04",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_690707/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_690707%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_690707/d_690707pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_690707/d_690707jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_690707/d_690707jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_690707/d_690707jp-003.jpg"
-      ],
-      "content_type": "comic",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 81,
-      "previous_rank": 81,
-      "rank_change": 0,
-      "status": "stay",
-      "trend_score": 10,
-      "consecutive_appearances": 29,
-      "momentum": "NONE",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": false,
-      "strong_hot_sale": false,
-      "sale_score": 10
-    },
-    {
-      "rank": 82,
-      "id": "d_214358",
-      "key": "d_214358",
-      "title": "自治会の人妻はとてもHでした。2 地区センター職員 中原恵子編",
-      "price": 10,
-      "regular_price": 550,
-      "discount_rate": 98,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 66,
-      "review_average": 4.89,
-      "genres": [
-        {
-          "id": "5008",
-          "name": "オナニー"
-        },
-        {
-          "id": "160010",
-          "name": "キス"
-        },
-        {
-          "id": "5002",
-          "name": "フェラ"
-        },
-        {
-          "id": "151020",
-          "name": "下着"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "1039",
-          "name": "人妻・主婦"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "5011",
-          "name": "放尿・お漏らし"
-        },
-        {
-          "id": "152014",
-          "name": "日常・生活"
-        },
-        {
-          "id": "152016",
-          "name": "浮気"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        }
-      ],
-      "circle": {
-        "id": "77239",
-        "name": "HGTラボ"
-      },
-      "release_date": "2021-12-06",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_214358/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_214358%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_214358/d_214358pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_214358/d_214358jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_214358/d_214358jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_214358/d_214358jp-003.jpg"
-      ],
-      "content_type": "comic",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 82,
-      "previous_rank": 83,
+      "current_rank": 79,
+      "previous_rank": 80,
       "rank_change": 1,
       "status": "up",
       "trend_score": 10,
-      "consecutive_appearances": 10,
-      "momentum": "UP",
+      "consecutive_appearances": 45,
+      "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
       "hot_sale": true,
@@ -7860,92 +7595,7 @@
       "sale_score": 25
     },
     {
-      "rank": 83,
-      "id": "d_201815",
-      "key": "d_201815",
-      "title": "えっちな女が居ると噂の公園にクラスメイトが出てきた話。",
-      "price": 10,
-      "regular_price": 770,
-      "discount_rate": 99,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 11,
-      "review_average": 4.09,
-      "genres": [
-        {
-          "id": "300419",
-          "name": "2021GW"
-        },
-        {
-          "id": "153003",
-          "name": "おっぱい"
-        },
-        {
-          "id": "5019",
-          "name": "パイズリ"
-        },
-        {
-          "id": "5002",
-          "name": "フェラ"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "5011",
-          "name": "放尿・お漏らし"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        },
-        {
-          "id": "4020",
-          "name": "野外・露出"
-        }
-      ],
-      "circle": {
-        "id": "70823",
-        "name": "65535あべぬー"
-      },
-      "release_date": "2021-04-29",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_201815/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_201815%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_201815/d_201815pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_201815/d_201815jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_201815/d_201815jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_201815/d_201815jp-003.jpg"
-      ],
-      "content_type": "comic",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 83,
-      "previous_rank": 85,
-      "rank_change": 2,
-      "status": "up",
-      "trend_score": 10,
-      "consecutive_appearances": 8,
-      "momentum": "UP",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": true,
-      "strong_hot_sale": false,
-      "sale_score": 25
-    },
-    {
-      "rank": 84,
+      "rank": 80,
       "id": "d_847072",
       "key": "d_847072",
       "title": "ヒプノワーカー〜催◯アプリでやりたい放題〜",
@@ -8032,18 +7682,372 @@
       "content_type": "game",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 84,
-      "previous_rank": 82,
-      "rank_change": -2,
-      "status": "down",
+      "current_rank": 80,
+      "previous_rank": 84,
+      "rank_change": 4,
+      "status": "up",
       "trend_score": 10,
-      "consecutive_appearances": 173,
+      "consecutive_appearances": 174,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
       "hot_sale": false,
       "strong_hot_sale": false,
       "sale_score": 0
+    },
+    {
+      "rank": 81,
+      "id": "d_214358",
+      "key": "d_214358",
+      "title": "自治会の人妻はとてもHでした。2 地区センター職員 中原恵子編",
+      "price": 550,
+      "regular_price": 550,
+      "discount_rate": null,
+      "on_sale": false,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 66,
+      "review_average": 4.89,
+      "genres": [
+        {
+          "id": "5008",
+          "name": "オナニー"
+        },
+        {
+          "id": "160010",
+          "name": "キス"
+        },
+        {
+          "id": "5002",
+          "name": "フェラ"
+        },
+        {
+          "id": "151020",
+          "name": "下着"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "1039",
+          "name": "人妻・主婦"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "5011",
+          "name": "放尿・お漏らし"
+        },
+        {
+          "id": "152014",
+          "name": "日常・生活"
+        },
+        {
+          "id": "152016",
+          "name": "浮気"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        }
+      ],
+      "circle": {
+        "id": "77239",
+        "name": "HGTラボ"
+      },
+      "release_date": "2021-12-06",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_214358/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_214358%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_214358/d_214358pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_214358/d_214358jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_214358/d_214358jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_214358/d_214358jp-003.jpg"
+      ],
+      "content_type": "comic",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 81,
+      "previous_rank": 82,
+      "rank_change": 1,
+      "status": "up",
+      "trend_score": 10,
+      "consecutive_appearances": 11,
+      "momentum": "UP",
+      "strong_momentum": false,
+      "sale_events": [
+        "sale_end"
+      ],
+      "hot_sale": false,
+      "strong_hot_sale": false,
+      "sale_score": 0
+    },
+    {
+      "rank": 82,
+      "id": "d_863826",
+      "key": "d_863826",
+      "title": "セフレのクールなダウナーお姉さんに惚れ薬を飲ませたら「孕ませて」と泣きつかれたんだが",
+      "price": 990,
+      "regular_price": 1980,
+      "discount_rate": 50,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": null,
+      "review_average": null,
+      "genres": [
+        {
+          "id": "153003",
+          "name": "おっぱい"
+        },
+        {
+          "id": "5002",
+          "name": "フェラ"
+        },
+        {
+          "id": "152004",
+          "name": "ラブラブ・あまあま"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "154034",
+          "name": "先輩"
+        },
+        {
+          "id": "156021",
+          "name": "専売"
+        },
+        {
+          "id": "160159",
+          "name": "後背位／バック"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        }
+      ],
+      "circle": {
+        "id": "229695",
+        "name": "妄想体験コミック@MTコミック"
+      },
+      "release_date": "2026-12-11",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_863826/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_863826%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_863826/d_863826pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_863826/d_863826jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_863826/d_863826jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_863826/d_863826jp-003.jpg"
+      ],
+      "content_type": "comic",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 82,
+      "previous_rank": 78,
+      "rank_change": -4,
+      "status": "down",
+      "trend_score": 10,
+      "consecutive_appearances": 13,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": true,
+      "strong_hot_sale": false,
+      "sale_score": 25
+    },
+    {
+      "rank": 83,
+      "id": "d_201815",
+      "key": "d_201815",
+      "title": "えっちな女が居ると噂の公園にクラスメイトが出てきた話。",
+      "price": 385,
+      "regular_price": 770,
+      "discount_rate": 50,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 11,
+      "review_average": 4.09,
+      "genres": [
+        {
+          "id": "300419",
+          "name": "2021GW"
+        },
+        {
+          "id": "153003",
+          "name": "おっぱい"
+        },
+        {
+          "id": "5019",
+          "name": "パイズリ"
+        },
+        {
+          "id": "5002",
+          "name": "フェラ"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "5011",
+          "name": "放尿・お漏らし"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        },
+        {
+          "id": "4020",
+          "name": "野外・露出"
+        }
+      ],
+      "circle": {
+        "id": "70823",
+        "name": "65535あべぬー"
+      },
+      "release_date": "2021-04-29",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_201815/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_201815%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_201815/d_201815pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_201815/d_201815jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_201815/d_201815jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_201815/d_201815jp-003.jpg"
+      ],
+      "content_type": "comic",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 83,
+      "previous_rank": 83,
+      "rank_change": 0,
+      "status": "stay",
+      "trend_score": 10,
+      "consecutive_appearances": 9,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": true,
+      "strong_hot_sale": false,
+      "sale_score": 25
+    },
+    {
+      "rank": 84,
+      "id": "d_690707",
+      "key": "d_690707",
+      "title": "陰キャ転校生はセックス最強 - 仕組まれた性交祭編 -",
+      "price": 792,
+      "regular_price": 990,
+      "discount_rate": 20,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 6,
+      "review_average": 4.83,
+      "genres": [
+        {
+          "id": "153003",
+          "name": "おっぱい"
+        },
+        {
+          "id": "153004",
+          "name": "お尻・ヒップ"
+        },
+        {
+          "id": "153001",
+          "name": "オールハッピー"
+        },
+        {
+          "id": "4096",
+          "name": "スポーツ"
+        },
+        {
+          "id": "5002",
+          "name": "フェラ"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "3001",
+          "name": "体操着・ブルマ"
+        },
+        {
+          "id": "553",
+          "name": "学園もの"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        },
+        {
+          "id": "160052",
+          "name": "青姦"
+        }
+      ],
+      "circle": {
+        "id": "216523",
+        "name": "こっとろん"
+      },
+      "release_date": "2025-12-04",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_690707/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_690707%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_690707/d_690707pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_690707/d_690707jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_690707/d_690707jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_690707/d_690707jp-003.jpg"
+      ],
+      "content_type": "comic",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 84,
+      "previous_rank": 81,
+      "rank_change": -3,
+      "status": "down",
+      "trend_score": 10,
+      "consecutive_appearances": 30,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": false,
+      "strong_hot_sale": false,
+      "sale_score": 10
     },
     {
       "rank": 85,
@@ -8126,11 +8130,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 85,
-      "previous_rank": 86,
-      "rank_change": 1,
-      "status": "up",
+      "previous_rank": 85,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 17,
+      "consecutive_appearances": 18,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -8140,101 +8144,12 @@
     },
     {
       "rank": 86,
-      "id": "d_270487",
-      "key": "d_270487",
-      "title": "おにーさん、私達とお茶しませんかぁ？6【電子特装版】",
-      "price": 10,
-      "regular_price": 880,
-      "discount_rate": 99,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 24,
-      "review_average": 4.63,
-      "genres": [
-        {
-          "id": "153003",
-          "name": "おっぱい"
-        },
-        {
-          "id": "1034",
-          "name": "ギャル"
-        },
-        {
-          "id": "38",
-          "name": "クンニ"
-        },
-        {
-          "id": "156001",
-          "name": "シリーズもの"
-        },
-        {
-          "id": "5002",
-          "name": "フェラ"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "48",
-          "name": "制服"
-        },
-        {
-          "id": "160071",
-          "name": "学生"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        }
-      ],
-      "circle": {
-        "id": "74443",
-        "name": "かみしき"
-      },
-      "release_date": "2023-06-03",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_270487/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_270487%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_270487/d_270487pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_270487/d_270487jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_270487/d_270487jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_270487/d_270487jp-003.jpg"
-      ],
-      "content_type": "comic",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 86,
-      "previous_rank": 90,
-      "rank_change": 4,
-      "status": "up",
-      "trend_score": 10,
-      "consecutive_appearances": 6,
-      "momentum": "UP",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": true,
-      "strong_hot_sale": false,
-      "sale_score": 25
-    },
-    {
-      "rank": 87,
       "id": "d_544358",
       "key": "d_544358",
       "title": "童貞大好き女学生ちゃん、絶倫童貞に敗北する―Second Memory―",
-      "price": 10,
+      "price": 495,
       "regular_price": 990,
-      "discount_rate": 99,
+      "discount_rate": 50,
       "on_sale": true,
       "campaign": null,
       "sale_end_raw": null,
@@ -8307,12 +8222,12 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 87,
-      "previous_rank": 89,
-      "rank_change": 2,
+      "current_rank": 86,
+      "previous_rank": 87,
+      "rank_change": 1,
       "status": "up",
       "trend_score": 10,
-      "consecutive_appearances": 6,
+      "consecutive_appearances": 7,
       "momentum": "UP",
       "strong_momentum": false,
       "sale_events": [],
@@ -8321,13 +8236,187 @@
       "sale_score": 25
     },
     {
+      "rank": 87,
+      "id": "d_270487",
+      "key": "d_270487",
+      "title": "おにーさん、私達とお茶しませんかぁ？6【電子特装版】",
+      "price": 440,
+      "regular_price": 880,
+      "discount_rate": 50,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 24,
+      "review_average": 4.63,
+      "genres": [
+        {
+          "id": "153003",
+          "name": "おっぱい"
+        },
+        {
+          "id": "1034",
+          "name": "ギャル"
+        },
+        {
+          "id": "38",
+          "name": "クンニ"
+        },
+        {
+          "id": "156001",
+          "name": "シリーズもの"
+        },
+        {
+          "id": "5002",
+          "name": "フェラ"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "48",
+          "name": "制服"
+        },
+        {
+          "id": "160071",
+          "name": "学生"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        }
+      ],
+      "circle": {
+        "id": "74443",
+        "name": "かみしき"
+      },
+      "release_date": "2023-06-03",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_270487/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_270487%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_270487/d_270487pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_270487/d_270487jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_270487/d_270487jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_270487/d_270487jp-003.jpg"
+      ],
+      "content_type": "comic",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 87,
+      "previous_rank": 86,
+      "rank_change": -1,
+      "status": "down",
+      "trend_score": 10,
+      "consecutive_appearances": 7,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": true,
+      "strong_hot_sale": false,
+      "sale_score": 25
+    },
+    {
       "rank": 88,
+      "id": "d_865406",
+      "key": "d_865406",
+      "title": "かんもくの子  卒業の前",
+      "price": 792,
+      "regular_price": 880,
+      "discount_rate": 10,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 6,
+      "review_average": 5.0,
+      "genres": [
+        {
+          "id": "153004",
+          "name": "お尻・ヒップ"
+        },
+        {
+          "id": "2004",
+          "name": "めがね"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "48",
+          "name": "制服"
+        },
+        {
+          "id": "553",
+          "name": "学園もの"
+        },
+        {
+          "id": "156021",
+          "name": "専売"
+        },
+        {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        },
+        {
+          "id": "153022",
+          "name": "純愛"
+        }
+      ],
+      "circle": {
+        "id": "76996",
+        "name": "イケメン帝国"
+      },
+      "release_date": "2026-12-19",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_865406/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_865406%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_865406/d_865406pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_865406/d_865406jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_865406/d_865406jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_865406/d_865406jp-003.jpg"
+      ],
+      "content_type": "comic",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 88,
+      "previous_rank": 89,
+      "rank_change": 1,
+      "status": "up",
+      "trend_score": 10,
+      "consecutive_appearances": 12,
+      "momentum": "UP",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": false,
+      "strong_hot_sale": false,
+      "sale_score": 0
+    },
+    {
+      "rank": 89,
       "id": "d_259825",
       "key": "d_259825",
       "title": "一途なお姉さんと再会したらドスケベ求婚されてセックス漬けになる話",
-      "price": 10,
+      "price": 440,
       "regular_price": 880,
-      "discount_rate": 99,
+      "discount_rate": 50,
       "on_sale": true,
       "campaign": null,
       "sale_end_raw": null,
@@ -8404,103 +8493,18 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 88,
-      "previous_rank": 93,
-      "rank_change": 5,
-      "status": "up",
-      "trend_score": 30,
-      "consecutive_appearances": 6,
-      "momentum": "UP",
+      "current_rank": 89,
+      "previous_rank": 88,
+      "rank_change": -1,
+      "status": "down",
+      "trend_score": 10,
+      "consecutive_appearances": 7,
+      "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
       "hot_sale": true,
       "strong_hot_sale": false,
-      "sale_score": 35
-    },
-    {
-      "rank": 89,
-      "id": "d_865406",
-      "key": "d_865406",
-      "title": "かんもくの子  卒業の前",
-      "price": 792,
-      "regular_price": 880,
-      "discount_rate": 10,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 6,
-      "review_average": 5.0,
-      "genres": [
-        {
-          "id": "153004",
-          "name": "お尻・ヒップ"
-        },
-        {
-          "id": "2004",
-          "name": "めがね"
-        },
-        {
-          "id": "5001",
-          "name": "中出し"
-        },
-        {
-          "id": "48",
-          "name": "制服"
-        },
-        {
-          "id": "553",
-          "name": "学園もの"
-        },
-        {
-          "id": "156021",
-          "name": "専売"
-        },
-        {
-          "id": "2001",
-          "name": "巨乳"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        },
-        {
-          "id": "153022",
-          "name": "純愛"
-        }
-      ],
-      "circle": {
-        "id": "76996",
-        "name": "イケメン帝国"
-      },
-      "release_date": "2026-12-19",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_865406/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_865406%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_865406/d_865406pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_865406/d_865406jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_865406/d_865406jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_865406/d_865406jp-003.jpg"
-      ],
-      "content_type": "comic",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 89,
-      "previous_rank": 91,
-      "rank_change": 2,
-      "status": "up",
-      "trend_score": 10,
-      "consecutive_appearances": 11,
-      "momentum": "NONE",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": false,
-      "strong_hot_sale": false,
-      "sale_score": 0
+      "sale_score": 25
     },
     {
       "rank": 90,
@@ -8591,11 +8595,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 90,
-      "previous_rank": 87,
-      "rank_change": -3,
-      "status": "down",
+      "previous_rank": 90,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 95,
+      "consecutive_appearances": 96,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -8608,9 +8612,9 @@
       "id": "d_483040",
       "key": "d_483040",
       "title": "Vanishing Reality2 〜魔娼絶醒〜",
-      "price": 10,
+      "price": 440,
       "regular_price": 880,
-      "discount_rate": 99,
+      "discount_rate": 50,
       "on_sale": true,
       "campaign": null,
       "sale_end_raw": null,
@@ -8688,12 +8692,12 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 91,
-      "previous_rank": 95,
-      "rank_change": 4,
-      "status": "up",
+      "previous_rank": 91,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 6,
-      "momentum": "UP",
+      "consecutive_appearances": 7,
+      "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
       "hot_sale": true,
@@ -8702,109 +8706,105 @@
     },
     {
       "rank": 92,
-      "id": "d_795644",
-      "key": "d_795644",
-      "title": "ダウナーギャルは男子奉仕委員なんかに興味ない",
-      "price": 495,
-      "regular_price": 660,
-      "discount_rate": 25,
+      "id": "d_868946",
+      "key": "d_868946",
+      "title": "田舎の猿〇キ共に俺の楽園（ハーレム）が奪われる話 7",
+      "price": 847,
+      "regular_price": 1210,
+      "discount_rate": 30,
       "on_sale": true,
       "campaign": null,
       "sale_end_raw": null,
       "sale_end": null,
-      "review_count": 34,
-      "review_average": 5.0,
+      "review_count": 1,
+      "review_average": 2.0,
       "genres": [
         {
-          "id": "153003",
-          "name": "おっぱい"
+          "id": "160168",
+          "name": "だいしゅきホールド"
         },
         {
-          "id": "1034",
-          "name": "ギャル"
+          "id": "160036",
+          "name": "わからせ"
         },
         {
-          "id": "5002",
-          "name": "フェラ"
+          "id": "160042",
+          "name": "アヘ顔"
         },
         {
-          "id": "48",
-          "name": "制服"
+          "id": "4005",
+          "name": "乱交"
         },
         {
-          "id": "553",
-          "name": "学園もの"
+          "id": "160213",
+          "name": "体格差"
         },
         {
-          "id": "156021",
-          "name": "専売"
+          "id": "160222",
+          "name": "寝取られ・NTR"
         },
         {
-          "id": "2001",
-          "name": "巨乳"
+          "id": "160223",
+          "name": "寝取り・NTR"
         },
         {
-          "id": "160146",
-          "name": "快楽堕ち"
+          "id": "4111",
+          "name": "寝取り・寝取られ・NTR"
+        },
+        {
+          "id": "160193",
+          "name": "常識改変"
         },
         {
           "id": "156023",
           "name": "成人向け"
         },
         {
-          "id": "160058",
-          "name": "潮吹き"
+          "id": "160273",
+          "name": "田舎"
         },
         {
           "id": "156022",
           "name": "男性向け"
-        },
-        {
-          "id": "154021",
-          "name": "褐色・日焼け"
-        },
-        {
-          "id": "154019",
-          "name": "陰毛・腋毛"
         }
       ],
       "circle": {
-        "id": "212311",
-        "name": "全角14字"
+        "id": "237542",
+        "name": "IS"
       },
-      "release_date": "2026-12-12",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_795644/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_795644%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_795644/d_795644pl.jpg",
+      "release_date": "2026-12-21",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_868946/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_868946%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_868946/d_868946pl.jpg",
       "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_795644/d_795644jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_795644/d_795644jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_795644/d_795644jp-003.jpg"
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_868946/d_868946jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_868946/d_868946jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_868946/d_868946jp-003.jpg"
       ],
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 92,
-      "previous_rank": 84,
-      "rank_change": -8,
-      "status": "down",
+      "previous_rank": 96,
+      "rank_change": 4,
+      "status": "up",
       "trend_score": 10,
-      "consecutive_appearances": 62,
-      "momentum": "NONE",
+      "consecutive_appearances": 3,
+      "momentum": "UP",
       "strong_momentum": false,
       "sale_events": [],
-      "hot_sale": false,
+      "hot_sale": true,
       "strong_hot_sale": false,
-      "sale_score": 10
+      "sale_score": 15
     },
     {
       "rank": 93,
       "id": "d_262437",
       "key": "d_262437",
       "title": "ヤリマンしかいない会社に入社した新卒ちゃんが！！",
-      "price": 10,
+      "price": 385,
       "regular_price": 770,
-      "discount_rate": 99,
+      "discount_rate": 50,
       "on_sale": true,
       "campaign": null,
       "sale_end_raw": null,
@@ -8878,12 +8878,12 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 93,
-      "previous_rank": 96,
-      "rank_change": 3,
-      "status": "up",
+      "previous_rank": 93,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 3,
-      "momentum": "UP",
+      "consecutive_appearances": 4,
+      "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
       "hot_sale": true,
@@ -8979,11 +8979,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 94,
-      "previous_rank": 92,
-      "rank_change": -2,
-      "status": "down",
+      "previous_rank": 94,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 174,
+      "consecutive_appearances": 175,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -8996,9 +8996,9 @@
       "id": "d_757235",
       "key": "d_757235",
       "title": "セックスレベリング 〜美人社長とダンジョン探索に行ったら全滅しそうになったのでセックスで乗り越える話〜",
-      "price": 10,
+      "price": 660,
       "regular_price": 1320,
-      "discount_rate": 99,
+      "discount_rate": 50,
       "on_sale": true,
       "campaign": null,
       "sale_end_raw": null,
@@ -9076,11 +9076,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 95,
-      "previous_rank": 99,
-      "rank_change": 4,
-      "status": "up",
-      "trend_score": 0,
-      "consecutive_appearances": 2,
+      "previous_rank": 95,
+      "rank_change": 0,
+      "status": "stay",
+      "trend_score": 10,
+      "consecutive_appearances": 3,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -9090,105 +9090,12 @@
     },
     {
       "rank": 96,
-      "id": "d_868946",
-      "key": "d_868946",
-      "title": "田舎の猿〇キ共に俺の楽園（ハーレム）が奪われる話 7",
-      "price": 847,
-      "regular_price": 1210,
-      "discount_rate": 30,
-      "on_sale": true,
-      "campaign": null,
-      "sale_end_raw": null,
-      "sale_end": null,
-      "review_count": 1,
-      "review_average": 2.0,
-      "genres": [
-        {
-          "id": "160168",
-          "name": "だいしゅきホールド"
-        },
-        {
-          "id": "160036",
-          "name": "わからせ"
-        },
-        {
-          "id": "160042",
-          "name": "アヘ顔"
-        },
-        {
-          "id": "4005",
-          "name": "乱交"
-        },
-        {
-          "id": "160213",
-          "name": "体格差"
-        },
-        {
-          "id": "160222",
-          "name": "寝取られ・NTR"
-        },
-        {
-          "id": "160223",
-          "name": "寝取り・NTR"
-        },
-        {
-          "id": "4111",
-          "name": "寝取り・寝取られ・NTR"
-        },
-        {
-          "id": "160193",
-          "name": "常識改変"
-        },
-        {
-          "id": "156023",
-          "name": "成人向け"
-        },
-        {
-          "id": "160273",
-          "name": "田舎"
-        },
-        {
-          "id": "156022",
-          "name": "男性向け"
-        }
-      ],
-      "circle": {
-        "id": "237542",
-        "name": "IS"
-      },
-      "release_date": "2026-12-21",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_868946/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_868946%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_868946/d_868946pl.jpg",
-      "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_868946/d_868946jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_868946/d_868946jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_868946/d_868946jp-003.jpg"
-      ],
-      "content_type": "comic",
-      "service": "doujin",
-      "floor": "digital_doujin",
-      "current_rank": 96,
-      "previous_rank": 100,
-      "rank_change": 4,
-      "status": "up",
-      "trend_score": 0,
-      "consecutive_appearances": 2,
-      "momentum": "NONE",
-      "strong_momentum": false,
-      "sale_events": [],
-      "hot_sale": true,
-      "strong_hot_sale": false,
-      "sale_score": 15
-    },
-    {
-      "rank": 97,
       "id": "d_712019",
       "key": "d_712019",
       "title": "膣内監禁2 爆乳爆尻元ストーカーに嫉妬されて犯●れる",
-      "price": 10,
+      "price": 440,
       "regular_price": 880,
-      "discount_rate": 99,
+      "discount_rate": 50,
       "on_sale": true,
       "campaign": null,
       "sale_end_raw": null,
@@ -9265,20 +9172,99 @@
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
-      "current_rank": 97,
-      "previous_rank": null,
-      "rank_change": 0,
-      "status": "new",
-      "trend_score": 20,
-      "consecutive_appearances": 1,
+      "current_rank": 96,
+      "previous_rank": 97,
+      "rank_change": 1,
+      "status": "up",
+      "trend_score": 0,
+      "consecutive_appearances": 2,
       "momentum": "NONE",
       "strong_momentum": false,
-      "sale_events": [
-        "sale_start"
-      ],
+      "sale_events": [],
       "hot_sale": true,
       "strong_hot_sale": false,
-      "sale_score": 45
+      "sale_score": 25
+    },
+    {
+      "rank": 97,
+      "id": "d_170117",
+      "key": "d_170117",
+      "title": "浮気と本気",
+      "price": 440,
+      "regular_price": 880,
+      "discount_rate": 50,
+      "on_sale": true,
+      "campaign": null,
+      "sale_end_raw": null,
+      "sale_end": null,
+      "review_count": 81,
+      "review_average": 4.68,
+      "genres": [
+        {
+          "id": "153003",
+          "name": "おっぱい"
+        },
+        {
+          "id": "156030",
+          "name": "コミケ97（2019冬）"
+        },
+        {
+          "id": "5019",
+          "name": "パイズリ"
+        },
+        {
+          "id": "5002",
+          "name": "フェラ"
+        },
+        {
+          "id": "5001",
+          "name": "中出し"
+        },
+        {
+          "id": "156021",
+          "name": "専売"
+        },
+        {
+          "id": "156023",
+          "name": "成人向け"
+        },
+        {
+          "id": "152016",
+          "name": "浮気"
+        },
+        {
+          "id": "156022",
+          "name": "男性向け"
+        }
+      ],
+      "circle": {
+        "id": "79357",
+        "name": "裏筋部屋"
+      },
+      "release_date": "2020-01-11",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_170117/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_170117%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_170117/d_170117pl.jpg",
+      "sample_image_urls": [
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_170117/d_170117jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_170117/d_170117jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_170117/d_170117jp-003.jpg"
+      ],
+      "content_type": "comic",
+      "service": "doujin",
+      "floor": "digital_doujin",
+      "current_rank": 97,
+      "previous_rank": 99,
+      "rank_change": 2,
+      "status": "up",
+      "trend_score": 0,
+      "consecutive_appearances": 2,
+      "momentum": "NONE",
+      "strong_momentum": false,
+      "sale_events": [],
+      "hot_sale": true,
+      "strong_hot_sale": false,
+      "sale_score": 25
     },
     {
       "rank": 98,
@@ -9357,11 +9343,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 98,
-      "previous_rank": 97,
-      "rank_change": -1,
-      "status": "down",
+      "previous_rank": 98,
+      "rank_change": 0,
+      "status": "stay",
       "trend_score": 10,
-      "consecutive_appearances": 74,
+      "consecutive_appearances": 75,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
@@ -9371,86 +9357,100 @@
     },
     {
       "rank": 99,
-      "id": "d_170117",
-      "key": "d_170117",
-      "title": "浮気と本気",
-      "price": 10,
-      "regular_price": 880,
-      "discount_rate": 99,
+      "id": "d_795644",
+      "key": "d_795644",
+      "title": "ダウナーギャルは男子奉仕委員なんかに興味ない",
+      "price": 495,
+      "regular_price": 660,
+      "discount_rate": 25,
       "on_sale": true,
       "campaign": null,
       "sale_end_raw": null,
       "sale_end": null,
-      "review_count": 81,
-      "review_average": 4.68,
+      "review_count": 34,
+      "review_average": 5.0,
       "genres": [
         {
           "id": "153003",
           "name": "おっぱい"
         },
         {
-          "id": "156030",
-          "name": "コミケ97（2019冬）"
-        },
-        {
-          "id": "5019",
-          "name": "パイズリ"
+          "id": "1034",
+          "name": "ギャル"
         },
         {
           "id": "5002",
           "name": "フェラ"
         },
         {
-          "id": "5001",
-          "name": "中出し"
+          "id": "48",
+          "name": "制服"
+        },
+        {
+          "id": "553",
+          "name": "学園もの"
         },
         {
           "id": "156021",
           "name": "専売"
         },
         {
+          "id": "2001",
+          "name": "巨乳"
+        },
+        {
+          "id": "160146",
+          "name": "快楽堕ち"
+        },
+        {
           "id": "156023",
           "name": "成人向け"
         },
         {
-          "id": "152016",
-          "name": "浮気"
+          "id": "160058",
+          "name": "潮吹き"
         },
         {
           "id": "156022",
           "name": "男性向け"
+        },
+        {
+          "id": "154021",
+          "name": "褐色・日焼け"
+        },
+        {
+          "id": "154019",
+          "name": "陰毛・腋毛"
         }
       ],
       "circle": {
-        "id": "79357",
-        "name": "裏筋部屋"
+        "id": "212311",
+        "name": "全角14字"
       },
-      "release_date": "2020-01-11",
-      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_170117/",
-      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_170117%2F&af_id=rankidle-990&ch=api",
-      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_170117/d_170117pl.jpg",
+      "release_date": "2026-12-12",
+      "url": "https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_795644/",
+      "affiliate_url": "https://al.fanza.co.jp/?lurl=https%3A%2F%2Fwww.dmm.co.jp%2Fdc%2Fdoujin%2F-%2Fdetail%2F%3D%2Fcid%3Dd_795644%2F&af_id=rankidle-990&ch=api",
+      "image_url": "https://doujin-assets.dmm.co.jp/digital/comic/d_795644/d_795644pl.jpg",
       "sample_image_urls": [
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_170117/d_170117jp-001.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_170117/d_170117jp-002.jpg",
-        "https://doujin-assets.dmm.co.jp/digital/comic/d_170117/d_170117jp-003.jpg"
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_795644/d_795644jp-001.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_795644/d_795644jp-002.jpg",
+        "https://doujin-assets.dmm.co.jp/digital/comic/d_795644/d_795644jp-003.jpg"
       ],
       "content_type": "comic",
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 99,
-      "previous_rank": null,
-      "rank_change": 0,
-      "status": "new",
-      "trend_score": 20,
-      "consecutive_appearances": 1,
+      "previous_rank": 92,
+      "rank_change": -7,
+      "status": "down",
+      "trend_score": 10,
+      "consecutive_appearances": 63,
       "momentum": "NONE",
       "strong_momentum": false,
-      "sale_events": [
-        "sale_start"
-      ],
-      "hot_sale": true,
+      "sale_events": [],
+      "hot_sale": false,
       "strong_hot_sale": false,
-      "sale_score": 45
+      "sale_score": 10
     },
     {
       "rank": 100,
@@ -9537,11 +9537,11 @@
       "service": "doujin",
       "floor": "digital_doujin",
       "current_rank": 100,
-      "previous_rank": null,
+      "previous_rank": 100,
       "rank_change": 0,
-      "status": "reentry",
-      "trend_score": 20,
-      "consecutive_appearances": 1,
+      "status": "stay",
+      "trend_score": 0,
+      "consecutive_appearances": 2,
       "momentum": "NONE",
       "strong_momentum": false,
       "sale_events": [],
