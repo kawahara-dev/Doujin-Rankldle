@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from scripts.dlsite_ranking_probe import build_result, parse_ranking
+from scripts.dlsite_ranking_probe import _blocked, build_result, parse_ranking
 
 
 FIXTURE = Path(__file__).parent / "fixtures" / "dlsite_ranking_probe.html"
@@ -80,3 +80,13 @@ def test_parser_never_exceeds_requested_limit():
     items, _ = parse_ranking(ranking_rows(21), "https://www.dlsite.com/maniax/ranking", limit=20)
 
     assert len(items) == 20
+
+
+def test_region_restricted_notice_is_blocked():
+    notice = ("<title>Notice | DLsite</title><p>Due to unforeseen circumstances, "
+              "we have temporarily restricted access to our services from certain regions.</p>")
+    assert _blocked(200, "https://www.dlsite.com/home/restricted-access-notice", notice) \
+        == "region restricted (restricted-access-notice)"
+    assert _blocked(200, "https://www.dlsite.com/maniax/ranking", notice) \
+        == "region restricted (restricted-access-notice)"
+    assert _blocked(200, "https://www.dlsite.com/maniax/ranking", ranking_rows(20)) is None

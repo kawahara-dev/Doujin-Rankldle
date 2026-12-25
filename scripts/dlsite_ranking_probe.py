@@ -174,6 +174,8 @@ def _blocked(status: int, final_url: str, html: str) -> str | None:
     for needle, reason in indicators:
         if needle in sample:
             return reason
+    if "restricted-access-notice" in final_url.lower() or "temporarily restricted access" in sample:
+        return "region restricted (restricted-access-notice)"
     if "age_check" in final_url.lower() or ("年齢確認" in sample and not ID_RE.search(sample)):
         return "age verification prevented ranking access"
     return None
