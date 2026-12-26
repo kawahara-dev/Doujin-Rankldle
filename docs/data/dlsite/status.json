@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-26T15:38:16+09:00",
+  "last_run": "2026-12-26T22:44:49+09:00",
   "last_success": "2026-12-21T10:26:37+09:00",
   "last_error": "region restricted (restricted-access-notice)",
   "items": 20,
@@ -7,9 +7,9 @@
   "total_successful_snapshots": 443,
   "duplicate": false,
   "warning": null,
-  "consecutive_failures": 2,
+  "consecutive_failures": 3,
   "last_failure": {
-    "at": "2026-12-26T15:38:16+09:00",
+    "at": "2026-12-26T22:44:49+09:00",
     "error": "region restricted (restricted-access-notice)",
     "http_status": 200,
     "final_url": "https://www.dlsite.com/home/restricted-access-notice",
