@@ -1,6 +1,6 @@
 {
   "ranking_type": "api",
-  "generated_at": "2026-12-27T23:27:14+09:00",
+  "generated_at": "2026-12-28T03:29:09+09:00",
   "snapshot_count": 10,
   "items": [
     {
@@ -9,14 +9,14 @@
       "rank_history": [
         1,
         1,
-        1,
         3,
         3,
         4,
         6,
         6,
         7,
-        8
+        8,
+        10
       ],
       "top10_count": 10,
       "sample_count": 10,
@@ -35,8 +35,8 @@
         2,
         2,
         2,
-        2,
-        3
+        3,
+        4
       ],
       "top10_count": 10,
       "sample_count": 10,
@@ -48,7 +48,6 @@
       "title": "湯けむりスパリゾート ヤリマ・クーリ 〜101人ヒロインクエスト〜",
       "rank_history": [
         3,
-        3,
         4,
         4,
         4,
@@ -56,27 +55,8 @@
         4,
         4,
         4,
+        6,
         6
-      ],
-      "top10_count": 10,
-      "sample_count": 10,
-      "top10_rate": 100,
-      "analytics_status": "STABLE"
-    },
-    {
-      "key": "d_790691",
-      "title": "【総集編1〜3巻】異世界で最弱スキルしかもらえなかった俺、SSSレアカードを手に入れたのでセックス王を目指すことにする。",
-      "rank_history": [
-        4,
-        5,
-        5,
-        6,
-        6,
-        7,
-        8,
-        8,
-        8,
-        9
       ],
       "top10_count": 10,
       "sample_count": 10,
@@ -87,7 +67,6 @@
       "key": "d_833343",
       "title": "退廃妻3 〜退廃系人妻を家賃代わりにコキ使える話〜",
       "rank_history": [
-        5,
         4,
         6,
         5,
@@ -96,7 +75,48 @@
         3,
         3,
         3,
+        2,
         2
+      ],
+      "top10_count": 10,
+      "sample_count": 10,
+      "top10_rate": 100,
+      "analytics_status": "STABLE"
+    },
+    {
+      "key": "d_790691",
+      "title": "【総集編1〜3巻】異世界で最弱スキルしかもらえなかった俺、SSSレアカードを手に入れたのでセックス王を目指すことにする。",
+      "rank_history": [
+        5,
+        5,
+        6,
+        6,
+        7,
+        8,
+        8,
+        8,
+        9,
+        8
+      ],
+      "top10_count": 10,
+      "sample_count": 10,
+      "top10_rate": 100,
+      "analytics_status": "STABLE"
+    },
+    {
+      "key": "d_823484",
+      "title": "メイド教育-没落貴族・瑠璃川椿とメイドたち-",
+      "rank_history": [
+        6,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
       ],
       "top10_count": 10,
       "sample_count": 10,
@@ -107,7 +127,6 @@
       "key": "d_850683",
       "title": "この催●アプリってホントに効いてるよな…？な！？",
       "rank_history": [
-        6,
         7,
         7,
         7,
@@ -116,7 +135,8 @@
         5,
         5,
         5,
-        4
+        4,
+        5
       ],
       "top10_count": 10,
       "sample_count": 10,
@@ -127,7 +147,6 @@
       "key": "d_846575",
       "title": "催●学園風俗ひゅぷらば総集編1＋学園祭アイドルコンサート編",
       "rank_history": [
-        7,
         8,
         8,
         8,
@@ -136,27 +155,8 @@
         13,
         13,
         12,
-        12
-      ],
-      "top10_count": 6,
-      "sample_count": 10,
-      "top10_rate": 60,
-      "analytics_status": "ACTIVE"
-    },
-    {
-      "key": "d_850971",
-      "title": "俺だけが常識改変できるテレビ番組 〜生放送のまま、女子アナもお天気お姉さんも脱がせてハメて生放送〜",
-      "rank_history": [
-        8,
-        10,
-        10,
-        10,
-        10,
-        15,
-        15,
-        15,
-        14,
-        13
+        12,
+        18
       ],
       "top10_count": 5,
       "sample_count": 10,
@@ -171,23 +171,42 @@
         9,
         9,
         9,
-        9,
         11,
         12,
         11,
         11,
+        11,
         11
       ],
-      "top10_count": 5,
+      "top10_count": 4,
       "sample_count": 10,
-      "top10_rate": 50,
-      "analytics_status": "ACTIVE"
+      "top10_rate": 40,
+      "analytics_status": "VOLATILE"
+    },
+    {
+      "key": "d_850971",
+      "title": "俺だけが常識改変できるテレビ番組 〜生放送のまま、女子アナもお天気お姉さんも脱がせてハメて生放送〜",
+      "rank_history": [
+        10,
+        10,
+        10,
+        10,
+        15,
+        15,
+        15,
+        14,
+        13,
+        13
+      ],
+      "top10_count": 4,
+      "sample_count": 10,
+      "top10_rate": 40,
+      "analytics_status": "VOLATILE"
     },
     {
       "key": "d_831258",
       "title": "【フルアニメ×フルボイス】剣道部主将、堕ちる 〜幼馴染が寝取られメス堕ちしていく、15日間の完堕ち性活〜",
       "rank_history": [
-        10,
         11,
         13,
         13,
@@ -196,18 +215,18 @@
         16,
         16,
         15,
-        14
+        14,
+        17
       ],
-      "top10_count": 1,
+      "top10_count": 0,
       "sample_count": 10,
-      "top10_rate": 10,
+      "top10_rate": 0,
       "analytics_status": "SPIKE"
     },
     {
       "key": "d_809337",
       "title": "むっちり成長した幼馴染みと友達セックスする話2",
       "rank_history": [
-        11,
         12,
         11,
         11,
@@ -216,7 +235,8 @@
         11,
         12,
         13,
-        18
+        18,
+        19
       ],
       "top10_count": 1,
       "sample_count": 10,
@@ -227,7 +247,6 @@
       "key": "d_724398",
       "title": "クリスマスプレゼントは寝取られでお願いします！2 誰もが羨むHカップ彼女が絶倫チンポでイキ狂い",
       "rank_history": [
-        12,
         13,
         12,
         12,
@@ -236,7 +255,8 @@
         14,
         14,
         16,
-        19
+        19,
+        21
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -247,7 +267,6 @@
       "key": "d_829951",
       "title": "クラスの清楚な委員長とヤリ友になった話3",
       "rank_history": [
-        13,
         14,
         16,
         16,
@@ -256,67 +275,8 @@
         21,
         21,
         22,
+        23,
         23
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_823484",
-      "title": "メイド教育-没落貴族・瑠璃川椿とメイドたち-",
-      "rank_history": [
-        14,
-        6,
-        3,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1,
-        1
-      ],
-      "top10_count": 9,
-      "sample_count": 10,
-      "top10_rate": 90,
-      "analytics_status": "STABLE"
-    },
-    {
-      "key": "d_698295",
-      "title": "COMICアイル 総集編 vol.3",
-      "rank_history": [
-        15,
-        17,
-        18,
-        18,
-        18,
-        23,
-        22,
-        23,
-        23,
-        25
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_774073",
-      "title": "人妻になった日高 彩（38）が娘の咲と海水浴でチャラ男に食われる話",
-      "rank_history": [
-        16,
-        18,
-        17,
-        17,
-        17,
-        20,
-        20,
-        20,
-        20,
-        24
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -327,7 +287,6 @@
       "key": "d_856221",
       "title": "背徳と廃墟島",
       "rank_history": [
-        17,
         15,
         19,
         22,
@@ -336,27 +295,8 @@
         27,
         27,
         28,
-        32
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_762475",
-      "title": "クール清楚ちゃんは初恋の人と義理の姉弟になってしまった",
-      "rank_history": [
-        18,
-        20,
-        24,
-        26,
-        28,
-        33,
-        33,
-        34,
-        34,
-        39
+        32,
+        33
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -367,7 +307,6 @@
       "key": "d_849280",
       "title": "強化警察 壱 -警部補 上志波美琴-",
       "rank_history": [
-        19,
         16,
         14,
         14,
@@ -376,47 +315,28 @@
         10,
         10,
         10,
-        10
+        10,
+        9
       ],
-      "top10_count": 4,
+      "top10_count": 5,
       "sample_count": 10,
-      "top10_rate": 40,
-      "analytics_status": "VOLATILE"
+      "top10_rate": 50,
+      "analytics_status": "ACTIVE"
     },
     {
-      "key": "d_840883",
-      "title": "あの！お母さんの詳細〜息子の結婚・母の妊娠〜",
+      "key": "d_698295",
+      "title": "COMICアイル 総集編 vol.3",
       "rank_history": [
-        20,
-        21,
-        21,
-        21,
-        21,
-        22,
-        24,
-        24,
-        27,
-        34
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_834498",
-      "title": "【スマホ対応】AVメーカーをつくろう！ 〜本格AVメーカー経営シミュレーション×体位開発おさわりクリッカーゲーム〜",
-      "rank_history": [
-        21,
-        22,
-        20,
-        19,
-        19,
-        17,
         17,
         18,
-        19,
-        17
+        18,
+        18,
+        23,
+        22,
+        23,
+        23,
+        25,
+        24
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -424,19 +344,19 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_824853",
-      "title": "バレンタインにダウナー系銀髪ギャルから魔法のオナホをもらったから使い倒してイチャラブセックスしまくる。",
+      "key": "d_774073",
+      "title": "人妻になった日高 彩（38）が娘の咲と海水浴でチャラ男に食われる話",
       "rank_history": [
-        22,
+        18,
+        17,
+        17,
+        17,
+        20,
+        20,
+        20,
+        20,
         24,
-        23,
-        23,
-        26,
-        28,
-        29,
-        30,
-        30,
-        30
+        25
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -447,7 +367,6 @@
       "key": "d_835981",
       "title": "人妻になった日高 彩（35）が夫の頼みでクリスマスにセクハラ客と寝る話  人妻日高総集編",
       "rank_history": [
-        23,
         19,
         15,
         15,
@@ -456,18 +375,78 @@
         9,
         9,
         9,
+        7,
         7
       ],
-      "top10_count": 5,
+      "top10_count": 6,
       "sample_count": 10,
-      "top10_rate": 50,
+      "top10_rate": 60,
       "analytics_status": "ACTIVE"
+    },
+    {
+      "key": "d_762475",
+      "title": "クール清楚ちゃんは初恋の人と義理の姉弟になってしまった",
+      "rank_history": [
+        20,
+        24,
+        26,
+        28,
+        33,
+        33,
+        34,
+        34,
+        39,
+        43
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_840883",
+      "title": "あの！お母さんの詳細〜息子の結婚・母の妊娠〜",
+      "rank_history": [
+        21,
+        21,
+        21,
+        21,
+        22,
+        24,
+        24,
+        27,
+        34,
+        38
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_834498",
+      "title": "【スマホ対応】AVメーカーをつくろう！ 〜本格AVメーカー経営シミュレーション×体位開発おさわりクリッカーゲーム〜",
+      "rank_history": [
+        22,
+        20,
+        19,
+        19,
+        17,
+        17,
+        18,
+        19,
+        17,
+        16
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
     },
     {
       "key": "d_763930",
       "title": "【FANZA限定】ド田舎兄妹_アペンドコンプリートセット",
       "rank_history": [
-        24,
         23,
         22,
         20,
@@ -476,7 +455,28 @@
         19,
         19,
         18,
-        16
+        16,
+        12
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_824853",
+      "title": "バレンタインにダウナー系銀髪ギャルから魔法のオナホをもらったから使い倒してイチャラブセックスしまくる。",
+      "rank_history": [
+        24,
+        23,
+        23,
+        26,
+        28,
+        29,
+        30,
+        30,
+        30,
+        30
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -489,34 +489,14 @@
       "rank_history": [
         25,
         25,
-        25,
         27,
         27,
         26,
         26,
         26,
         25,
-        26
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_846757",
-      "title": "金欠ギャルバイトにセックス業務をお願いした結果",
-      "rank_history": [
         26,
-        27,
-        29,
-        33,
-        33,
-        35,
-        36,
-        35,
-        38,
-        45
+        28
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -527,12 +507,12 @@
       "key": "d_858919",
       "title": "強気だけどチョロすぎる幼馴染ギャル総集編",
       "rank_history": [
-        27,
         26,
         28,
         28,
         29,
         30,
+        31,
         31,
         31,
         31,
@@ -544,10 +524,29 @@
       "analytics_status": "SPIKE"
     },
     {
+      "key": "d_846757",
+      "title": "金欠ギャルバイトにセックス業務をお願いした結果",
+      "rank_history": [
+        27,
+        29,
+        33,
+        33,
+        35,
+        36,
+        35,
+        38,
+        45,
+        48
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
       "key": "d_733800",
       "title": "友達の妹をデリバリーしちゃった話3",
       "rank_history": [
-        28,
         28,
         26,
         25,
@@ -556,27 +555,8 @@
         23,
         22,
         21,
+        20,
         20
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_761881",
-      "title": "オタク友達とのセックスは最高に気持ちいい 総集編I",
-      "rank_history": [
-        29,
-        30,
-        30,
-        30,
-        32,
-        32,
-        32,
-        32,
-        32,
-        33
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -587,7 +567,6 @@
       "key": "d_785311",
       "title": "ネトラレパラドクス",
       "rank_history": [
-        30,
         29,
         33,
         37,
@@ -596,7 +575,8 @@
         57,
         60,
         60,
-        69
+        69,
+        79
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -604,99 +584,19 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_809121",
-      "title": "エロ物件 逃げ場のない部屋",
+      "key": "d_761881",
+      "title": "オタク友達とのセックスは最高に気持ちいい 総集編I",
       "rank_history": [
-        31,
-        32,
-        34,
-        34,
-        34,
-        31,
         30,
-        29,
-        29,
-        28
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_859471",
-      "title": "爆乳生ハメガールズバー攻略記〜24人の看板娘と毎日朝まで中出し性活〜",
-      "rank_history": [
-        32,
-        34,
-        35,
-        36,
-        36,
-        38,
-        37,
-        37,
-        36,
-        37
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_871305",
-      "title": "夢繋がり機で夢に侵入されてイかされまくる女の子EX",
-      "rank_history": [
-        33,
-        35,
-        37,
-        39,
-        39,
-        41,
-        47,
-        47,
-        50,
-        51
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_854030",
-      "title": "【フルモーション×フルボイス】合宿の夜はナイショで 〜 4日間で、オトせ 〜",
-      "rank_history": [
-        34,
-        33,
-        31,
-        32,
         30,
-        27,
-        25,
-        25,
-        24,
-        22
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_841561",
-      "title": "園芸部の巨乳メガネっ娘とめちゃくちゃ青春する話。",
-      "rank_history": [
-        35,
-        40,
-        40,
-        44,
-        45,
-        49,
-        54,
-        55,
-        56,
-        64
+        30,
+        32,
+        32,
+        32,
+        32,
+        32,
+        33,
+        32
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -707,7 +607,6 @@
       "key": "d_803929",
       "title": "目隠師〜女刑事を連れ去って目隠し拘束調教する男〜【新人刑事肉人形化編】",
       "rank_history": [
-        36,
         31,
         27,
         24,
@@ -716,7 +615,8 @@
         18,
         17,
         17,
-        15
+        15,
+        14
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -724,19 +624,119 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_861807",
-      "title": "避妊禁止法 〜本日より、コンドームは違法です〜",
+      "key": "d_809121",
+      "title": "エロ物件 逃げ場のない部屋",
       "rank_history": [
+        32,
+        34,
+        34,
+        34,
+        31,
+        30,
+        29,
+        29,
+        28,
+        26
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_854030",
+      "title": "【フルモーション×フルボイス】合宿の夜はナイショで 〜 4日間で、オトせ 〜",
+      "rank_history": [
+        33,
+        31,
+        32,
+        30,
+        27,
+        25,
+        25,
+        24,
+        22,
+        22
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_859471",
+      "title": "爆乳生ハメガールズバー攻略記〜24人の看板娘と毎日朝まで中出し性活〜",
+      "rank_history": [
+        34,
+        35,
+        36,
+        36,
+        38,
+        37,
+        37,
+        36,
+        37,
+        40
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_871305",
+      "title": "夢繋がり機で夢に侵入されてイかされまくる女の子EX",
+      "rank_history": [
+        35,
         37,
         39,
         39,
+        41,
+        47,
+        47,
+        50,
+        51,
+        55
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_843391",
+      "title": "憧れのひとはもう終わり！絶叫交尾",
+      "rank_history": [
+        36,
         38,
-        38,
-        39,
-        39,
-        39,
-        39,
-        43
+        42,
+        48,
+        55,
+        62,
+        63,
+        70,
+        77,
+        83
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_859544",
+      "title": "【スマホ対応】もっと電車でむりやりっくす！2 side に●さ●じ【痴〇お触りSLG】",
+      "rank_history": [
+        37,
+        32,
+        31,
+        31,
+        29,
+        28,
+        28,
+        26,
+        27,
+        27
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -748,7 +748,6 @@
       "title": "人妻になった日高 彩（38）が娘の彼氏を寝取る話",
       "rank_history": [
         38,
-        38,
         36,
         35,
         35,
@@ -756,7 +755,8 @@
         35,
         38,
         49,
-        59
+        59,
+        72
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -764,19 +764,19 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_843391",
-      "title": "憧れのひとはもう終わり！絶叫交尾",
+      "key": "d_861807",
+      "title": "避妊禁止法 〜本日より、コンドームは違法です〜",
       "rank_history": [
         39,
-        36,
+        39,
         38,
-        42,
-        48,
-        55,
-        62,
-        63,
-        70,
-        77
+        38,
+        39,
+        39,
+        39,
+        39,
+        43,
+        45
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -784,39 +784,19 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_711425",
-      "title": "陰キャ転校生はセックス最強2 - ハメられた合同合宿編 -",
+      "key": "d_841561",
+      "title": "園芸部の巨乳メガネっ娘とめちゃくちゃ青春する話。",
       "rank_history": [
         40,
-        43,
-        46,
-        51,
-        52,
-        59,
-        59,
-        62,
-        63,
-        75
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_859544",
-      "title": "【スマホ対応】もっと電車でむりやりっくす！2 side に●さ●じ【痴〇お触りSLG】",
-      "rank_history": [
-        41,
-        37,
-        32,
-        31,
-        31,
-        29,
-        28,
-        28,
-        26,
-        27
+        40,
+        44,
+        45,
+        49,
+        54,
+        55,
+        56,
+        64,
+        73
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -827,7 +807,6 @@
       "key": "d_863698",
       "title": "キミはやさしく寝取られる〜総集編〜",
       "rank_history": [
-        42,
         41,
         42,
         41,
@@ -836,6 +815,7 @@
         41,
         44,
         44,
+        49,
         49
       ],
       "top10_count": 0,
@@ -847,7 +827,6 @@
       "key": "d_850147",
       "title": "懺悔穴総集編",
       "rank_history": [
-        43,
         42,
         43,
         43,
@@ -856,27 +835,8 @@
         46,
         45,
         45,
-        46
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_866975",
-      "title": "天上院朱莉は敗けられない",
-      "rank_history": [
-        44,
-        45,
-        44,
         46,
-        49,
-        52,
-        55,
-        56,
-        58,
-        65
+        51
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -884,19 +844,19 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_859360",
-      "title": "異世界関係者パパ活中",
+      "key": "d_711425",
+      "title": "陰キャ転校生はセックス最強2 - ハメられた合同合宿編 -",
       "rank_history": [
-        45,
-        48,
-        52,
-        52,
+        43,
+        46,
         51,
-        53,
-        53,
-        53,
-        54,
-        62
+        52,
+        59,
+        59,
+        62,
+        63,
+        75,
+        84
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -907,7 +867,6 @@
       "key": "d_804902",
       "title": "自治会の人妻はとてもHでした。4 夏祭り元実行委員宮森千鶴編（フルカラー版）",
       "rank_history": [
-        46,
         44,
         49,
         58,
@@ -916,7 +875,48 @@
         null,
         null,
         null,
+        null,
         null
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_866975",
+      "title": "天上院朱莉は敗けられない",
+      "rank_history": [
+        45,
+        44,
+        46,
+        49,
+        52,
+        55,
+        56,
+        58,
+        65,
+        68
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_802704",
+      "title": "はらぺこ教え子ギャルたちをごちそうになった話",
+      "rank_history": [
+        46,
+        41,
+        40,
+        37,
+        36,
+        44,
+        46,
+        47,
+        53,
+        59
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -931,12 +931,12 @@
         47,
         47,
         47,
-        47,
         42,
         40,
         42,
         43,
-        42
+        42,
+        41
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -944,19 +944,19 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_802704",
-      "title": "はらぺこ教え子ギャルたちをごちそうになった話",
+      "key": "d_859360",
+      "title": "異世界関係者パパ活中",
       "rank_history": [
         48,
-        46,
-        41,
-        40,
-        37,
-        36,
-        44,
-        46,
-        47,
-        53
+        52,
+        52,
+        51,
+        53,
+        53,
+        53,
+        54,
+        62,
+        65
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -968,7 +968,6 @@
       "title": "ダウナー巨乳の先輩が発明した性欲測定器でむっつりバレしてマゾチンポ開発された件",
       "rank_history": [
         49,
-        49,
         45,
         45,
         42,
@@ -976,47 +975,8 @@
         42,
         40,
         40,
-        41
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_850787",
-      "title": "爆乳双子ギャルJKチノリノの不可避なラブあま長チンオタク弄り",
-      "rank_history": [
-        50,
-        51,
-        53,
-        54,
-        56,
-        60,
-        60,
-        61,
-        69,
-        72
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_837399",
-      "title": "【スマホ対応】時間停止催●でJKにいたずらし放題な件について2【早期購入＆レビュー特典あり】",
-      "rank_history": [
-        51,
-        52,
-        51,
-        53,
-        53,
-        54,
-        52,
-        54,
-        53,
-        60
+        41,
+        39
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -1027,7 +987,6 @@
       "key": "d_848845",
       "title": "孕ませ？アイドル育成シミュレーター  〜悪魔と契約して、濃厚精子を子宮に注いで1億人のファンを作れ！〜",
       "rank_history": [
-        52,
         50,
         48,
         48,
@@ -1036,7 +995,48 @@
         49,
         50,
         52,
-        48
+        48,
+        46
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_850787",
+      "title": "爆乳双子ギャルJKチノリノの不可避なラブあま長チンオタク弄り",
+      "rank_history": [
+        51,
+        53,
+        54,
+        56,
+        60,
+        60,
+        61,
+        69,
+        72,
+        80
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_837399",
+      "title": "【スマホ対応】時間停止催●でJKにいたずらし放題な件について2【早期購入＆レビュー特典あり】",
+      "rank_history": [
+        52,
+        51,
+        53,
+        53,
+        54,
+        52,
+        54,
+        53,
+        60,
+        57
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -1048,7 +1048,6 @@
       "title": "地味でブスだと思ってた新人清掃員の裏垢特定 粘着SEXで彼氏と別れさせた物語 VIP 総集編",
       "rank_history": [
         53,
-        53,
         56,
         59,
         59,
@@ -1056,7 +1055,8 @@
         68,
         72,
         76,
-        84
+        84,
+        89
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -1068,7 +1068,6 @@
       "title": "【スマホ対応】ラッキースケベ 〜あの子とハプニング〜【レビュー特典あり】",
       "rank_history": [
         54,
-        54,
         55,
         55,
         55,
@@ -1076,7 +1075,8 @@
         48,
         48,
         46,
-        44
+        44,
+        42
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -1084,19 +1084,39 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_865728",
-      "title": "だから、先輩のオナホにして。",
+      "key": "d_743733",
+      "title": "むっちり成長した幼馴染みと友達セックスする話",
       "rank_history": [
         55,
-        61,
-        71,
-        79,
-        83,
-        91,
-        null,
-        null,
-        null,
-        null
+        50,
+        49,
+        46,
+        43,
+        38,
+        41,
+        42,
+        47,
+        47
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_833982",
+      "title": "俺だけが動ける街",
+      "rank_history": [
+        56,
+        58,
+        60,
+        58,
+        58,
+        58,
+        58,
+        59,
+        63,
+        64
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -1107,7 +1127,6 @@
       "key": "d_673325",
       "title": "バ先の勝ち気な先輩主婦（36）はご無沙汰で… 〜酔って普段塩対応とは思えない濃厚生セックスで搾り取られた話〜",
       "rank_history": [
-        56,
         57,
         61,
         62,
@@ -1116,6 +1135,7 @@
         65,
         66,
         68,
+        70,
         70
       ],
       "top10_count": 0,
@@ -1127,7 +1147,6 @@
       "key": "d_651094",
       "title": "クラスの清楚な委員長とヤリ友になった話2",
       "rank_history": [
-        57,
         58,
         59,
         61,
@@ -1136,7 +1155,8 @@
         61,
         64,
         66,
-        68
+        68,
+        75
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -1144,59 +1164,19 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_833982",
-      "title": "俺だけが動ける街",
+      "key": "d_844519",
+      "title": "【フルアニメ×フルボイス】ギャル上等〜「セックスOK」の恋愛リアリティーショーで童貞が巨根無双する話〜",
       "rank_history": [
-        58,
+        59,
+        57,
         56,
-        58,
-        60,
-        58,
-        58,
-        58,
-        58,
-        59,
-        63
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_802256",
-      "title": "天使と悪魔は僕をぬきたくてしょうがない2",
-      "rank_history": [
-        59,
-        62,
-        66,
-        71,
-        72,
-        80,
-        88,
-        91,
-        94,
-        null
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_743733",
-      "title": "むっちり成長した幼馴染みと友達セックスする話",
-      "rank_history": [
-        60,
-        55,
-        50,
-        49,
+        54,
         46,
+        45,
         43,
-        38,
         41,
-        42,
-        47
+        36,
+        37
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -1207,7 +1187,6 @@
       "key": "d_822431",
       "title": "王女クラリス 魔物堕ち〜国民を守りたかった王女の記録〜",
       "rank_history": [
-        61,
         60,
         62,
         64,
@@ -1216,7 +1195,8 @@
         78,
         82,
         82,
-        82
+        82,
+        86
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -1224,18 +1204,18 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_864201",
-      "title": "退魔士カグヤ辱if ファイナル",
+      "key": "d_865728",
+      "title": "だから、先輩のオナホにして。",
       "rank_history": [
-        62,
-        65,
-        73,
-        78,
-        80,
-        85,
-        90,
-        92,
-        95,
+        61,
+        71,
+        79,
+        83,
+        91,
+        null,
+        null,
+        null,
+        null,
         null
       ],
       "top10_count": 0,
@@ -1244,16 +1224,36 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_809448",
-      "title": "ブラック企業の仮眠室がヤリ部屋になってた話2",
+      "key": "d_802256",
+      "title": "天使と悪魔は僕をぬきたくてしょうがない2",
+      "rank_history": [
+        62,
+        66,
+        71,
+        72,
+        80,
+        88,
+        91,
+        94,
+        null,
+        null
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_864159",
+      "title": "妹と性行為実習することになった話2",
       "rank_history": [
         63,
-        68,
-        70,
-        77,
-        79,
-        87,
-        97,
+        65,
+        73,
+        82,
+        98,
+        null,
+        null,
         null,
         null,
         null
@@ -1268,7 +1268,6 @@
       "title": "催●オフィス 〜催●アプリで女上司・同期・受付嬢・女社長 社内の女8人を言いなりにする20日間〜",
       "rank_history": [
         64,
-        64,
         63,
         63,
         62,
@@ -1276,6 +1275,7 @@
         56,
         57,
         57,
+        56,
         56
       ],
       "top10_count": 0,
@@ -1284,15 +1284,75 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_871001",
-      "title": "最中かーる大全集",
+      "key": "d_864201",
+      "title": "退魔士カグヤ辱if ファイナル",
       "rank_history": [
         65,
-        77,
+        73,
+        78,
+        80,
+        85,
+        90,
         92,
-        96,
-        99,
+        95,
         null,
+        null
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_812773",
+      "title": "新妻、堕ちる2",
+      "rank_history": [
+        66,
+        60,
+        57,
+        57,
+        47,
+        43,
+        36,
+        37,
+        35,
+        34
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_788967",
+      "title": "ぼくのみだらななつやすみ",
+      "rank_history": [
+        67,
+        64,
+        65,
+        65,
+        68,
+        75,
+        76,
+        79,
+        88,
+        96
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_809448",
+      "title": "ブラック企業の仮眠室がヤリ部屋になってた話2",
+      "rank_history": [
+        68,
+        70,
+        77,
+        79,
+        87,
+        97,
         null,
         null,
         null,
@@ -1307,7 +1367,6 @@
       "key": "d_843664",
       "title": "もみんちゅ！ 〜個人マッサージ店はセイコウ中〜",
       "rank_history": [
-        66,
         69,
         76,
         76,
@@ -1316,107 +1375,8 @@
         86,
         88,
         88,
-        95
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_864159",
-      "title": "妹と性行為実習することになった話2",
-      "rank_history": [
-        67,
-        63,
-        65,
-        73,
-        82,
-        98,
-        null,
-        null,
-        null,
-        null
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_844519",
-      "title": "【フルアニメ×フルボイス】ギャル上等〜「セックスOK」の恋愛リアリティーショーで童貞が巨根無双する話〜",
-      "rank_history": [
-        68,
-        59,
-        57,
-        56,
-        54,
-        46,
-        45,
-        43,
-        41,
-        36
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_858388",
-      "title": "冒険者ちゃんとえっちな冒険6",
-      "rank_history": [
-        69,
-        71,
-        80,
-        84,
-        88,
-        93,
-        null,
-        null,
-        null,
-        null
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_562633",
-      "title": "デカ乳ギャルな親友の妹に抜かれまくったなんて絶対に言えない！",
-      "rank_history": [
-        70,
-        83,
-        93,
-        98,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_788967",
-      "title": "ぼくのみだらななつやすみ",
-      "rank_history": [
-        71,
-        67,
-        64,
-        65,
-        65,
-        68,
-        75,
-        76,
-        79,
-        88
+        95,
+        99
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -1427,7 +1387,6 @@
       "key": "d_554891",
       "title": "クラスの清楚な委員長とヤリ友になった話",
       "rank_history": [
-        72,
         70,
         67,
         68,
@@ -1436,7 +1395,8 @@
         74,
         77,
         77,
-        85
+        85,
+        93
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -1444,99 +1404,19 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_812773",
-      "title": "新妻、堕ちる2",
+      "key": "d_858388",
+      "title": "冒険者ちゃんとえっちな冒険6",
       "rank_history": [
-        73,
-        66,
-        60,
-        57,
-        57,
-        47,
-        43,
-        36,
-        37,
-        35
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_830658",
-      "title": "デスクトップハート 〜PCに住んでる、お着替えっちな彼女〜",
-      "rank_history": [
-        74,
-        73,
-        77,
-        75,
-        76,
+        71,
+        80,
         84,
-        89,
-        89,
-        90,
-        null
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_312890",
-      "title": "女子寮管理人の僕はギャル寮生に振り回されてます",
-      "rank_history": [
-        75,
-        89,
-        100,
-        null,
-        null,
+        88,
+        93,
         null,
         null,
         null,
         null,
         null
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_128696",
-      "title": "週末のたわわ7ハーレムルート",
-      "rank_history": [
-        76,
-        87,
-        99,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_869991",
-      "title": "NTRエステ  〜突け！人妻の秘孔！〜",
-      "rank_history": [
-        77,
-        79,
-        82,
-        82,
-        81,
-        78,
-        79,
-        81,
-        83,
-        86
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -1547,7 +1427,6 @@
       "key": "d_828017",
       "title": "憧れの爆乳奥さんに生でびゅるびゅるする中出し不倫生活",
       "rank_history": [
-        78,
         72,
         68,
         67,
@@ -1556,7 +1435,28 @@
         70,
         74,
         75,
-        74
+        74,
+        78
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_830658",
+      "title": "デスクトップハート 〜PCに住んでる、お着替えっちな彼女〜",
+      "rank_history": [
+        73,
+        77,
+        75,
+        76,
+        84,
+        89,
+        89,
+        90,
+        null,
+        null
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -1567,7 +1467,6 @@
       "key": "d_617678",
       "title": "冒険者ちゃんとえっちな冒険 総集編",
       "rank_history": [
-        79,
         74,
         78,
         74,
@@ -1576,107 +1475,8 @@
         83,
         85,
         86,
-        94
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_847072",
-      "title": "ヒプノワーカー〜催◯アプリでやりたい放題〜",
-      "rank_history": [
-        80,
-        76,
-        72,
-        72,
-        74,
-        77,
-        80,
-        80,
-        80,
-        81
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_214358",
-      "title": "自治会の人妻はとてもHでした。2 地区センター職員 中原恵子編",
-      "rank_history": [
-        81,
-        92,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_863826",
-      "title": "セフレのクールなダウナーお姉さんに惚れ薬を飲ませたら「孕ませて」と泣きつかれたんだが",
-      "rank_history": [
-        82,
-        84,
-        84,
-        87,
-        85,
-        76,
-        76,
-        75,
-        74,
-        71
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_201815",
-      "title": "えっちな女が居ると噂の公園にクラスメイトが出てきた話。",
-      "rank_history": [
-        83,
-        96,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_690707",
-      "title": "陰キャ転校生はセックス最強 - 仕組まれた性交祭編 -",
-      "rank_history": [
-        84,
-        85,
-        88,
-        90,
-        91,
-        92,
-        95,
-        98,
-        null,
-        null
+        94,
+        98
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -1687,7 +1487,6 @@
       "key": "d_863206",
       "title": "合コンで知り合った36歳国語教師と朝まで本気交尾した話",
       "rank_history": [
-        85,
         75,
         69,
         70,
@@ -1696,7 +1495,8 @@
         63,
         59,
         55,
-        55
+        55,
+        58
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -1704,59 +1504,19 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_544358",
-      "title": "童貞大好き女学生ちゃん、絶倫童貞に敗北する―Second Memory―",
+      "key": "d_847072",
+      "title": "ヒプノワーカー〜催◯アプリでやりたい放題〜",
       "rank_history": [
-        86,
-        98,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_270487",
-      "title": "おにーさん、私達とお茶しませんかぁ？6【電子特装版】",
-      "rank_history": [
-        87,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_865406",
-      "title": "かんもくの子  卒業の前",
-      "rank_history": [
-        88,
+        76,
+        72,
+        72,
+        74,
+        77,
         80,
-        86,
-        93,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
+        80,
+        80,
+        81,
+        88
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -1764,13 +1524,13 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_259825",
-      "title": "一途なお姉さんと再会したらドスケベ求婚されてセックス漬けになる話",
+      "key": "d_871001",
+      "title": "最中かーる大全集",
       "rank_history": [
-        89,
+        77,
+        92,
+        96,
         99,
-        null,
-        null,
         null,
         null,
         null,
@@ -1787,7 +1547,6 @@
       "key": "d_833309",
       "title": "孕ませコンカフェ生活シミュレーター 〜悪魔と賭けて、推しを嫁にする100日間〜",
       "rank_history": [
-        90,
         78,
         83,
         83,
@@ -1796,7 +1555,8 @@
         85,
         87,
         87,
-        89
+        89,
+        90
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -1804,12 +1564,32 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_483040",
-      "title": "Vanishing Reality2 〜魔娼絶醒〜",
+      "key": "d_869991",
+      "title": "NTRエステ  〜突け！人妻の秘孔！〜",
       "rank_history": [
-        91,
-        null,
-        null,
+        79,
+        82,
+        82,
+        81,
+        78,
+        79,
+        81,
+        83,
+        86,
+        87
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_865406",
+      "title": "かんもくの子  卒業の前",
+      "rank_history": [
+        80,
+        86,
+        93,
         null,
         null,
         null,
@@ -1827,7 +1607,6 @@
       "key": "d_868946",
       "title": "田舎の猿〇キ共に俺の楽園（ハーレム）が奪われる話 7",
       "rank_history": [
-        92,
         81,
         74,
         69,
@@ -1835,6 +1614,7 @@
         65,
         64,
         65,
+        61,
         61,
         61
       ],
@@ -1844,11 +1624,111 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_262437",
-      "title": "ヤリマンしかいない会社に入社した新卒ちゃんが！！",
+      "key": "d_846981",
+      "title": "帆久稜大学女子水泳部ー脱衣野球拳のOB接待ー",
       "rank_history": [
+        82,
+        54,
+        50,
+        44,
+        37,
+        34,
+        33,
+        33,
+        29,
+        29
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_562633",
+      "title": "デカ乳ギャルな親友の妹に抜かれまくったなんて絶対に言えない！",
+      "rank_history": [
+        83,
         93,
+        98,
         null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_863826",
+      "title": "セフレのクールなダウナーお姉さんに惚れ薬を飲ませたら「孕ませて」と泣きつかれたんだが",
+      "rank_history": [
+        84,
+        84,
+        87,
+        85,
+        76,
+        76,
+        75,
+        74,
+        71,
+        71
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_690707",
+      "title": "陰キャ転校生はセックス最強 - 仕組まれた性交祭編 -",
+      "rank_history": [
+        85,
+        88,
+        90,
+        91,
+        92,
+        95,
+        98,
+        null,
+        null,
+        null
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_859655",
+      "title": "憧れの爆乳奥さんに生でびゅるびゅるする中出し不倫生活2 コスプレH編",
+      "rank_history": [
+        86,
+        81,
+        81,
+        78,
+        72,
+        77,
+        78,
+        78,
+        78,
+        82
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_128696",
+      "title": "週末のたわわ7ハーレムルート",
+      "rank_history": [
+        87,
+        99,
         null,
         null,
         null,
@@ -1864,19 +1744,19 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_846981",
-      "title": "帆久稜大学女子水泳部ー脱衣野球拳のOB接待ー",
+      "key": "d_708383",
+      "title": "シンママパパカツ3",
       "rank_history": [
-        94,
-        82,
-        54,
-        50,
-        44,
-        37,
-        34,
-        33,
-        33,
-        29
+        88,
+        85,
+        86,
+        90,
+        89,
+        93,
+        95,
+        97,
+        null,
+        null
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -1884,10 +1764,10 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_757235",
-      "title": "セックスレベリング 〜美人社長とダンジョン探索に行ったら全滅しそうになったのでセックスで乗り越える話〜",
+      "key": "d_312890",
+      "title": "女子寮管理人の僕はギャル寮生に振り回されてます",
       "rank_history": [
-        95,
+        89,
         100,
         null,
         null,
@@ -1904,35 +1784,15 @@
       "analytics_status": "SPIKE"
     },
     {
-      "key": "d_712019",
-      "title": "膣内監禁2 爆乳爆尻元ストーカーに嫉妬されて犯●れる",
+      "key": "d_703543",
+      "title": "だっさwお前まだ誰ともえっち実習ヤレてねぇのかよwしょーがねぇなァ",
       "rank_history": [
+        90,
         96,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_170117",
-      "title": "浮気と本気",
-      "rank_history": [
-        97,
-        null,
-        null,
-        null,
-        null,
-        null,
+        92,
+        92,
+        100,
+        98,
         null,
         null,
         null,
@@ -1947,8 +1807,28 @@
       "key": "d_864908",
       "title": "【スマホ対応】終電までに口説き落とす",
       "rank_history": [
-        98,
         91,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_214358",
+      "title": "自治会の人妻はとてもHでした。2 地区センター職員 中原恵子編",
+      "rank_history": [
+        92,
+        null,
         null,
         null,
         null,
@@ -1967,7 +1847,6 @@
       "key": "d_795644",
       "title": "ダウナーギャルは男子奉仕委員なんかに興味ない",
       "rank_history": [
-        99,
         93,
         null,
         null,
@@ -1975,65 +1854,6 @@
         null,
         null,
         null,
-        null,
-        null
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_859655",
-      "title": "憧れの爆乳奥さんに生でびゅるびゅるする中出し不倫生活2 コスプレH編",
-      "rank_history": [
-        100,
-        86,
-        81,
-        81,
-        78,
-        72,
-        77,
-        78,
-        78,
-        78
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_708383",
-      "title": "シンママパパカツ3",
-      "rank_history": [
-        null,
-        88,
-        85,
-        86,
-        90,
-        89,
-        93,
-        95,
-        97,
-        null
-      ],
-      "top10_count": 0,
-      "sample_count": 10,
-      "top10_rate": 0,
-      "analytics_status": "SPIKE"
-    },
-    {
-      "key": "d_703543",
-      "title": "だっさwお前まだ誰ともえっち実習ヤレてねぇのかよwしょーがねぇなァ",
-      "rank_history": [
-        null,
-        90,
-        96,
-        92,
-        92,
-        100,
-        98,
         null,
         null,
         null
@@ -2047,11 +1867,11 @@
       "key": "d_754066",
       "title": "「お前がフった陰キャ女、今じゃフォロワー100万人超えの爆乳グラビアアイドルだぞ？w」4―彼女のいる俺をむちむち爆乳ボディで誘惑してきて逆NTR―",
       "rank_history": [
-        null,
         94,
         94,
         94,
         95,
+        null,
         null,
         null,
         null,
@@ -2067,11 +1887,31 @@
       "key": "d_867908",
       "title": "屈服〜総集編1〜",
       "rank_history": [
-        null,
         95,
         97,
         97,
         96,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_201815",
+      "title": "えっちな女が居ると噂の公園にクラスメイトが出てきた話。",
+      "rank_history": [
+        96,
+        null,
+        null,
+        null,
+        null,
         null,
         null,
         null,
@@ -2087,12 +1927,72 @@
       "key": "d_647393",
       "title": "仕事を押し付けてくるパワハラ女社員2人を催●アプリでこらしめる話",
       "rank_history": [
-        null,
         97,
         98,
         95,
         94,
         99,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_544358",
+      "title": "童貞大好き女学生ちゃん、絶倫童貞に敗北する―Second Memory―",
+      "rank_history": [
+        98,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_259825",
+      "title": "一途なお姉さんと再会したらドスケベ求婚されてセックス漬けになる話",
+      "rank_history": [
+        99,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_757235",
+      "title": "セックスレベリング 〜美人社長とダンジョン探索に行ったら全滅しそうになったのでセックスで乗り越える話〜",
+      "rank_history": [
+        100,
+        null,
+        null,
+        null,
+        null,
+        null,
         null,
         null,
         null,
@@ -2108,7 +2008,6 @@
       "title": "生贄聖女 〜シャルロッテ〜",
       "rank_history": [
         null,
-        null,
         75,
         66,
         63,
@@ -2116,7 +2015,8 @@
         50,
         49,
         48,
-        40
+        40,
+        36
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2128,7 +2028,6 @@
       "title": "種付ライセンス〜愛ある子作り編〜",
       "rank_history": [
         null,
-        null,
         79,
         29,
         22,
@@ -2136,18 +2035,18 @@
         7,
         7,
         6,
-        5
+        5,
+        3
       ],
-      "top10_count": 4,
+      "top10_count": 5,
       "sample_count": 10,
-      "top10_rate": 40,
-      "analytics_status": "VOLATILE"
+      "top10_rate": 50,
+      "analytics_status": "ACTIVE"
     },
     {
       "key": "d_766017",
       "title": "退廃妻2 退廃系人妻を家賃代わりにコキ使える話",
       "rank_history": [
-        null,
         null,
         87,
         85,
@@ -2156,7 +2055,8 @@
         67,
         68,
         64,
-        57
+        57,
+        54
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2168,7 +2068,6 @@
       "title": "えるメロッ！2＃ダウナー巨乳エルフ先生の沼らせご褒美甘々えっち",
       "rank_history": [
         null,
-        null,
         89,
         80,
         71,
@@ -2176,7 +2075,8 @@
         51,
         51,
         51,
-        38
+        38,
+        35
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2188,7 +2088,6 @@
       "title": "【大型アプデ実施！アニメ・フルボイス対応！】無防備すぎるボクっ娘のHな受難 Ver2.3.0",
       "rank_history": [
         null,
-        null,
         90,
         89,
         89,
@@ -2196,7 +2095,8 @@
         72,
         71,
         72,
-        66
+        66,
+        62
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2208,7 +2108,6 @@
       "title": "命令には逆らえない！？えちえちリアル人生すごろくでいじめっ子ギャルたちを成敗っ！！",
       "rank_history": [
         null,
-        null,
         91,
         88,
         86,
@@ -2216,7 +2115,8 @@
         73,
         73,
         73,
-        67
+        67,
+        63
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2228,7 +2128,6 @@
       "title": "ざまぁ株式会社 〜濡れ衣クビからの全員調教〜",
       "rank_history": [
         null,
-        null,
         95,
         91,
         84,
@@ -2236,6 +2135,7 @@
         66,
         67,
         62,
+        52,
         52
       ],
       "top10_count": 0,
@@ -2249,14 +2149,14 @@
       "rank_history": [
         null,
         null,
-        null,
         99,
         93,
         86,
         82,
         83,
         81,
-        80
+        80,
+        77
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2269,11 +2169,11 @@
       "rank_history": [
         null,
         null,
-        null,
         100,
         97,
         95,
         99,
+        null,
         null,
         null,
         null
@@ -2290,13 +2190,13 @@
         null,
         null,
         null,
-        null,
         98,
         79,
         69,
         69,
         67,
-        54
+        54,
+        53
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2310,8 +2210,8 @@
         null,
         null,
         null,
-        null,
         100,
+        null,
         null,
         null,
         null,
@@ -2331,12 +2231,12 @@
         null,
         null,
         null,
-        null,
         90,
         84,
         84,
         84,
-        76
+        76,
+        69
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2351,12 +2251,12 @@
         null,
         null,
         null,
-        null,
         94,
         91,
         90,
         89,
-        90
+        90,
+        97
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2371,12 +2271,12 @@
         null,
         null,
         null,
-        null,
         96,
         87,
         86,
         85,
-        73
+        73,
+        67
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2391,12 +2291,12 @@
         null,
         null,
         null,
-        null,
         97,
         71,
         70,
         65,
-        50
+        50,
+        44
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2412,11 +2312,11 @@
         null,
         null,
         null,
-        null,
         81,
         79,
         71,
-        58
+        58,
+        50
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2432,11 +2332,11 @@
         null,
         null,
         null,
-        null,
         92,
         52,
         35,
-        21
+        21,
+        15
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2452,11 +2352,11 @@
         null,
         null,
         null,
-        null,
         94,
         93,
         91,
-        92
+        92,
+        91
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2472,11 +2372,11 @@
         null,
         null,
         null,
-        null,
         96,
         94,
         93,
-        91
+        91,
+        85
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2492,11 +2392,11 @@
         null,
         null,
         null,
-        null,
         100,
         97,
         99,
-        99
+        99,
+        null
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2513,10 +2413,10 @@
         null,
         null,
         null,
-        null,
         96,
         96,
-        96
+        96,
+        95
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2533,10 +2433,10 @@
         null,
         null,
         null,
-        null,
         99,
         92,
-        83
+        83,
+        74
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2553,8 +2453,8 @@
         null,
         null,
         null,
-        null,
         100,
+        null,
         null,
         null
       ],
@@ -2574,9 +2474,9 @@
         null,
         null,
         null,
-        null,
         98,
-        79
+        79,
+        60
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2594,9 +2494,9 @@
         null,
         null,
         null,
-        null,
         100,
-        98
+        98,
+        94
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2615,8 +2515,8 @@
         null,
         null,
         null,
-        null,
-        87
+        87,
+        66
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2635,8 +2535,8 @@
         null,
         null,
         null,
-        null,
-        93
+        93,
+        81
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2655,8 +2555,8 @@
         null,
         null,
         null,
-        null,
-        97
+        97,
+        92
       ],
       "top10_count": 0,
       "sample_count": 10,
@@ -2666,6 +2566,46 @@
     {
       "key": "d_863031",
       "title": "壁尻になった勇者様 〜オート回復スキルで触手に犯●れる絶頂ループで人生終わるまで〜",
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        100,
+        null
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_681363",
+      "title": "籠絡令嬢メイド堕ち2前編",
+      "rank_history": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        76
+      ],
+      "top10_count": 0,
+      "sample_count": 10,
+      "top10_rate": 0,
+      "analytics_status": "SPIKE"
+    },
+    {
+      "key": "d_715711",
+      "title": "ももかちゃんは僕にNTRたいっ！",
       "rank_history": [
         null,
         null,
