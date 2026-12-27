@@ -151,11 +151,36 @@ def migrate_legacy_fanza():
   for source in legacy_history.glob('*.json'):
    destination=target/'history'/source.name
    if not destination.exists(): atomic_write(destination,read_json(source,[]))
+def strip_affiliate_urls(entries):
+ # History snapshots are published as-is; keep completed affiliate URLs out
+ # of them (current.json and post links keep theirs). 2026-12-27 decision.
+ for entry in entries:
+  if isinstance(entry,dict):
+   for item in entry.get('items') or []:
+    if isinstance(item,dict): item.pop('affiliate_url',None)
+ return entries
+def strip_history_files(ranking_type='24h'):
+ # One-time cleanup of snapshots saved before 2026-12-27, including the
+ # Pages copy under docs/data (which keeps days already pruned from data/).
+ # Files without the key are left untouched, so this is a cheap scan later.
+ dirs=[ranking_dir(ranking_type)/'history']
+ if FANZA_DIR==DEFAULT_FANZA_DIR: dirs.append(ROOT/'docs'/'data'/'fanza'/ranking_type/'history')
+ for directory in dirs:
+  if not directory.is_dir(): continue
+  for path in sorted(directory.glob('*.json')):
+   try: text=path.read_text(encoding='utf-8')
+   except OSError: continue
+   if '"affiliate_url"' not in text: continue
+   entries=read_json(path,None)
+   if isinstance(entries,list): atomic_write(path,strip_affiliate_urls(entries))
 def save_history(now,payload,ranking_type='24h'):
  path=ranking_dir(ranking_type)/'history'/f'{now.date().isoformat()}.json'; entries=read_json(path,[])
  signature=[(stable_key(x),x.get('current_rank',x.get('rank'))) for x in payload['items']]
- if not entries or [(stable_key(x),x.get('current_rank',x.get('rank'))) for x in entries[-1]['items']]!=signature: entries.append(payload); atomic_write(path,entries[-4:])
+ if not entries or [(stable_key(x),x.get('current_rank',x.get('rank'))) for x in entries[-1]['items']]!=signature:
+  snapshot={**payload,'items':[{k:v for k,v in x.items() if k!='affiliate_url'} for x in payload['items']]}
+  entries.append(snapshot); atomic_write(path,strip_affiliate_urls(entries[-4:]))
  files=sorted(path.parent.glob('*.json')); [p.unlink() for p in files[:-HISTORY_DAYS]]
+ strip_history_files(ranking_type)
 def analytics_status(rate,sample_count):
  if sample_count<2:return 'INSUFFICIENT DATA'
  if rate>=80:return 'STABLE'
