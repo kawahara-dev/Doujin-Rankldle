@@ -256,6 +256,8 @@ def main():
  now=datetime.now(JST).replace(microsecond=0); stamp=now.isoformat(); mode=determine_mode(); old=normalize_status(read_status()); age_gate=False
  ranking_mode=False; ranking_type='24h'
  migrate_legacy_fanza()
+ # Run even on duplicate snapshots, which return before save_history.
+ strip_history_files('api')
  try:
   raw=fetch_items() if mode=='live' else FanzaPublicProvider().fetch() if mode=='public' else import_items() if mode=='import' else mock_items()
   ranking_type='api' if mode=='live' else ranking_type_from_import() if mode=='import' else '24h'
