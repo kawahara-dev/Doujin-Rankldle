@@ -1,7 +1,7 @@
 {
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2027-01-02T15:21:47+09:00",
+  "generated_at": "2027-01-02T23:25:44+09:00",
   "data_status": "PARTIAL",
   "observed_days": 6,
   "expected_days": 6,
@@ -10,18 +10,18 @@
   },
   "ranking_source": "api",
   "market_overview": {
-    "unique_products": 155,
+    "unique_products": 158,
     "top10_unique_products": 17,
-    "new_entries": 39,
-    "reentries": 14,
+    "new_entries": 40,
+    "reentries": 13,
     "cross_trend_events": 0,
     "max_rank_rise_1h": 0,
     "max_rank_rise_24h": 0,
     "max_rank_rise_api": 50
   },
   "price_analysis": {
-    "average_price": 1447,
-    "median_price": 1001,
+    "average_price": 1441,
+    "median_price": 1014,
     "top10_average_price": 1193,
     "top10_median_price": 990,
     "price_buckets": [
@@ -32,12 +32,12 @@
       },
       {
         "label": "500〜999円",
-        "count": 63,
+        "count": 64,
         "top10_count": 9
       },
       {
         "label": "1000〜1999円",
-        "count": 48,
+        "count": 50,
         "top10_count": 7
       },
       {
@@ -53,8 +53,8 @@
     ]
   },
   "sale_analysis": {
-    "sale_product_count": 123,
-    "sale_share": 79,
+    "sale_product_count": 124,
+    "sale_share": 78,
     "top10_sale_count": 13,
     "top10_sale_share": 76,
     "average_discount_rate": 38,
@@ -62,24 +62,24 @@
     "discount_buckets": {
       "under_20": 20,
       "20_29": 13,
-      "30_49": 34,
+      "30_49": 35,
       "50_plus": 56
     }
   },
   "top_genres": [
     {
       "name": "中出し",
-      "observed_products": 131,
+      "observed_products": 132,
       "top10_products": 14
     },
     {
       "name": "巨乳",
-      "observed_products": 116,
+      "observed_products": 117,
       "top10_products": 11
     },
     {
       "name": "おっぱい",
-      "observed_products": 103,
+      "observed_products": 104,
       "top10_products": 11
     },
     {
@@ -108,14 +108,14 @@
       "top10_products": 7
     },
     {
+      "name": "コミケ109（2026冬）",
+      "observed_products": 32,
+      "top10_products": 5
+    },
+    {
       "name": "学園もの",
       "observed_products": 31,
       "top10_products": 2
-    },
-    {
-      "name": "コミケ109（2026冬）",
-      "observed_products": 30,
-      "top10_products": 5
     }
   ],
   "top_circles": [
@@ -133,7 +133,7 @@
       "name": "南浜屋",
       "observed_products": 4,
       "top10_products": 1,
-      "total_appearances": 78,
+      "total_appearances": 77,
       "best_rank": 2,
       "top10_appearances": 24,
       "flagship_title": "種付ライセンス〜愛ある子作り編〜",
@@ -165,7 +165,7 @@
       "top10_products": 1,
       "total_appearances": 44,
       "best_rank": 5,
-      "top10_appearances": 23,
+      "top10_appearances": 22,
       "flagship_title": "湯けむりスパリゾート ヤリマ・クーリ 〜101人ヒロインクエスト〜",
       "flagship_best_rank": 5
     },
@@ -220,23 +220,23 @@
       "flagship_best_rank": 2
     }
   ],
-  "new_release_products": 63,
-  "new_release_share": 41,
+  "new_release_products": 66,
+  "new_release_share": 42,
   "new_release_top10_products": 13,
   "genre_price_summary": [
     {
       "name": "中出し",
-      "product_count": 131,
+      "product_count": 132,
       "median_price": 990
     },
     {
       "name": "巨乳",
-      "product_count": 116,
+      "product_count": 117,
       "median_price": 990
     },
     {
       "name": "おっぱい",
-      "product_count": 103,
+      "product_count": 104,
       "median_price": 990
     },
     {
@@ -265,13 +265,13 @@
       "median_price": 990
     },
     {
-      "name": "学園もの",
-      "product_count": 31,
+      "name": "コミケ109（2026冬）",
+      "product_count": 32,
       "median_price": 990
     },
     {
-      "name": "コミケ109（2026冬）",
-      "product_count": 30,
+      "name": "学園もの",
+      "product_count": 31,
       "median_price": 990
     }
   ],
@@ -282,18 +282,18 @@
     "first_circle_snapshot": "2026-12-28T03:29:09+09:00"
   },
   "metadata_coverage": {
-    "genre": 155,
-    "meaningful_genre": 155,
-    "circle": 155,
-    "release_date": 155,
-    "total_products": 155
+    "genre": 158,
+    "meaningful_genre": 158,
+    "circle": 158,
+    "release_date": 158,
+    "total_products": 158
   },
   "ranking_behavior": {
-    "top10_entry_events": 8,
-    "large_rise_5_plus": 156,
-    "large_rise_10_plus": 53,
-    "new_entry_events": 39,
-    "reentry_events": 14
+    "top10_entry_events": 7,
+    "large_rise_5_plus": 147,
+    "large_rise_10_plus": 51,
+    "new_entry_events": 40,
+    "reentry_events": 13
   },
   "biggest_movers": [
     {
@@ -369,6 +369,15 @@
       "observed_at": "2027-01-01T10:25:33+09:00"
     },
     {
+      "id": "d_817695",
+      "title": "君だけだよ、私の「こんなところ」知ってるの",
+      "ranking_type": "api",
+      "rank_change": 31,
+      "current_rank": 46,
+      "trend_score": 55,
+      "observed_at": "2027-01-02T23:25:44+09:00"
+    },
+    {
       "id": "d_851210",
       "title": "愛妻、同意の上、寝取られ  母乳・潮・精液 汁だくツンデレマゾ奥さん寝取らせ温泉旅行",
       "ranking_type": "api",
@@ -376,15 +385,6 @@
       "current_rank": 40,
       "trend_score": 55,
       "observed_at": "2026-12-29T23:25:48+09:00"
-    },
-    {
-      "id": "d_877369",
-      "title": "濁った水の中で  〜ネトシスEX  椎川あゆり〜",
-      "ranking_type": "api",
-      "rank_change": 26,
-      "current_rank": 44,
-      "trend_score": 55,
-      "observed_at": "2027-01-01T15:25:52+09:00"
     }
   ],
   "stability_analysis": {
@@ -415,16 +415,7 @@
         "total_snapshots": 24,
         "observation_rate": 100,
         "best_rank": 4,
-        "latest_rank": 9
-      },
-      {
-        "id": "d_850648",
-        "title": "湯けむりスパリゾート ヤリマ・クーリ 〜101人ヒロインクエスト〜",
-        "top10_snapshots": 23,
-        "total_snapshots": 24,
-        "observation_rate": 96,
-        "best_rank": 5,
-        "latest_rank": 11
+        "latest_rank": 10
       },
       {
         "id": "d_834354",
@@ -434,6 +425,15 @@
         "observation_rate": 92,
         "best_rank": 4,
         "latest_rank": 5
+      },
+      {
+        "id": "d_850648",
+        "title": "湯けむりスパリゾート ヤリマ・クーリ 〜101人ヒロインクエスト〜",
+        "top10_snapshots": 22,
+        "total_snapshots": 24,
+        "observation_rate": 92,
+        "best_rank": 5,
+        "latest_rank": 11
       },
       {
         "id": "d_880394",
@@ -451,7 +451,7 @@
         "total_snapshots": 24,
         "observation_rate": 79,
         "best_rank": 5,
-        "latest_rank": 19
+        "latest_rank": 22
       },
       {
         "id": "d_709980",
@@ -469,7 +469,7 @@
         "total_snapshots": 24,
         "observation_rate": 62,
         "best_rank": 8,
-        "latest_rank": 12
+        "latest_rank": 13
       },
       {
         "id": "d_833343",
@@ -478,7 +478,7 @@
         "total_snapshots": 24,
         "observation_rate": 54,
         "best_rank": 2,
-        "latest_rank": 24
+        "latest_rank": 26
       },
       {
         "id": "d_874562",
@@ -496,7 +496,7 @@
         "total_snapshots": 24,
         "observation_rate": 50,
         "best_rank": 7,
-        "latest_rank": 34
+        "latest_rank": 36
       }
     ],
     "rise_persistence": [
@@ -508,7 +508,7 @@
         "peak_rank": 46,
         "peak_observed_at": "2026-12-31T10:25:45+09:00",
         "latest_rank": 8,
-        "latest_observed_at": "2027-01-02T15:21:47+09:00",
+        "latest_observed_at": "2027-01-02T23:25:44+09:00",
         "rank_after_rise": -38,
         "persistence": "持続",
         "trend_score": 75
@@ -520,9 +520,9 @@
         "rank_change": 46,
         "peak_rank": 47,
         "peak_observed_at": "2027-01-01T15:25:52+09:00",
-        "latest_rank": 21,
-        "latest_observed_at": "2027-01-02T15:21:47+09:00",
-        "rank_after_rise": -26,
+        "latest_rank": 17,
+        "latest_observed_at": "2027-01-02T23:25:44+09:00",
+        "rank_after_rise": -30,
         "persistence": "一過性",
         "trend_score": 55
       },
@@ -534,7 +534,7 @@
         "peak_rank": 22,
         "peak_observed_at": "2026-12-29T23:25:48+09:00",
         "latest_rank": 3,
-        "latest_observed_at": "2027-01-02T15:21:47+09:00",
+        "latest_observed_at": "2027-01-02T23:25:44+09:00",
         "rank_after_rise": -19,
         "persistence": "持続",
         "trend_score": 55
@@ -546,9 +546,9 @@
         "rank_change": 37,
         "peak_rank": 39,
         "peak_observed_at": "2026-12-28T10:26:21+09:00",
-        "latest_rank": 13,
-        "latest_observed_at": "2027-01-02T15:21:47+09:00",
-        "rank_after_rise": -26,
+        "latest_rank": 12,
+        "latest_observed_at": "2027-01-02T23:25:44+09:00",
+        "rank_after_rise": -27,
         "persistence": "一過性",
         "trend_score": 55
       },
@@ -559,9 +559,9 @@
         "rank_change": 36,
         "peak_rank": 60,
         "peak_observed_at": "2026-12-31T23:25:52+09:00",
-        "latest_rank": 35,
-        "latest_observed_at": "2027-01-02T15:21:47+09:00",
-        "rank_after_rise": -25,
+        "latest_rank": 33,
+        "latest_observed_at": "2027-01-02T23:25:44+09:00",
+        "rank_after_rise": -27,
         "persistence": "一過性",
         "trend_score": 55
       },
@@ -572,9 +572,9 @@
         "rank_change": 36,
         "peak_rank": 61,
         "peak_observed_at": "2026-12-30T15:25:35+09:00",
-        "latest_rank": 17,
-        "latest_observed_at": "2027-01-02T15:21:47+09:00",
-        "rank_after_rise": -44,
+        "latest_rank": 16,
+        "latest_observed_at": "2027-01-02T23:25:44+09:00",
+        "rank_after_rise": -45,
         "persistence": "一過性",
         "trend_score": 55
       },
@@ -586,7 +586,7 @@
         "peak_rank": 25,
         "peak_observed_at": "2026-12-29T15:25:30+09:00",
         "latest_rank": 4,
-        "latest_observed_at": "2027-01-02T15:21:47+09:00",
+        "latest_observed_at": "2027-01-02T23:25:44+09:00",
         "rank_after_rise": -21,
         "persistence": "持続",
         "trend_score": 65
@@ -598,10 +598,23 @@
         "rank_change": 35,
         "peak_rank": 52,
         "peak_observed_at": "2027-01-01T10:25:33+09:00",
-        "latest_rank": 10,
-        "latest_observed_at": "2027-01-02T15:21:47+09:00",
-        "rank_after_rise": -42,
+        "latest_rank": 9,
+        "latest_observed_at": "2027-01-02T23:25:44+09:00",
+        "rank_after_rise": -43,
         "persistence": "持続",
+        "trend_score": 55
+      },
+      {
+        "id": "d_817695",
+        "title": "君だけだよ、私の「こんなところ」知ってるの",
+        "ranking_type": "api",
+        "rank_change": 31,
+        "peak_rank": 46,
+        "peak_observed_at": "2027-01-02T23:25:44+09:00",
+        "latest_rank": 46,
+        "latest_observed_at": "2027-01-02T23:25:44+09:00",
+        "rank_after_rise": 0,
+        "persistence": "判定保留",
         "trend_score": 55
       },
       {
@@ -612,21 +625,8 @@
         "peak_rank": 40,
         "peak_observed_at": "2026-12-29T23:25:48+09:00",
         "latest_rank": 25,
-        "latest_observed_at": "2027-01-02T15:21:47+09:00",
+        "latest_observed_at": "2027-01-02T23:25:44+09:00",
         "rank_after_rise": -15,
-        "persistence": "一過性",
-        "trend_score": 55
-      },
-      {
-        "id": "d_877369",
-        "title": "濁った水の中で  〜ネトシスEX  椎川あゆり〜",
-        "ranking_type": "api",
-        "rank_change": 26,
-        "peak_rank": 44,
-        "peak_observed_at": "2027-01-01T15:25:52+09:00",
-        "latest_rank": 28,
-        "latest_observed_at": "2027-01-02T15:21:47+09:00",
-        "rank_after_rise": -16,
         "persistence": "一過性",
         "trend_score": 55
       }
@@ -636,9 +636,9 @@
     "by_genre": [
       {
         "name": "中出し",
-        "product_count": 131,
+        "product_count": 132,
         "average_rank": 65,
-        "median_rank": 70,
+        "median_rank": 72,
         "top10_products": 14,
         "top10_share": 11,
         "rise_rate": 28,
@@ -646,9 +646,9 @@
       },
       {
         "name": "巨乳",
-        "product_count": 116,
+        "product_count": 117,
         "average_rank": 66,
-        "median_rank": 76,
+        "median_rank": 77,
         "top10_products": 11,
         "top10_share": 9,
         "rise_rate": 30,
@@ -656,7 +656,7 @@
       },
       {
         "name": "おっぱい",
-        "product_count": 103,
+        "product_count": 104,
         "average_rank": 64,
         "median_rank": 68,
         "top10_products": 11,
@@ -667,8 +667,8 @@
       {
         "name": "フェラ",
         "product_count": 81,
-        "average_rank": 66,
-        "median_rank": 71,
+        "average_rank": 67,
+        "median_rank": 73,
         "top10_products": 6,
         "top10_share": 7,
         "rise_rate": 30,
@@ -677,7 +677,7 @@
       {
         "name": "パイズリ",
         "product_count": 62,
-        "average_rank": 60,
+        "average_rank": 61,
         "median_rank": 58,
         "top10_products": 6,
         "top10_share": 10,
@@ -687,8 +687,8 @@
       {
         "name": "制服",
         "product_count": 49,
-        "average_rank": 68,
-        "median_rank": 78,
+        "average_rank": 69,
+        "median_rank": 80,
         "top10_products": 6,
         "top10_share": 12,
         "rise_rate": 33,
@@ -707,32 +707,32 @@
       {
         "name": "人妻・主婦",
         "product_count": 35,
-        "average_rank": 67,
-        "median_rank": 85,
+        "average_rank": 68,
+        "median_rank": 88,
         "top10_products": 7,
         "top10_share": 20,
         "rise_rate": 23,
         "average_rank_change": 0
       },
       {
-        "name": "学園もの",
-        "product_count": 31,
-        "average_rank": 65,
-        "median_rank": 70,
-        "top10_products": 2,
-        "top10_share": 6,
-        "rise_rate": 32,
-        "average_rank_change": 0
-      },
-      {
         "name": "コミケ109（2026冬）",
-        "product_count": 30,
+        "product_count": 32,
         "average_rank": 55,
-        "median_rank": 51,
+        "median_rank": 50,
         "top10_products": 5,
-        "top10_share": 17,
+        "top10_share": 16,
         "rise_rate": 36,
         "average_rank_change": 1
+      },
+      {
+        "name": "学園もの",
+        "product_count": 31,
+        "average_rank": 66,
+        "median_rank": 75,
+        "top10_products": 2,
+        "top10_share": 6,
+        "rise_rate": 31,
+        "average_rank_change": 0
       }
     ],
     "by_price_bucket": [
@@ -742,23 +742,23 @@
         "top10_count": 0,
         "top10_share": 0,
         "top10_retention_rate": 0,
-        "average_rank": 80
+        "average_rank": 82
       },
       {
         "label": "500〜999円",
-        "product_count": 63,
+        "product_count": 64,
         "top10_count": 9,
         "top10_share": 14,
-        "top10_retention_rate": 9,
-        "average_rank": 68
+        "top10_retention_rate": 8,
+        "average_rank": 69
       },
       {
         "label": "1000〜1999円",
-        "product_count": 48,
+        "product_count": 50,
         "top10_count": 7,
-        "top10_share": 15,
-        "top10_retention_rate": 8,
-        "average_rank": 53
+        "top10_share": 14,
+        "top10_retention_rate": 7,
+        "average_rank": 54
       },
       {
         "label": "2000〜2999円",
@@ -779,12 +779,12 @@
     ]
   },
   "launch_pattern_analysis": {
-    "new_release_products": 63,
+    "new_release_products": 66,
     "by_type": {
       "発売直後TOP入り型": 1,
       "じわじわ上昇型": 7,
       "一過性型": 0,
-      "判定保留": 55
+      "判定保留": 58
     },
     "products": [
       {
@@ -877,10 +877,10 @@
         "release_date": "2027-01-01",
         "launch_type": "じわじわ上昇型",
         "first_rank": 87,
-        "best_rank": 10,
-        "latest_rank": 10,
+        "best_rank": 9,
+        "latest_rank": 9,
         "days_to_top10": 1,
-        "top10_snapshots": 1,
+        "top10_snapshots": 2,
         "total_snapshots": 8
       },
       {
@@ -902,7 +902,7 @@
         "launch_type": "判定保留",
         "first_rank": 2,
         "best_rank": 2,
-        "latest_rank": 24,
+        "latest_rank": 26,
         "days_to_top10": 5,
         "top10_snapshots": 13,
         "total_snapshots": 24
@@ -914,7 +914,7 @@
         "launch_type": "判定保留",
         "first_rank": 7,
         "best_rank": 5,
-        "latest_rank": 19,
+        "latest_rank": 22,
         "days_to_top10": 4,
         "top10_snapshots": 19,
         "total_snapshots": 24
@@ -926,7 +926,7 @@
         "launch_type": "判定保留",
         "first_rank": 5,
         "best_rank": 5,
-        "latest_rank": 36,
+        "latest_rank": 41,
         "days_to_top10": 7,
         "top10_snapshots": 4,
         "total_snapshots": 24
@@ -938,7 +938,7 @@
         "launch_type": "判定保留",
         "first_rank": 9,
         "best_rank": 7,
-        "latest_rank": 34,
+        "latest_rank": 36,
         "days_to_top10": 4,
         "top10_snapshots": 12,
         "total_snapshots": 24
@@ -950,7 +950,7 @@
         "launch_type": "判定保留",
         "first_rank": 76,
         "best_rank": 12,
-        "latest_rank": 13,
+        "latest_rank": 12,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 24
@@ -961,8 +961,8 @@
         "release_date": "2026-12-28",
         "launch_type": "判定保留",
         "first_rank": 59,
-        "best_rank": 16,
-        "latest_rank": 16,
+        "best_rank": 15,
+        "latest_rank": 15,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 17
@@ -973,11 +973,23 @@
         "release_date": "2026-12-30",
         "launch_type": "判定保留",
         "first_rank": 97,
+        "best_rank": 16,
+        "latest_rank": 16,
+        "days_to_top10": null,
+        "top10_snapshots": 0,
+        "total_snapshots": 15
+      },
+      {
+        "id": "d_869334",
+        "title": "快感がく々",
+        "release_date": "2027-01-01",
+        "launch_type": "判定保留",
+        "first_rank": 93,
         "best_rank": 17,
         "latest_rank": 17,
         "days_to_top10": null,
         "top10_snapshots": 0,
-        "total_snapshots": 15
+        "total_snapshots": 7
       },
       {
         "id": "d_733800",
@@ -987,6 +999,18 @@
         "first_rank": 20,
         "best_rank": 18,
         "latest_rank": 92,
+        "days_to_top10": null,
+        "top10_snapshots": 0,
+        "total_snapshots": 23
+      },
+      {
+        "id": "d_873160",
+        "title": "【スマホ対応ゲーム】メンズエステの抜きなしだったダウナー嬢と金髪JDが生中出しさせてくれるようになるまでwww",
+        "release_date": "2026-12-25",
+        "launch_type": "判定保留",
+        "first_rank": 60,
+        "best_rank": 20,
+        "latest_rank": 20,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 24
@@ -1004,28 +1028,16 @@
         "total_snapshots": 18
       },
       {
-        "id": "d_869334",
-        "title": "快感がく々",
+        "id": "d_879720",
+        "title": "サキュバス性徒会シコシコ執行部4後編",
         "release_date": "2027-01-01",
         "launch_type": "判定保留",
-        "first_rank": 93,
-        "best_rank": 21,
-        "latest_rank": 21,
+        "first_rank": 56,
+        "best_rank": 24,
+        "latest_rank": 24,
         "days_to_top10": null,
         "top10_snapshots": 0,
-        "total_snapshots": 7
-      },
-      {
-        "id": "d_873160",
-        "title": "【スマホ対応ゲーム】メンズエステの抜きなしだったダウナー嬢と金髪JDが生中出しさせてくれるようになるまでwww",
-        "release_date": "2026-12-25",
-        "launch_type": "判定保留",
-        "first_rank": 60,
-        "best_rank": 21,
-        "latest_rank": 22,
-        "days_to_top10": null,
-        "top10_snapshots": 0,
-        "total_snapshots": 24
+        "total_snapshots": 6
       },
       {
         "id": "d_869165",
@@ -1034,31 +1046,7 @@
         "launch_type": "判定保留",
         "first_rank": 35,
         "best_rank": 25,
-        "latest_rank": 46,
-        "days_to_top10": null,
-        "top10_snapshots": 0,
-        "total_snapshots": 24
-      },
-      {
-        "id": "d_879720",
-        "title": "サキュバス性徒会シコシコ執行部4後編",
-        "release_date": "2027-01-01",
-        "launch_type": "判定保留",
-        "first_rank": 56,
-        "best_rank": 26,
-        "latest_rank": 26,
-        "days_to_top10": null,
-        "top10_snapshots": 0,
-        "total_snapshots": 6
-      },
-      {
-        "id": "d_869871",
-        "title": "母性溢れるお姉さんカノジョ甘々せっくす",
-        "release_date": "2026-12-27",
-        "launch_type": "判定保留",
-        "first_rank": 66,
-        "best_rank": 28,
-        "latest_rank": 32,
+        "latest_rank": 48,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 24
@@ -1069,11 +1057,23 @@
         "release_date": "2027-01-01",
         "launch_type": "判定保留",
         "first_rank": 70,
-        "best_rank": 28,
-        "latest_rank": 28,
+        "best_rank": 27,
+        "latest_rank": 27,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 7
+      },
+      {
+        "id": "d_869871",
+        "title": "母性溢れるお姉さんカノジョ甘々せっくす",
+        "release_date": "2026-12-27",
+        "launch_type": "判定保留",
+        "first_rank": 66,
+        "best_rank": 28,
+        "latest_rank": 34,
+        "days_to_top10": null,
+        "top10_snapshots": 0,
+        "total_snapshots": 24
       },
       {
         "id": "d_843165",
@@ -1082,10 +1082,22 @@
         "launch_type": "判定保留",
         "first_rank": 80,
         "best_rank": 29,
-        "latest_rank": 31,
+        "latest_rank": 32,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 21
+      },
+      {
+        "id": "d_876798",
+        "title": "【スマホ対応】時間停止して、 ヤる",
+        "release_date": "2026-12-27",
+        "launch_type": "判定保留",
+        "first_rank": 95,
+        "best_rank": 29,
+        "latest_rank": 29,
+        "days_to_top10": null,
+        "top10_snapshots": 0,
+        "total_snapshots": 14
       },
       {
         "id": "d_705140",
@@ -1094,7 +1106,7 @@
         "launch_type": "判定保留",
         "first_rank": 36,
         "best_rank": 30,
-        "latest_rank": 82,
+        "latest_rank": 86,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 24
@@ -1106,7 +1118,7 @@
         "launch_type": "判定保留",
         "first_rank": 44,
         "best_rank": 30,
-        "latest_rank": 44,
+        "latest_rank": 49,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 24
@@ -1121,7 +1133,7 @@
         "latest_rank": 94,
         "days_to_top10": null,
         "top10_snapshots": 0,
-        "total_snapshots": 24
+        "total_snapshots": 23
       },
       {
         "id": "d_834088",
@@ -1130,31 +1142,7 @@
         "launch_type": "判定保留",
         "first_rank": 50,
         "best_rank": 33,
-        "latest_rank": 49,
-        "days_to_top10": null,
-        "top10_snapshots": 0,
-        "total_snapshots": 24
-      },
-      {
-        "id": "d_876798",
-        "title": "【スマホ対応】時間停止して、 ヤる",
-        "release_date": "2026-12-27",
-        "launch_type": "判定保留",
-        "first_rank": 95,
-        "best_rank": 33,
-        "latest_rank": 33,
-        "days_to_top10": null,
-        "top10_snapshots": 0,
-        "total_snapshots": 14
-      },
-      {
-        "id": "d_846791",
-        "title": "そうは見えない！雨宮さん（はぁと） 2",
-        "release_date": "2026-12-23",
-        "launch_type": "判定保留",
-        "first_rank": 53,
-        "best_rank": 35,
-        "latest_rank": 57,
+        "latest_rank": 63,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 24
@@ -1165,11 +1153,35 @@
         "release_date": "2026-12-31",
         "launch_type": "判定保留",
         "first_rank": 96,
+        "best_rank": 33,
+        "latest_rank": 33,
+        "days_to_top10": null,
+        "top10_snapshots": 0,
+        "total_snapshots": 10
+      },
+      {
+        "id": "d_823128",
+        "title": "ももかちゃんは僕とエッチな同棲性活をしたいっ！",
+        "release_date": "2026-12-30",
+        "launch_type": "判定保留",
+        "first_rank": 88,
         "best_rank": 35,
         "latest_rank": 35,
         "days_to_top10": null,
         "top10_snapshots": 0,
-        "total_snapshots": 10
+        "total_snapshots": 8
+      },
+      {
+        "id": "d_846791",
+        "title": "そうは見えない！雨宮さん（はぁと） 2",
+        "release_date": "2026-12-23",
+        "launch_type": "判定保留",
+        "first_rank": 53,
+        "best_rank": 35,
+        "latest_rank": 62,
+        "days_to_top10": null,
+        "top10_snapshots": 0,
+        "total_snapshots": 24
       },
       {
         "id": "d_851726",
@@ -1178,43 +1190,7 @@
         "launch_type": "判定保留",
         "first_rank": 81,
         "best_rank": 36,
-        "latest_rank": 40,
-        "days_to_top10": null,
-        "top10_snapshots": 0,
-        "total_snapshots": 24
-      },
-      {
-        "id": "d_876456",
-        "title": "恥じらい雀荘【スマホ対応】",
-        "release_date": "2026-12-25",
-        "launch_type": "判定保留",
-        "first_rank": 88,
-        "best_rank": 40,
-        "latest_rank": 55,
-        "days_to_top10": null,
-        "top10_snapshots": 0,
-        "total_snapshots": 20
-      },
-      {
-        "id": "d_823128",
-        "title": "ももかちゃんは僕とエッチな同棲性活をしたいっ！",
-        "release_date": "2026-12-30",
-        "launch_type": "判定保留",
-        "first_rank": 88,
-        "best_rank": 41,
-        "latest_rank": 41,
-        "days_to_top10": null,
-        "top10_snapshots": 0,
-        "total_snapshots": 8
-      },
-      {
-        "id": "d_864733",
-        "title": "配達先の長乳お姉さんがエロすぎる【フルカラー版】",
-        "release_date": "2026-12-25",
-        "launch_type": "判定保留",
-        "first_rank": 74,
-        "best_rank": 41,
-        "latest_rank": 61,
+        "latest_rank": 43,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 24
@@ -1225,8 +1201,8 @@
         "release_date": "2027-01-01",
         "launch_type": "判定保留",
         "first_rank": 94,
-        "best_rank": 42,
-        "latest_rank": 42,
+        "best_rank": 37,
+        "latest_rank": 37,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 6
@@ -1237,8 +1213,56 @@
         "release_date": "2026-12-31",
         "launch_type": "判定保留",
         "first_rank": 97,
-        "best_rank": 43,
-        "latest_rank": 43,
+        "best_rank": 40,
+        "latest_rank": 40,
+        "days_to_top10": null,
+        "top10_snapshots": 0,
+        "total_snapshots": 8
+      },
+      {
+        "id": "d_876456",
+        "title": "恥じらい雀荘【スマホ対応】",
+        "release_date": "2026-12-25",
+        "launch_type": "判定保留",
+        "first_rank": 88,
+        "best_rank": 40,
+        "latest_rank": 57,
+        "days_to_top10": null,
+        "top10_snapshots": 0,
+        "total_snapshots": 20
+      },
+      {
+        "id": "d_864733",
+        "title": "配達先の長乳お姉さんがエロすぎる【フルカラー版】",
+        "release_date": "2026-12-25",
+        "launch_type": "判定保留",
+        "first_rank": 74,
+        "best_rank": 41,
+        "latest_rank": 65,
+        "days_to_top10": null,
+        "top10_snapshots": 0,
+        "total_snapshots": 24
+      },
+      {
+        "id": "d_817695",
+        "title": "君だけだよ、私の「こんなところ」知ってるの",
+        "release_date": "2027-01-02",
+        "launch_type": "判定保留",
+        "first_rank": 77,
+        "best_rank": 46,
+        "latest_rank": 46,
+        "days_to_top10": null,
+        "top10_snapshots": 0,
+        "total_snapshots": 2
+      },
+      {
+        "id": "d_868368",
+        "title": "【弱男救済】こちら国立雑魚オス教育センター！ 貴方をマゾの容疑で逮捕します！ -国家による地獄のマゾ治療プログラム-",
+        "release_date": "2026-12-31",
+        "launch_type": "判定保留",
+        "first_rank": 76,
+        "best_rank": 47,
+        "latest_rank": 47,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 8
@@ -1250,22 +1274,10 @@
         "launch_type": "判定保留",
         "first_rank": 75,
         "best_rank": 48,
-        "latest_rank": 53,
+        "latest_rank": 51,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 13
-      },
-      {
-        "id": "d_868368",
-        "title": "【弱男救済】こちら国立雑魚オス教育センター！ 貴方をマゾの容疑で逮捕します！ -国家による地獄のマゾ治療プログラム-",
-        "release_date": "2026-12-31",
-        "launch_type": "判定保留",
-        "first_rank": 76,
-        "best_rank": 50,
-        "latest_rank": 50,
-        "days_to_top10": null,
-        "top10_snapshots": 0,
-        "total_snapshots": 8
       },
       {
         "id": "d_869578",
@@ -1278,6 +1290,18 @@
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 20
+      },
+      {
+        "id": "d_872714",
+        "title": "スキだらけのコスプレイヤーちゃんといちゃラブオフパコ総集編",
+        "release_date": "2026-12-29",
+        "launch_type": "判定保留",
+        "first_rank": 97,
+        "best_rank": 56,
+        "latest_rank": 56,
+        "days_to_top10": null,
+        "top10_snapshots": 0,
+        "total_snapshots": 13
       },
       {
         "id": "d_863505",
@@ -1304,16 +1328,40 @@
         "total_snapshots": 16
       },
       {
+        "id": "d_864322",
+        "title": "田舎町のどすけべおばさん達とハーレムスローライフ THE GAME",
+        "release_date": "2026-12-27",
+        "launch_type": "判定保留",
+        "first_rank": 96,
+        "best_rank": 59,
+        "latest_rank": 59,
+        "days_to_top10": null,
+        "top10_snapshots": 0,
+        "total_snapshots": 9
+      },
+      {
         "id": "d_838877",
         "title": "魔法少女は3分しかもたない！（FANZA版）",
         "release_date": "2026-12-25",
         "launch_type": "判定保留",
         "first_rank": 93,
         "best_rank": 60,
-        "latest_rank": 78,
+        "latest_rank": 82,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 20
+      },
+      {
+        "id": "d_868109",
+        "title": "【※ノンフィクション】混浴レポ漫画まとめ 和歌山編【早期購入特典有】",
+        "release_date": "2027-01-02",
+        "launch_type": "判定保留",
+        "first_rank": 61,
+        "best_rank": 61,
+        "latest_rank": 61,
+        "days_to_top10": null,
+        "top10_snapshots": 0,
+        "total_snapshots": 1
       },
       {
         "id": "d_868946",
@@ -1334,34 +1382,10 @@
         "launch_type": "判定保留",
         "first_rank": 98,
         "best_rank": 61,
-        "latest_rank": 63,
-        "days_to_top10": null,
-        "top10_snapshots": 0,
-        "total_snapshots": 18
-      },
-      {
-        "id": "d_872714",
-        "title": "スキだらけのコスプレイヤーちゃんといちゃラブオフパコ総集編",
-        "release_date": "2026-12-29",
-        "launch_type": "判定保留",
-        "first_rank": 97,
-        "best_rank": 62,
-        "latest_rank": 62,
-        "days_to_top10": null,
-        "top10_snapshots": 0,
-        "total_snapshots": 13
-      },
-      {
-        "id": "d_864322",
-        "title": "田舎町のどすけべおばさん達とハーレムスローライフ THE GAME",
-        "release_date": "2026-12-27",
-        "launch_type": "判定保留",
-        "first_rank": 96,
-        "best_rank": 64,
         "latest_rank": 64,
         "days_to_top10": null,
         "top10_snapshots": 0,
-        "total_snapshots": 9
+        "total_snapshots": 18
       },
       {
         "id": "d_870522",
@@ -1382,7 +1406,7 @@
         "launch_type": "判定保留",
         "first_rank": 78,
         "best_rank": 65,
-        "latest_rank": 65,
+        "latest_rank": 67,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 8
@@ -1394,7 +1418,7 @@
         "launch_type": "判定保留",
         "first_rank": 99,
         "best_rank": 67,
-        "latest_rank": 67,
+        "latest_rank": 68,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 11
@@ -1406,10 +1430,22 @@
         "launch_type": "判定保留",
         "first_rank": 90,
         "best_rank": 69,
-        "latest_rank": 69,
+        "latest_rank": 70,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 17
+      },
+      {
+        "id": "d_858303",
+        "title": "秘密のアルバイト 〜3Dカスタム街エロイベントシミュレーション〜",
+        "release_date": "2026-12-29",
+        "launch_type": "判定保留",
+        "first_rank": 98,
+        "best_rank": 71,
+        "latest_rank": 71,
+        "days_to_top10": null,
+        "top10_snapshots": 0,
+        "total_snapshots": 8
       },
       {
         "id": "d_873721",
@@ -1422,30 +1458,6 @@
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 11
-      },
-      {
-        "id": "d_858303",
-        "title": "秘密のアルバイト 〜3Dカスタム街エロイベントシミュレーション〜",
-        "release_date": "2026-12-29",
-        "launch_type": "判定保留",
-        "first_rank": 98,
-        "best_rank": 75,
-        "latest_rank": 75,
-        "days_to_top10": null,
-        "top10_snapshots": 0,
-        "total_snapshots": 8
-      },
-      {
-        "id": "d_817695",
-        "title": "君だけだよ、私の「こんなところ」知ってるの",
-        "release_date": "2027-01-02",
-        "launch_type": "判定保留",
-        "first_rank": 77,
-        "best_rank": 77,
-        "latest_rank": 77,
-        "days_to_top10": null,
-        "top10_snapshots": 0,
-        "total_snapshots": 1
       },
       {
         "id": "d_852119",
@@ -1466,10 +1478,34 @@
         "launch_type": "判定保留",
         "first_rank": 96,
         "best_rank": 80,
-        "latest_rank": 81,
+        "latest_rank": 80,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 8
+      },
+      {
+        "id": "d_865198",
+        "title": "白山華凛のシドウ制度4",
+        "release_date": "2027-01-02",
+        "launch_type": "判定保留",
+        "first_rank": 81,
+        "best_rank": 81,
+        "latest_rank": 81,
+        "days_to_top10": null,
+        "top10_snapshots": 0,
+        "total_snapshots": 1
+      },
+      {
+        "id": "d_873767",
+        "title": "尊厳破壊ダンジョン〜プライド高い王女さま、○○しないと出られない部屋に次々と入れられる〜",
+        "release_date": "2026-12-30",
+        "launch_type": "判定保留",
+        "first_rank": 94,
+        "best_rank": 85,
+        "latest_rank": 85,
+        "days_to_top10": null,
+        "top10_snapshots": 0,
+        "total_snapshots": 4
       },
       {
         "id": "d_840201",
@@ -1484,28 +1520,28 @@
         "total_snapshots": 5
       },
       {
-        "id": "d_873767",
-        "title": "尊厳破壊ダンジョン〜プライド高い王女さま、○○しないと出られない部屋に次々と入れられる〜",
-        "release_date": "2026-12-30",
+        "id": "d_867811",
+        "title": "クールな彼女がイッた数だけ中出しされるまで",
+        "release_date": "2026-12-29",
         "launch_type": "判定保留",
-        "first_rank": 95,
-        "best_rank": 91,
-        "latest_rank": 91,
+        "first_rank": 96,
+        "best_rank": 93,
+        "latest_rank": 95,
         "days_to_top10": null,
         "top10_snapshots": 0,
         "total_snapshots": 4
       },
       {
-        "id": "d_867811",
-        "title": "クールな彼女がイッた数だけ中出しされるまで",
-        "release_date": "2026-12-29",
+        "id": "d_869331",
+        "title": "妖魔祓いカナタは納品されました＋オナホ加工if",
+        "release_date": "2027-01-01",
         "launch_type": "判定保留",
-        "first_rank": 98,
-        "best_rank": 93,
-        "latest_rank": 93,
+        "first_rank": 96,
+        "best_rank": 96,
+        "latest_rank": 96,
         "days_to_top10": null,
         "top10_snapshots": 0,
-        "total_snapshots": 4
+        "total_snapshots": 1
       },
       {
         "id": "d_861582",
@@ -1592,9 +1628,9 @@
   "creator_insights": [
     "今週の最大上昇はAPIランキングで+50でした。",
     "APIランキング上位で17作品を観測しました。",
-    "NEWを39件、REENTRYを14件観測しました。"
+    "NEWを40件、REENTRYを13件観測しました。"
   ],
-  "x_post_text": "📊 今週のFANZA同人トレンド\n\n今週途中の暫定集計だよ〜！\n\n🔥 最大上昇 +50\n🆕 NEW 39件\n🔄 REENTRY 14件\n📡 CROSS 0件\n💸 SALE作品比率 79%\n💰 中央価格 ¥1,001\n\nNEWを39件、REENTRYを14件観測しました。ちょい注目だね👀\n\n※RankIdle観測データによる集計",
+  "x_post_text": "📊 今週のFANZA同人トレンド\n\n今週途中の暫定集計だよ〜！\n\n🔥 最大上昇 +50\n🆕 NEW 40件\n🔄 REENTRY 13件\n📡 CROSS 0件\n💸 SALE作品比率 78%\n💰 中央価格 ¥1,014\n\nNEWを40件、REENTRYを13件観測しました。ちょい注目だね👀\n\n※RankIdle観測データによる集計",
   "stable_top10": [
     {
       "id": "d_783660",
@@ -1615,14 +1651,14 @@
       "observation_rate": 100
     },
     {
-      "id": "d_850648",
-      "title": "湯けむりスパリゾート ヤリマ・クーリ 〜101人ヒロインクエスト〜",
-      "top10_snapshots": 23,
-      "observation_rate": 96
-    },
-    {
       "id": "d_834354",
       "title": "修学旅行で不良ギャルと清楚マドンナに童貞を奪われる話",
+      "top10_snapshots": 22,
+      "observation_rate": 92
+    },
+    {
+      "id": "d_850648",
+      "title": "湯けむりスパリゾート ヤリマ・クーリ 〜101人ヒロインクエスト〜",
       "top10_snapshots": 22,
       "observation_rate": 92
     },
@@ -1677,14 +1713,14 @@
       "observation_rate": 100
     },
     {
-      "id": "d_850648",
-      "title": "湯けむりスパリゾート ヤリマ・クーリ 〜101人ヒロインクエスト〜",
-      "top10_snapshots": 23,
-      "observation_rate": 96
-    },
-    {
       "id": "d_834354",
       "title": "修学旅行で不良ギャルと清楚マドンナに童貞を奪われる話",
+      "top10_snapshots": 22,
+      "observation_rate": 92
+    },
+    {
+      "id": "d_850648",
+      "title": "湯けむりスパリゾート ヤリマ・クーリ 〜101人ヒロインクエスト〜",
       "top10_snapshots": 22,
       "observation_rate": 92
     },
